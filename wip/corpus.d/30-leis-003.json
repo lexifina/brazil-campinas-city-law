@@ -1,0 +1,2530 @@
+{
+ "country": {
+  "code": "BR-SP-CAMPINAS",
+  "name": "Campinas",
+  "slug": "brazil-campinas-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Campinas (SAPL)",
+   "email": "sapl@campinas.sp.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Campinas, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.campinas.sp.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Campinas, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.campinas.sp.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-01",
+   "licence": "Texts: Câmara Municipal de Campinas, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.campinas.sp.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "46 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2026-16908": {
+   "label": "Lei nº 16.908, de 23 de abril de 2026",
+   "title": "DENOMINA RUA NELSON RANUCCI UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2026-04-23",
+   "published": "2026-04-24",
+   "url": "https://sapl.campinas.sp.leg.br/norma/58061",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-16907": {
+   "label": "Lei nº 16.907, de 23 de abril de 2026",
+   "title": "DENOMINA RUA ENGENHEIRO HELCIO DE OLIVEIRA UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2026-04-23",
+   "published": "2026-04-24",
+   "url": "https://sapl.campinas.sp.leg.br/norma/58060",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-16906": {
+   "label": "Lei nº 16.906, de 23 de abril de 2026",
+   "title": "DENOMINA RUA VILMA DOS SANTOS FERREIRA UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2026-04-23",
+   "published": "2026-04-24",
+   "url": "https://sapl.campinas.sp.leg.br/norma/58059",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2026-00585": {
+   "label": "Lei Complementar nº 585, de 23 de abril de 2026",
+   "title": "DESAFETA DA CLASSE DE BENS DE USO COMUM DO POVO E TRANSFERE PARA A CLASSE DE BENS DOMINICAIS ÁREA DE PROPRIEDADE DA MUNICIPALIDADE, LOCALIZADA NO LOTEAMENTO CIDADE SATÉLITE ÍRIS, E AUTORIZA SUA DOAÇÃO, COM ENCARGO, AO ESTADO DE SÃO PAULO, PARA A CONSTRUÇÃO DE UNIDADE ESCOLAR ESTADUAL.",
+   "kind": "law",
+   "enacted": "2026-04-23",
+   "published": "2026-04-24",
+   "url": "https://sapl.campinas.sp.leg.br/norma/58058",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-16905": {
+   "label": "Lei nº 16.905, de 16 de abril de 2026",
+   "title": "REVOGA INTEGRALMENTE A LEI Nº 12.170, DE 27 DE DEZEMBRO DE 2004, QUE \"DISPÕE SOBRE O QUADRO DE SERVIDORES DE GABINETE DE VEREADOR DA CÂMARA MUNICIPAL DE CAMPINAS, E DÁ OUTRAS PROVIDÊNCIAS\".",
+   "kind": "law",
+   "enacted": "2026-04-16",
+   "published": "2026-04-17",
+   "url": "https://sapl.campinas.sp.leg.br/norma/58045",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-16904": {
+   "label": "Lei nº 16.904, de 16 de abril de 2026",
+   "title": "DENOMINA CENTRO DE SAÚDE ROMEU DE CAPRIO JUNIOR UM CENTRO DE SAÚDE DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2026-04-16",
+   "published": "2026-04-17",
+   "url": "https://sapl.campinas.sp.leg.br/norma/58044",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-16903": {
+   "label": "Lei nº 16.903, de 16 de abril de 2026",
+   "title": "DENOMINA PRAÇA REGINA MARIA DE SÃO VICENTE UMA PRAÇA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2026-04-16",
+   "published": "2026-04-17",
+   "url": "https://sapl.campinas.sp.leg.br/norma/58042",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-16902": {
+   "label": "Lei nº 16.902, de 16 de abril de 2026",
+   "title": "DENOMINA PRAÇA BRUNA MAYARA PARADELLO FOLEIS UM SISTEMA DE LAZER DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2026-04-16",
+   "published": "2026-04-17",
+   "url": "https://sapl.campinas.sp.leg.br/norma/58041",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-16901": {
+   "label": "Lei nº 16.901, de 16 de abril de 2026",
+   "title": "INSTITUI, NO CALENDÁRIO DE EVENTOS DO MUNICÍPIO DE CAMPINAS O BAILE PÉROLA NEGRA E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2026-04-16",
+   "published": "2026-04-17",
+   "url": "https://sapl.campinas.sp.leg.br/norma/58040",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-16900": {
+   "label": "Lei nº 16.900, de 16 de abril de 2026",
+   "title": "INSTITUI A CAMINHADA DA JUVENTUDE E A INCLUI NO CALENDÁRIO OFICIAL DE EVENTOS DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2026-04-16",
+   "published": "2026-04-17",
+   "url": "https://sapl.campinas.sp.leg.br/norma/58039",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-16899": {
+   "label": "Lei nº 16.899, de 16 de abril de 2026",
+   "title": "DENOMINA VIADUTO NELSON HOSSRI UM VIADUTO DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2026-04-16",
+   "published": "2026-04-17",
+   "url": "https://sapl.campinas.sp.leg.br/norma/58037",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2026-00584": {
+   "label": "Lei Complementar nº 584, de 16 de abril de 2026",
+   "title": "DISPÕE SOBRE A PRORROGAÇÃO DO PRAZO PARA ENTREGA DE DOCUMENTOS PREVISTO NO ART. 2º DA LEI COMPLEMENTAR Nº 395, DE 28 DE DEZEMBRO DE 2022, QUE \"DISPÕE SOBRE OS INCENTIVOS URBANÍSTICOS E FISCAIS PARA REABILITAÇÃO DE EDIFICAÇÕES NA ÁREA CENTRAL DE CAMPINAS\".",
+   "kind": "law",
+   "enacted": "2026-04-16",
+   "published": "2026-04-17",
+   "url": "https://sapl.campinas.sp.leg.br/norma/58036",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2026-00583": {
+   "label": "Lei Complementar nº 583, de 16 de abril de 2026",
+   "title": "ALTERA A LEI COMPLEMENTAR Nº 64, DE 16 DE ABRIL DE 2014, PARA INSTITUIR GRATIFICAÇÃO POR REGIME ESPECIAL DE TRABALHO.",
+   "kind": "law",
+   "enacted": "2026-04-16",
+   "published": "2026-04-17",
+   "url": "https://sapl.campinas.sp.leg.br/norma/58028",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2026-00582": {
+   "label": "Lei Complementar nº 582, de 16 de abril de 2026",
+   "title": "DESAFETA BEM PÚBLICO DE USO COMUM DO POVO E AUTORIZA A ALIENAÇÃO DE VIELA DE PASSAGEM DE PEDESTRES LOCALIZADA NA QUADRA G DO LOTEAMENTO JARDIM DO VOVÔ À ASSOCIAÇÃO DOS ESTIGMATINOS PARA EDUCAÇÃO E INSTRUÇÃO POPULAR.",
+   "kind": "law",
+   "enacted": "2026-04-16",
+   "published": "2026-04-17",
+   "url": "https://sapl.campinas.sp.leg.br/norma/58027",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-16898": {
+   "label": "Lei nº 16.898, de 13 de abril de 2026",
+   "title": "DENOMINA RUA MARIA CRISTINA GADIA UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2026-04-13",
+   "published": "2026-04-14",
+   "url": "https://sapl.campinas.sp.leg.br/norma/58018",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-16897": {
+   "label": "Lei nº 16.897, de 13 de abril de 2026",
+   "title": "DENOMINA RUA ARINA BIZERRIL DO NASCIMENTO UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2026-04-13",
+   "published": "2026-04-14",
+   "url": "https://sapl.campinas.sp.leg.br/norma/58017",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-16896": {
+   "label": "Lei nº 16.896, de 13 de abril de 2026",
+   "title": "DENOMINA AVENIDA LYA APPARECIDA XAVIER DE SOUZA UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2026-04-13",
+   "published": "2026-04-14",
+   "url": "https://sapl.campinas.sp.leg.br/norma/58016",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2026-00580": {
+   "label": "Lei Complementar nº 580, de 7 de abril de 2026",
+   "title": "DISPÕE SOBRE O PLANO DE CARGOS, CARREIRAS E VENCIMENTOS DO INSTITUTO DE PREVIDÊNCIA SOCIAL DO MUNICÍPIO DE CAMPINAS- CAMPREV, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2026-04-07",
+   "published": "2026-04-08",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57974",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-16895": {
+   "label": "Lei nº 16.895, de 1 de abril de 2026",
+   "title": "DENOMINA PRAÇA FRANCISCO DE PAULA OLIVEIRA UM SISTEMA DE LAZER DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2026-04-01",
+   "published": "2026-04-02",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57957",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-16894": {
+   "label": "Lei nº 16.894, de 1 de abril de 2026",
+   "title": "INCLUI NO CALENDÁRIO OFICIAL DE EVENTOS DO MUNICÍPIO DE CAMPINAS O CONCURSO COMIDA DI BUTECO.",
+   "kind": "law",
+   "enacted": "2026-04-01",
+   "published": "2026-04-02",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57956",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-16893": {
+   "label": "Lei nº 16.893, de 1 de abril de 2026",
+   "title": "DENOMINA RUA ALDA FONTES SILVA PERES UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2026-04-01",
+   "published": "2026-04-02",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57955",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-16892": {
+   "label": "Lei nº 16.892, de 1 de abril de 2026",
+   "title": "DENOMINA RUA ROBERTO SILVEIRA PINTO DE MOURA UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2026-04-01",
+   "published": "2026-04-02",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57954",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-16891": {
+   "label": "Lei nº 16.891, de 1 de abril de 2026",
+   "title": "DENOMINA RUA KARINA PAMELA ZEULI PINHEIRO UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2026-04-01",
+   "published": "2026-04-02",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57953",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2026-00579": {
+   "label": "Lei Complementar nº 579, de 1 de abril de 2026",
+   "title": "ALTERA A LEI Nº 5.612, DE 16 DE OUTUBRO DE 1985, QUE \"DESINCORPORA DA CLASSE DE BENS PÚBLICOS DE USO COMUM DO POVO E TRANSFERE PARA A DE BENS PATRIMONIAIS ÁREA DE PROPRIEDADE MUNICIPAL E AUTORIZA A DOAÇÃO À CASA DOS ESPÍRITOS PARA A CONSTRUÇÃO DE ASILO\".",
+   "kind": "law",
+   "enacted": "2026-04-01",
+   "published": "2026-04-02",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57952",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-16890": {
+   "label": "Lei nº 16.890, de 23 de março de 2026",
+   "title": "DENOMINA AVENIDA EDUARDO GIROTTO UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS",
+   "kind": "law",
+   "enacted": "2026-03-23",
+   "published": "2026-03-24",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57896",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-16889": {
+   "label": "Lei nº 16.889, de 23 de março de 2026",
+   "title": "INCLUI O FESTIVAL GASTRONÔMICO CAMPINAS RESTAURANT WEEK NO CALENDÁRIO OFICIAL DE EVENTOS DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2026-03-23",
+   "published": "2026-03-24",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57895",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-16888": {
+   "label": "Lei nº 16.888, de 23 de março de 2026",
+   "title": "DENOMINA VIAS PÚBLICAS DO LOTEAMENTO ALPHAVILLE DOM PEDRO ZERO, NO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2026-03-23",
+   "published": "2026-03-24",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57894",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-16887": {
+   "label": "Lei nº 16.887, de 23 de março de 2026",
+   "title": "DENOMINA PRAÇA ADAILTON DE FREITAS WANDERLEY - CHEFIA UMA PRAÇA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2026-03-23",
+   "published": "2026-03-24",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57893",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-16886": {
+   "label": "Lei nº 16.886, de 23 de março de 2026",
+   "title": "INCLUI O CIRCUITO DE CORRIDAS DOS DISTRITOS NO CALENDÁRIO OFICIAL DE EVENTOS DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2026-03-23",
+   "published": "2026-03-24",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57892",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-16885": {
+   "label": "Lei nº 16.885, de 23 de março de 2026",
+   "title": "INCLUI A CORRIDA DA CATEDRAL METROPOLITANA NO CALENDÁRIO OFICIAL DE EVENTOS DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2026-03-23",
+   "published": "2026-03-24",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57891",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-16884": {
+   "label": "Lei nº 16.884, de 23 de março de 2026",
+   "title": "DENOMINA ESPAÇO CRIANÇA THÉO COELHO LIMA SILVA UMA ÁREA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2026-03-23",
+   "published": "2026-03-24",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57890",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-16882": {
+   "label": "Lei nº 16.882, de 13 de março de 2026",
+   "title": "DENOMINA RUA JANDYRA PAVAN MINGATTO UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2026-03-13",
+   "published": "2026-03-16",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57848",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-16881": {
+   "label": "Lei nº 16.881, de 13 de março de 2026",
+   "title": "ALTERA A LEI Nº 14.397, DE 18 DE SETEMBRO DE 2012, QUE \"TORNA OBRIGATÓRIA A PERMANÊNCIA DE MONITOR NOS ESTABELECIMENTOS COMERCIAIS QUE DISPONIBILIZAM BRINQUEDOTECA PARA AS CRIANÇAS E DÁ OUTRAS PROVIDÊNCIAS\".",
+   "kind": "law",
+   "enacted": "2026-03-13",
+   "published": "2026-03-16",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57847",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-16880": {
+   "label": "Lei nº 16.880, de 13 de março de 2026",
+   "title": "DENOMINA RUA ANTÔNIA MARIA SASAKI UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2026-03-13",
+   "published": "2026-03-16",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57846",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-16879": {
+   "label": "Lei nº 16.879, de 13 de março de 2026",
+   "title": "DENOMINA AVENIDA ANTONIO RAFFUL KANAWATY UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2026-03-13",
+   "published": "2026-03-16",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57845",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-16878": {
+   "label": "Lei nº 16.878, de 13 de março de 2026",
+   "title": "DISPÕE SOBRE O FUNDO DE INVESTIMENTOS CULTURAIS DO MUNICÍPIO DE CAMPINAS - FICC, REVOGA A LEI Nº 12.355, DE 10 DE SETEMBRO DE 2005, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2026-03-13",
+   "published": "2026-03-16",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57844",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-16877": {
+   "label": "Lei nº 16.877, de 13 de março de 2026",
+   "title": "INSTITUI A LEI LARISSA, QUE DISPÕE SOBRE A UTILIZAÇÃO DAS FAIXAS EXCLUSIVAS PARA ÔNIBUS DE TRANSPORTE COLETIVO URBANO POR VEÍCULOS QUE PRESTAM SERVIÇOS AO PROGRAMA DE ACESSIBILIDADE INCLUSIVA - PAI E AO SERVIÇO ESPECIAL CONVENIADO - SEC LIGADO, POR VANS ESCOLARES ADAPTADAS E POR TÁXIS E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2026-03-13",
+   "published": "2026-03-16",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57843",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-16876": {
+   "label": "Lei nº 16.876, de 4 de março de 2026",
+   "title": "DENOMINA RUA JOSÉ EDUARDO PERESSINOTO UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2026-03-04",
+   "published": "2026-03-05",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57801",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-16875": {
+   "label": "Lei nº 16.875, de 4 de março de 2026",
+   "title": "DENOMINA AVENIDA MARIA DE LOURDES SILVA OLIVEIRA UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2026-03-04",
+   "published": "2026-03-05",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57800",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-16874": {
+   "label": "Lei nº 16.874, de 4 de março de 2026",
+   "title": "DENOMINA RUA EMILIA LUCI PINTO UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS",
+   "kind": "law",
+   "enacted": "2026-03-04",
+   "published": "2026-03-05",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57799",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-16873": {
+   "label": "Lei nº 16.873, de 4 de março de 2026",
+   "title": "DENOMINA PRAÇA ALCIDES FANGER UMA PRAÇA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2026-03-04",
+   "published": "2026-03-05",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57798",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-16872": {
+   "label": "Lei nº 16.872, de 27 de fevereiro de 2026",
+   "title": "DENOMINA RUA ADHEMAR PENHA UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2026-02-27",
+   "published": "2026-03-02",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57785",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-16871": {
+   "label": "Lei nº 16.871, de 27 de fevereiro de 2026",
+   "title": "DENOMINA RUA AÍDA DE TULLIO IGLESIAS UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2026-02-27",
+   "published": "2026-03-02",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57784",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-16870": {
+   "label": "Lei nº 16.870, de 27 de fevereiro de 2026",
+   "title": "DENOMINA RUA AMANDA SANTOS ARAUJO E RUA MARTA DE LIMA VIAS PÚBLICAS DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2026-02-27",
+   "published": "2026-03-02",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57783",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-16869": {
+   "label": "Lei nº 16.869, de 27 de fevereiro de 2026",
+   "title": "DENOMINA RUA DORIVAL FALCO UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2026-02-27",
+   "published": "2026-03-02",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57782",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2026-00577": {
+   "label": "Lei Complementar nº 577, de 27 de fevereiro de 2026",
+   "title": "ALTERA A LEI COMPLEMENTAR Nº 501, DE 2 DE DEZEMBRO DE 2024, QUE \"AUTORIZA A DOAÇÃO DE ÁREA DE PROPRIEDADE DA MUNICIPALIDADE À FUNDAÇÃO JOSÉ PEDRO DE OLIVEIRA PARA A CRIAÇÃO DE UM CORREDOR ECOLÓGICO CONECTANDO A UNIDADE DE CONSERVAÇÃO ARIE MATA DE SANTA GENEBRA AOS FRAGMENTOS DE VEGETAÇÃO DA FAZENDA RIO DAS PEDRAS\".",
+   "kind": "law",
+   "enacted": "2026-02-27",
+   "published": "2026-03-02",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57781",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2026-16908",
+   "short": "Lei 16908/2026",
+   "title": "Lei nº 16.908, de 23 de abril de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/58061",
+   "first_law": "lei-2026-16908",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-24",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/58061/lei_no_16.908-2026.pdf",
+     "sha256": "e5438d43f7a4e5084d5f38ea5fba24c85a203969bce896fcbd0f43549cff5af2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.908, DE 23 DE ABRIL DE 2026 Denomina Rua Nelson Ranucci uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Nelson Ranucci a Rua 17 do loteamento Residencial Parque Dunlop, com início na Rua 19 e término na Rua 12, ambas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 23 de abril de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.908, de 23 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-16907",
+   "short": "Lei 16907/2026",
+   "title": "Lei nº 16.907, de 23 de abril de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/58060",
+   "first_law": "lei-2026-16907",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-24",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/58060/lei_no_16.907-2026.pdf",
+     "sha256": "ca4ae97b0fc2ac38323300362149ffa7ce5a13e6fae8257e886dacccf0549f12",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.907, DE 23 DE ABRIL DE 2026 Denomina Rua Engenheiro Helcio de Oliveira uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Engenheiro Helcio de Oliveira a Rua 4 do loteamento Residencial Parque Dunlop, com início na Rua Dirce de Oliveira Santos (Rua 6) e término na Rua 13, ambas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 23 de abril de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.907, de 23 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-16906",
+   "short": "Lei 16906/2026",
+   "title": "Lei nº 16.906, de 23 de abril de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/58059",
+   "first_law": "lei-2026-16906",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-24",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/58059/lei_no_16.906-2026.pdf",
+     "sha256": "ae8a7b75d155fb42685fd84a47e4aaedbbeeb14bcecc75a74817547c9f66d867",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.906, DE 23 DE ABRIL DE 2026 Denomina Rua Vilma dos Santos Ferreira uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Vilma dos Santos Ferreira a Rua 26 do loteamento Residencial Parque Dunlop, com início na Rua 24 e término na Rua 30, ambas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 23 de abril de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.906, de 23 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2026-00585",
+   "short": "LC 585/2026",
+   "title": "Lei Complementar nº 585, de 23 de abril de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/58058",
+   "first_law": "lc-2026-00585",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-24",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/58058/lei_complementar_no_585_-_2026.pdf",
+     "sha256": "df49e039d61d31ef694b5409c239a8ea758de22b6af4738119b9b81716020e0d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 585, DE 23 DE ABRIL DE 2026 Desafeta da classe de bens de uso comum do povo e transfere para a classe de bens dominicais área de propriedade da Municipalidade, localizada no loteamento Cidade Satélite Íris, e autoriza sua doação, com encargo, ao Estado de São Paulo, para a construção de unidade escolar estadual.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica desafetada da classe de bens de uso comum do povo e transferida para a classe de bens dominicais a área de propriedade da Municipalidade, parte do Lote 01, Quadra 91, Quarteirão 4.515, do loteamento Cidade Satélite Íris, Matrícula 180.147 do 3º Cartório de Registro de Imóveis de Campinas, assim descrita e caracterizada conforme Memorial Descritivo e Certidão Gráfica A1-0249 constantes do Processo SEI PMC.2025.00080649-90: partindo do ponto 03 (coordenadas X=279589.63 e Y=7460692.74), segue por 110,00m até o ponto 3A (coordenadas X=279620.59 e Y=7460798.29) pelo alinhamento da Rua Heitor Lacerda Guedes (antiga Rua 163); deflete à direita e segue por 105,00m até o ponto 3B (coordenadas X=279721.35 e Y=7460768.73); deflete à direita e segue por 110,00m até o ponto 3C (coordenadas X=279690.38 e Y=7460663.18), confrontando até aqui com o Remanescente do Lote 01; deflete à direita e segue por 105,00m até o ponto inicial, confrontando com a parte do Lote 01 requisitada pela Secretaria Municipal de Habitação, encerrando a área de 11.150,00m².\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica o Poder Executivo autorizado a doar ao Estado de São Paulo a área descrita no art. 1º desta Lei Complementar com o encargo de nela ser construída e instalada uma unidade escolar da rede pública estadual.\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 24 de abril de 2026\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O donatário fica obrigado a dar à área objeto desta doação a destinação prevista no art. 2º desta Lei Complementar no prazo de 7 (sete) anos, prorrogável por igual período mediante justificativa fundamentada, contados a partir da data de registro da escritura de doação no competente cartório de registro de imóveis.\n§ 1º Na hipótese de descumprimento da obrigação estabelecida no caput, findo o prazo estipulado, ou de desvio da finalidade desta doação a qualquer tempo, a área doada, com todas as suas acessões e benfeitorias, reverterá de pleno direito ao patrimônio municipal, independentemente de qualquer notificação judicial ou extrajudicial, e sem qualquer ônus para a Municipalidade.\n§ 2º Em caso de reversão, as benfeitorias e acessões eventualmente introduzidas no imóvel passarão a integrar o patrimônio do Município de Campinas, independentemente de qualquer direito de retenção ou indenização ao donatário, a que título for.\n§ 3º A declaração da reversão será formalizada por decreto do Poder Executivo municipal, após a instauração de procedimento administrativo que assegure ao donatário o contraditório e a ampla defesa.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes da lavratura da escritura pública de doação, bem como seu registro, e quaisquer outras necessárias à efetivação do disposto nesta Lei Complementar correrão por conta exclusiva do donatário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei Complementar entra em vigor na data de sua publicação.\nCampinas, 23 de abril de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 585, de 23 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-16905",
+   "short": "Lei 16905/2026",
+   "title": "Lei nº 16.905, de 16 de abril de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/58045",
+   "first_law": "lei-2026-16905",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-17",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/58045/lei_no_16.905-2026.pdf",
+     "sha256": "2885e07d56ba8df502c2a01f888009ae83fcea5e50e93ad96a269708f17f8a97",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.905, DE 16 DE ABRIL DE 2026 Revoga integralmente a Lei nº 12.170, de 27 de dezembro de 2004, que dispõe sobre o quadro de servidores de gabinete de vereador da Câmara Municipal de Campinas, e dá outras providências.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica integralmente revogada a Lei nº 12.170, de 27 de dezembro de 2004.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As matérias relativas aos cargos em comissão, aos respectivos vencimentos, à estrutura administrativa da Câmara Municipal de Campinas e aos procedimentos de provimento e exoneração de servidores passam a reger-se pela legislação vigente específica, especialmente pelas leis, resoluções e atos posteriores que disciplinam a estrutura administrativa e remuneratória da Câmara Municipal.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 16 de abril de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.905, de 16 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-16904",
+   "short": "Lei 16904/2026",
+   "title": "Lei nº 16.904, de 16 de abril de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/58044",
+   "first_law": "lei-2026-16904",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-17",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/58044/lei_no_16.904-2026.pdf",
+     "sha256": "488c2669d96cc4f125621759ce19579e21957949dd8926891d339bafe70f848f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.904, DE 16 DE ABRIL DE 2026 Denomina Centro de Saúde Romeu de Caprio Junior um centro de saúde do município de Campinas O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado Centro de Saúde Romeu de Caprio Junior o centro de saúde pertencente à região do loteamento Parque Jambeiro, localizado no cruzamento da Rua Visconde de Congonhas do Campo com a Rua Dr. Gilman José Jorge Farah, ambas no loteamento Parque São Martinho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 16 de abril de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.904, de 16 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-16903",
+   "short": "Lei 16903/2026",
+   "title": "Lei nº 16.903, de 16 de abril de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/58042",
+   "first_law": "lei-2026-16903",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-17",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/58042/lei_no_16.903-2026.pdf",
+     "sha256": "bf1e7375e9770fbd52d31486a55a8a3e693beda8c87a9987a949f537ac81deb9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.903, DE 16 DE ABRIL DE 2026 Denomina Praça Regina Maria de São Vicente uma praça pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Praça Regina Maria de São Vicente a Praça 02 (Quarteirão 9093, Código Cartográfico 3433.62.67.0001, com área de 4.307,27m²) do loteamento Country Villa - Continuação, situada entre a Rua Ângela Russo Tafner, a Rua Fausto Elisário Ciribelli e a Rua Arlando Macedo, todas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 16 de abril de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.903, de 16 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-16902",
+   "short": "Lei 16902/2026",
+   "title": "Lei nº 16.902, de 16 de abril de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/58041",
+   "first_law": "lei-2026-16902",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-17",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/58041/lei_no_16.902-2026.pdf",
+     "sha256": "24d1f10c10bc2f0bc53bdddc655755cb29785647898db84c78a137f03f2f5a59",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.902, DE 16 DE ABRIL DE 2026 Denomina Praça Bruna Mayara Paradello Foleis um sistema de lazer do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado Praça Bruna Mayara Paradello Foleis o Sistema de Lazer 01 (Quarteirão 11.383, Código Cartográfico 4311.44.15.0001, com área de 1.629,44m²) do loteamento Residencial Reserva das Araucárias, localizado próximo ao acesso ao loteamento pela Rodovia Heitor Penteado, entre a divisa do loteamento com a antiga Estrada Municipal Campinas-Sousas e a Rua Maria Helena Eugenio De Angelis.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 16 de abril de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.902, de 16 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-16901",
+   "short": "Lei 16901/2026",
+   "title": "Lei nº 16.901, de 16 de abril de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/58040",
+   "first_law": "lei-2026-16901",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-17",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/58040/lei_no_16.901-2026.pdf",
+     "sha256": "497227492e6b89517cbdba3bb1f910ad791dc265dfe0acd989624b54dbc6a902",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.901, DE 16 DE ABRIL DE 2026 Institui no calendário de eventos do município de Campinas o Baile Pérola Negra e dá outras providências.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído no calendário oficial de eventos do município de Campinas o Baile Pérola Negra, a ser realizado anualmente na primeira semana do mês de julho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Baile Pérola Negra é um evento de celebração da cultura afro-brasileira e de homenagem às mulheres negras que se destacam por sua relevante atuação na comunidade negra campineira, em conformidade com o Concurso Rainha Pérola Negra, regulamentado pelo Decreto nº 20.268, de 5 de abril de 2019, o qual homenageia sete mulheres negras com destacada contribuição para a promoção da igualdade racial nas categorias Cultura, Educação, Profissional de Destaque, Trajetória na Luta e Garantia de Direitos, Desenvolvimento Comunitário, Revelação e Afirmação da Identidade.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo, juntamente com o Conselho de Desenvolvimento e Participação da Comunidade Negra de Campinas, expedirá os regulamentos necessários para a execução desta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 16 de abril de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.901, de 16 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-16900",
+   "short": "Lei 16900/2026",
+   "title": "Lei nº 16.900, de 16 de abril de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/58039",
+   "first_law": "lei-2026-16900",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-17",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/58039/lei_no_16.900-2026.pdf",
+     "sha256": "21fe7f5dc46e0fc4bfc382ce5bfdd8c47c7a1a95fbb1b380fe803e71454652ab",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.900, DE 16 DE ABRIL DE 2026 Institui a Caminhada da Juventude e a inclui no calendário oficial de eventos do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída e incluída, no calendário oficial de eventos do município de Campinas, a Caminhada da Juventude, a ser realizada anualmente na noite da quinta-feira que antecede a Páscoa.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 16 de abril de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.900, de 16 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-16899",
+   "short": "Lei 16899/2026",
+   "title": "Lei nº 16.899, de 16 de abril de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/58037",
+   "first_law": "lei-2026-16899",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-17",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/58037/lei_no_16.899-2026.pdf",
+     "sha256": "9f81d7912ee931a66db9bbe93faad7017c941a3e2e7a614abc136623e3fd4b28",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.899, DE 16 DE ABRIL DE 2026 Denomina Viaduto Nelson Hossri um viaduto do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado Viaduto Nelson Hossri o viaduto construído na Avenida 2 passando pela Avenida Monsenhor José Antonio Moraes Busch (Padre Busch), localizado no loteamento Alphaville Dom Pedro Zero.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 16 de abril de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.899, de 16 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2026-00584",
+   "short": "LC 584/2026",
+   "title": "Lei Complementar nº 584, de 16 de abril de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/58036",
+   "first_law": "lc-2026-00584",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-17",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/58036/lei_complementar_no_584_-_2026.pdf",
+     "sha256": "572518f51bfa4c63dad49c4e99d7e3cae29c1d5f3ec520c6315010fc6fb56f05",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 584, DE 16 DE ABRIL DE 2026 Dispõe sobre a prorrogação do prazo para entrega de documentos previsto no art. 2º da Lei Complementar nº 395, de 28 de dezembro de 2022, que \"dispõe sobre os incentivos urbanísticos e fiscais para reabilitação de edificações na Área Central de Campinas\" O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O prazo para protocolar o pedido de reabilitação previsto no art. 2º da Lei Complementar nº 395, de 28 de dezembro de 2022, fica prorrogado por três anos, contados a partir de 1º de janeiro de 2026.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei Complementar entra em vigor na data de sua publicação.\nCampinas, 16 de abril de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 584, de 16 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2026-00583",
+   "short": "LC 583/2026",
+   "title": "Lei Complementar nº 583, de 16 de abril de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/58028",
+   "first_law": "lc-2026-00583",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-17",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/58028/lei_complementar_no_583_-_2026.pdf",
+     "sha256": "58b3a216c5ed2c6e076f1e362e3c9192c3d7591c63531548a1b28a36959a8683",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 583, DE 16 DE ABRIL DE 2026 Altera a Lei Complementar nº 64, de 16 de abril de 2014, para instituir Gratificação por Regime Especial de Trabalho O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica acrescido o art. 4º-A à Lei Complementar nº 64, de 16 de abril de 2014, com a seguinte redação:\n\"Art. 4º-A Fica instituída a Gratificação por Regime Especial de Trabalho, que poderá ser atribuída a servidores ocupantes de cargo de Condutor de Veículos e Máquinas no exercício pleno das atribuições do seu cargo, quando lotados no Gabinete do Prefeito, em gabinetes das secretarias e em departamentos, em face da carga horária diferenciada que lhes está acometida, bem como pela situação em que o servidor estiver à disposição, observados os seguintes critérios:\nI - a carga horária diferenciada caracteriza-se pelo cumprimento de jornada de trabalho superior a trinta e seis horas semanais, incluindo o exercício das atribuições em horários noturnos, finais de semana e feriados;\nII - a disponibilidade do servidor para atendimento a chamados fora do horário normal de expediente, inclusive em dias não úteis;\nIII - a concessão da gratificação dependerá de ato fundamentado da autoridade competente, que deverá especificar as condições peculiares de trabalho que justificam sua atribuição;\nIV - a gratificação não se incorporará ao vencimento ou salário do servidor para qualquer efeito e não será considerada para cálculo de quaisquer vantagens pecuniárias.\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 17 de abril de 2026\n§ 1º Poderão ser atribuídos os seguintes níveis de Gratificação por Regime Especial de Trabalho:\nI - Nível I para os ocupantes do cargo de Condutor de Veículos e Máquinas lotados nos departamentos que estejam no exercício pleno das atribuições do seu cargo;\nII - Nível II para os ocupantes do cargo de Condutor de Veículos e Máquinas lotados nos gabinetes das secretarias que estejam no exercício pleno das atribuições do seu cargo;\nIII - Nível III para os ocupantes do cargo de Condutor de Veículos e Máquinas lotados no Gabinete do Prefeito que estejam no exercício pleno das atribuições do seu cargo;\nIV - Nível III para os ocupantes do cargo de Condutor de Veículos e Máquinas que estejam no exercício pleno das atribuições do seu cargo e que atuem ininterruptamente em sistema pool de serviços de acordo com a demanda, lotados no Gabinete do Prefeito ou nos gabinetes das secretarias.\n§ 2º A atuação no sistema pool de serviços a que se refere o inciso IV do § 1º deste artigo atenderá inclusive nos casos de férias, licenças ou afastamentos dos servidores designados nos incisos I, II e III do § 1º deste artigo, devendo as férias e licença-prêmio desses servidores serem programadas para atender à necessidade de toda a Administração.\n§ 3º Os valores correspondentes aos níveis da Gratificação por Regime Especial de Trabalho, bem como seu quantitativo, serão estabelecidos conforme os níveis previstos neste artigo, nos termos da Tabela III do Anexo II desta Lei Complementar.\n§ 4º Fica assegurado o recebimento da Gratificação por Regime Especial de Trabalho por ocasião do recebimento de férias, 13º (décimo terceiro) salário, licença-prêmio, licença gala, licença-nojo, licença-paternidade, doação de sangue e nos primeiros quinze dias de afastamento do servidor em licença para tratamento de saúde.\n§ 5º É vedado o pagamento de horas extras e de horas de sobreaviso a servidores públicos designados para o exercício dessa gratificação.\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 17 de abril de 2026\n§ 6º Na execução da jornada de trabalho ordinária ou extraordinária deverá ser garantido um intervalo de onze horas entre o término da jornada de um dia e o início da jornada de trabalho subsequente e o repouso semanal remunerado deverá ser concedido preferencialmente aos domingos.\n§ 7º A Gratificação por Regime Especial de Trabalho será paga em parcela destacada, não incorporável, sendo vedada a incidência de quaisquer outras gratificações e vantagens sobre o valor recebido, bem como sua utilização como base de cálculo para quaisquer outras gratificações ou vantagens.\n§ 8º A Gratificação por Regime Especial de Trabalho não poderá ser acumulada com a Gratificação de Função ou com qualquer outra vantagem baseada em regime especial de trabalho ou sobreaviso.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica criada a Tabela III, parte integrante do Anexo II da Lei Complementar nº 64, de 16 de abril de 2014.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas decorrentes da implementação desta Lei Complementar correrão à conta de dotações consignadas no orçamento vigente, suplementadas se necessário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Ficam revogados o § 3º e o § 7º do art. 4º da Lei Complementar nº 64, de 16 de abril de 2014.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei Complementar entra em vigor na data de sua publicação.\nANEXO ÚNICO (TABELA III DO ANEXO II DA LEI COMPLEMENTAR Nº 64, DE 16 DE ABRIL DE 2014) TABELA III Texto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 17 de abril de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 583, de 16 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2026-00582",
+   "short": "LC 582/2026",
+   "title": "Lei Complementar nº 582, de 16 de abril de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/58027",
+   "first_law": "lc-2026-00582",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-17",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/58027/lei_complementar_no_582_-_2026.pdf",
+     "sha256": "98b1d0c287366ae55f4735d98947fbc9c36b9ef31a495277c31b3a9c1c78d64e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 582, DE 16 DE ABRIL DE 2026 Desafeta bem público de uso comum do povo e autoriza a alienação de viela de passagem de pedestres localizada na Quadra G do loteamento Jardim do Vovô à Associação dos Estigmatinos para Educação e Instrução Popular O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica desafetada do uso comum do povo a área da viela de passagem de pedestres da Quadra G do loteamento Jardim do Vovô, com 219,00m² (duzentos e dezenove metros quadrados), largura de 3,00m (três metros) e comprimento de 73,00m (setenta e três metros), localizada entre a Avenida Padre Gaspar Bertoni e a Rua Antonio Rodrigues de Carvalho, inscrita sob a Transcrição nº 12.425 do 3º Cartório de Registro de Imóveis de Campinas, passando a integrar o patrimônio disponível do Município.\nParágrafo único. O centro da viela descrita no caput encontra-se a 61,50m (sessenta e um metros e cinquenta centímetros) da esquina da Avenida Padre Gaspar Bertoni com a Rua José Ferreira Filho e a 52,50m (cinquenta e dois metros e cinquenta centímetros) da esquina da Rua Antonio Rodrigues de Carvalho com a Rua José Ferreira Filho, conforme elementos constantes da Certidão Gráfica A2-0645.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica o Poder Executivo autorizado a alienar, mediante venda direta, o bem imóvel descrito no art. 1º desta Lei Complementar à Associação dos Estigmatinos para Educação e Instrução Popular, pessoa jurídica de direito privado, inscrita no CNPJ sob o nº 56.402.829/0001-75, com sede na Rua Sacramento, 126, 13º andar, Sala 134, Centro, CEP 13010-911.\n§ 1º A alienação observará o valor apurado em laudo de avaliação a ser elaborado pela Secretaria Municipal de Finanças.\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 17 de abril de 2026\n§ 2º Nos termos da alínea \"d\" do inciso I e do § 5º do art. 76 da Lei Federal nº 14.133, de 1º de abril de 2021, fica dispensada a licitação, por se tratar de alienação, mediante investidura, de área que se tornou inaproveitável isoladamente, a proprietário de imóvel lindeiro.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Sobre o bem imóvel alienado nos termos desta Lei Complementar, fica instituída servidão administrativa em favor do Município de Campinas, destinada ao escoamento de águas pluviais, na forma do art. 3º da Lei Complementar nº 288, de 9 de setembro de 2020.\nParágrafo único. A servidão administrativa abrange a integralidade da área de 219,00m² (duzentos e dezenove metros quadrados) correspondente à viela, com largura de 3,00m (três metros) e comprimento de 73,00m (setenta e três metros).\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O preço do imóvel descrito no art. 1º desta Lei Complementar deve ser atualizado quando da lavratura da escritura pública, nos termos da legislação municipal. Parágrafo único. O pagamento do bem será efetivado na forma da Lei Complementar nº 288, de 9 de setembro de 2020.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas decorrentes da venda autorizada por esta Lei Complementar ficarão a cargo do comprador, que deverá providenciar o registro da aquisição perante o Cartório de Registro de Imóveis.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei Complementar entra em vigor na data de sua publicação.\nCampinas, 16 de abril de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 582, de 16 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-16898",
+   "short": "Lei 16898/2026",
+   "title": "Lei nº 16.898, de 13 de abril de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/58018",
+   "first_law": "lei-2026-16898",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-14",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/58018/lei_no_16.898-2026.pdf",
+     "sha256": "cf76f7ae526ca916d9e6f1d2f8da5e675646cdb677d041f8b014e47b3e3a82bf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.898, DE 13 DE ABRIL DE 2026 Denomina Rua Maria Cristina Gadia uma via pública do município de Campinas O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Maria Cristina Gadia a Rua 05 do loteamento Residencial Vista Campinas, com início na Rua 13 e término na Rua 09, ambas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 13 de abril de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.898, de 13 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-16897",
+   "short": "Lei 16897/2026",
+   "title": "Lei nº 16.897, de 13 de abril de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/58017",
+   "first_law": "lei-2026-16897",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-14",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/58017/lei_no_16.897-2026.pdf",
+     "sha256": "0b31ee3d6c704a6be3af1fb0eba2f672b7bc99251131f9b6efb1750149c81615",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.897, DE 13 DE ABRIL DE 2026 Denomina Rua Arina Bizerril do Nascimento uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Arina Bizerril do Nascimento a Rua 17 do loteamento Alphaville Dom Pedro Zero, com início no encontro da Rua 20 com a Rua 21 e término na Rua 21, ambas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 13 de abril de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.897, de 13 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-16896",
+   "short": "Lei 16896/2026",
+   "title": "Lei nº 16.896, de 13 de abril de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/58016",
+   "first_law": "lei-2026-16896",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-14",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/58016/lei_no_16.896-2026.pdf",
+     "sha256": "0b1cd1ccc8f2cb4dcb610251a3b7df84fe0394ae0ccbc55281a241727ae249a4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.896, DE 13 DE ABRIL DE 2026 Denomina Avenida Lya Apparecida Xavier de Souza uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Avenida Lya Apparecida Xavier de Souza a Avenida 02 do loteamento Alphaville Dom Pedro Zero, com início na Avenida 01 e término na Rua 08, ambas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 13 de abril de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.896, de 13 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2026-00580",
+   "short": "LC 580/2026",
+   "title": "Lei Complementar nº 580, de 7 de abril de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57974",
+   "first_law": "lc-2026-00580",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-08",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/57974/lei_complementar_no_580_-_2026.pdf",
+     "sha256": "1e91d75ac806da8a2733de3bee004fa559c7745a5b3cc52b7e41868cebf25b81",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 580, DE 7 DE ABRIL DE 2026 Dispõe sobre o Plano de Cargos, Carreiras e Vencimentos do Instituto de Previdência Social do Município de Campinas - Camprev e dá outras providências.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DAS DISPOSIÇÕES PRELIMINARES\nArt. 1º Fica instituído o Plano de Cargos, Carreiras e Vencimentos do Instituto de Previdência Social do Município de Campinas - Camprev do quadro de servidores ocupantes dos cargos de provimento efetivo criado pela Lei Complementar nº 58, de 9 de janeiro de 2014, com as alterações promovidas pela Lei Complementar nº 446, de 28 de dezembro de 2023.\nParágrafo único. O Plano de Cargos, Carreiras e Vencimentos do Camprev estabelece critérios e parâmetros gerais para a evolução funcional dos servidores nas carreiras de Nível Médio, Técnico de Nível Médio, Nível Superior e de Procurador, bem como define a remuneração dos cargos, com os seguintes objetivos:\nI - viabilizar a evolução funcional dos servidores nas carreiras existentes;\nII - estabelecer os requisitos mínimos necessários ao adequado desempenho do servidor em cada cargo e classe;\nIII - estabelecer as tabelas de vencimentos adequadas às carreiras dentro do Camprev;\nIV - criar os instrumentos necessários à atração, retenção, capacitação e desenvolvimento dos servidores;\nTexto somente para consulta. Não substitui o publicado no\nV - proporcionar remunerações justas para contribuir com os níveis de eficiência e eficácia organizacional do Instituto.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para todos os efeitos desta Lei Complementar, aplicam-se os seguintes conceitos:\nI - servidor: a pessoa legalmente investida em cargo público de provimento efetivo por meio de concurso público;\nII - cargo: o posto de trabalho, criado por lei, que define requisitos específicos para ingresso em uma carreira, exclusivamente por meio de concurso público, e que abrange o conjunto de atribuições que devem ser cometidas ao servidor;\nIII - carreira: a estrutura que permite a evolução funcional do servidor no cargo, por meio da ascensão a posições e classes superiores;\nIV - classe: representa cada faixa de vencimentos na Tabela de Vencimentos de um cargo, definida de acordo com os requisitos mínimos de experiência e instrução a ela correspondentes;\nV - faixa de vencimentos: a amplitude de vencimentos de cada uma das classes previstas para os cargos das carreiras estabelecidas;\nVI - vencimento: o valor fixado em lei como retribuição pecuniária básica atribuída ao servidor pelo exercício do cargo efetivo, excluídas quaisquer vantagens pessoais, gratificações, adicionais ou indenizações;\nVII - posição: cada uma das partes em que está dividida uma classe na Tabela de Vencimentos;\nVIII - progressão: a ascensão horizontal do servidor ocupante de um cargo para uma posição superior na mesma classe;\nIX - promoção: a ascensão vertical do servidor ocupante de um cargo, enquadrado numa classe, para outra classe imediatamente superior;\nTexto somente para consulta. Não substitui o publicado no\nX - Avaliação de Desempenho e Competências: processo sistemático para medir o desempenho e avaliar as competências do servidor no exercício de suas atribuições e em relação aos objetivos e metas de seu cargo e carreira e que constitui componente indispensável à evolução funcional;\nXI - competências: conjunto de conhecimentos, habilidades e atitudes que possibilitam ao servidor ocupante de um cargo efetivo o satisfatório desempenho de suas atribuições dentro de uma carreira, medido por meio da Avaliação de Desempenho e Competências;\nXII - desempenho: resultado das ações desenvolvidas por um servidor, medido por meio da Avaliação de Desempenho e Competências;\nXIII - estágio probatório: é o processo que visa avaliar se o servidor público obteve desempenho satisfatório no exercício das atribuições do cargo de provimento efetivo para aquisição da estabilidade, com duração de três anos de efetivo exercício, contados a partir da data de entrada em exercício no cargo;\nXIV - certificação de capacitação: certificados de cursos, treinamentos, congressos, simpósios, palestras e outros, de natureza livre, não pertencentes à educação regular, que auxiliam no desenvolvimento de competências e na atualização de conhecimentos adquiridos;\nXV - titulação: diplomas, certificados e históricos de cursos de educação regular, reconhecidos pelo MEC, que correspondem ao nível de escolaridade do servidor.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DA FORMA DE INGRESSO, DAS CARREIRAS E DOS CARGOS\nArt. 3º Os cargos constantes desta Lei Complementar são providos exclusivamente por concurso público de provas ou de provas e títulos e o ingresso sempre se dará na Classe I, Posição 1, do respectivo cargo.\n§ 1º O quadro de cargos, as respectivas denominações, quantitativos e requisitos de ingresso são os constantes no Anexo I desta Lei Complementar.\nTexto somente para consulta. Não substitui o publicado no\n§ 2º Os cargos de provimento efetivo, quantitativos e requisitos constantes no Anexo I da Lei Complementar nº 58, de 9 de janeiro de 2014, com as alterações promovidas pela Lei Complementar nº 446, de 28 de dezembro de 2023, passam a ser os do Anexo I desta Lei Complementar.\n§ 3º Os requisitos para o cargo de Auditor de Controle Interno constantes no Anexo I da Lei Complementar nº 58, de 9 de janeiro de 2014, ficam alterados nos termos do Anexo I desta Lei Complementar.\n§ 4º Os requisitos para o cargo de Analista de Tecnologia da Informação constantes no Anexo I da Lei Complementar nº 58, de 9 de janeiro de 2014, ficam alterados nos termos do Anexo I desta Lei Complementar.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Dentro de cada carreira, os cargos são divididos em 4 (quatro) classes, sendo cada classe subdivida em 6 (seis) posições.\n§ 1º As classes se diferenciam pelos requisitos mínimos de instrução e experiência exigidos, conforme o Anexo III desta Lei Complementar, cujos valores das faixas de vencimentos estão adequados aos níveis de exigência.\n§ 2º A instrução é adquirida pela educação regular ou pela participação sistemática em processos educativos de capacitação.\n§ 3º A experiência é adquirida pelo tempo de efetivo exercício na carreira, o que possibilita a exposição, observação, análise, avaliação das situações típicas da atividade profissional e a aplicação do conhecimento adquirido.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O estágio probatório tem início com a entrada em exercício no cargo, correspondendo aos três primeiros anos de efetivo exercício, cujo cumprimento satisfatório é requisito para aquisição da estabilidade.\n§ 1º O período de estágio probatório será tratado em norma específica.\n§ 2º Durante o período de estágio probatório, o servidor não será elegível à evolução funcional.\nTexto somente para consulta. Não substitui o publicado no\n§ 3º O servidor que obtiver média superior a 90% (noventa por cento) nas avaliações especiais de desempenho durante o estágio probatório, ao adquirir estabilidade, será imediatamente enquadrado na Classe I, Posição 2, do seu respectivo cargo.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "## CAPÍTULO III DA EVOLUÇÃO FUNCIONAL\n## Seção I Disposições Gerais\nArt. 6º Fica instituído o Programa de Avaliação de Desempenho e Competências - PADC, que estabelece as regras, prazos e procedimentos das avaliações de desempenho e competências anuais que compõem a carreira dos servidores do Camprev após a aquisição da estabilidade.\n§ 1º O PADC tem a finalidade de possibilitar o desenvolvimento e a evolução funcional dos servidores do Camprev nas respectivas carreiras.\n§ 2º O PADC será regulamentado em norma infralegal.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º A evolução funcional nas carreiras ocorrerá por:\nI - progressão;\nII - promoção.\n§ 1º As avaliações de desempenho e competências servirão de subsídio para a evolução funcional nas carreiras.\n§ 2º A progressão é a ascensão horizontal do servidor para 1 (uma) posição superior na mesma classe, mediante nota final atingida na Avaliação de Desempenho e Competências do Camprev e classificação final, sujeita aos critérios de desempate e aos limites orçamentários legais.\nTexto somente para consulta. Não substitui o publicado no\n§ 3º A promoção é a ascensão vertical do servidor para a Posição 1 da classe imediatamente superior, mediante nota final atingida na Avaliação de Desempenho e Competências do Camprev e classificação final, sujeita aos critérios de desempate e aos limites orçamentários legais.\n§ 4º A evolução funcional por progressão poderá ocorrer anualmente, mediante cumprimento dos requisitos e critérios constantes nas seções II e III deste capítulo.\n§ 5º A evolução funcional por promoção poderá ocorrer quando, ao término do período avaliativo anual, houver cumprimento integral dos requisitos e critérios constantes nas seções II e III deste capítulo e no Anexo III desta Lei Complementar, observados aqueles aplicáveis exclusivamente para fins de promoção.\n§ 6º Não poderá ocorrer mais de uma evolução funcional, por progressão ou promoção, no mesmo período avaliativo, ressalvada a hipótese prevista no § 3º do art. 5º desta Lei Complementar.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "## Seção II Da Elegibilidade e Critérios para Evolução Funcional\nArt. 8º Não será elegível à evolução funcional o servidor que, no período avaliativo anual, apresentar faltas, licenças ou afastamentos cuja somatória ultrapasse cento e oitenta dias.\nParágrafo único. Para ser elegível à promoção, o servidor deverá ter obtido nota mínima de 70% (setenta por cento) nas avaliações de desempenho e competências dos 2 (dois) períodos avaliativos imediatamente anteriores, além de cumprir integralmente os requisitos mínimos de experiência e instrução constantes no Anexo III desta Lei Complementar.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Não prejudicam a contagem de tempo para cumprimento dos interstícios necessários à evolução funcional previstos no art. 8º e no Anexo III desta Lei Complementar:\nTexto somente para consulta. Não substitui o publicado no\nI - designação para função gratificada ou nomeação para cargo em comissão dentro do Camprev;\nII - cessão de servidor do Camprev para a Administração direta do Município ou para a Rede Mário Gatti;\nIII - designação para função gratificada ou nomeação para cargo em comissão de servidor do Camprev na Administração direta do Município ou na Rede Mário Gatti.\nParágrafo único. Férias, licenças e demais afastamentos considerados de efetivo exercício não prejudicam a contagem de tempo para fins de cumprimento dos requisitos mínimos de experiência no cargo estabelecidos no Anexo III desta Lei Complementar.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. A evolução funcional, exceto nos termos previstos no § 3º do art. 5º desta Lei Complementar, só ocorrerá se houver:\nI - comprovação integral de atendimento aos requisitos mínimos de experiência e instrução estabelecidos no Anexo III desta Lei Complementar;\nII - processo de Avaliação de Desempenho e Competências instruído conforme regulamentação do Programa de Avaliação de Desempenho e Competências;\nIII - nota final igual ou superior a 70% (setenta por cento) na Avaliação de Desempenho e Competências;\nIV - classificação final, após desempates, dentro dos limites percentuais definidos para evolução funcional dos servidores, respeitados os limites orçamentários legais.\nParágrafo único. Anualmente, ao término do período avaliativo, o servidor deverá optar pela Avaliação de Desempenho e Competências para fins de progressão ou promoção, sem prejuízo dos critérios de elegibilidade estabelecidos.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Para fins de atendimento aos requisitos mínimos de instrução previstos no Anexo III desta Lei Complementar, é facultado ao servidor optar pelos requisitos de Texto somente para consulta. Não substitui o publicado no titulação ou de certificação de capacitação especificados para cada classe de cada cargo.\n§ 1º Para fins de comprovação de instrução por meio de titulação, os documentos comprobatórios de educação regular poderão ser apresentados cumulativamente;\nno entanto, deverão ser atendidos integralmente os requisitos mínimos de titulação das classes anteriores.\n§ 2º Para fins de comprovação de instrução por meio de certificação de capacitação, os documentos comprobatórios poderão ser apresentados cumulativamente, desde que não ultrapassem o prazo de validade de doze anos.\n§ 3º Os requisitos mínimos de instrução exigidos no Anexo III desta Lei Complementar, na modalidade de certificação de capacitação, terão a carga horária exigida reduzida em 1/3 (um terço) para os servidores que apresentarem Certificação Profissional RPPS válida, emitida por entidade certificadora credenciada e autorizada pelo Ministério da Previdência Social, nos seguintes níveis:\nI - para a carreira de Nível Médio: Certificação Profissional RPPS I - Nível Básico;\nII - para a carreira de Técnico de Nível Médio: Certificação Profissional RPPS II - Nível Intermediário;\nIII - para a carreira de Nível Superior e a carreira de Procurador: Certificação Profissional RPPS\nIII - Nível Avançado.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "## Seção III Critérios de desempate para fins de classificação final na Avaliação de Desempenho e Competências\nArt. 12. Dentre os servidores elegíveis à evolução funcional, os aprovados na Avaliação de Desempenho e Competências com nota final igual ou superior a 70% Texto somente para consulta. Não substitui o publicado no (setenta por cento) serão classificados ordenadamente de acordo com a maior nota final.\nParágrafo único. Para a classificação final, em caso de empate entre 2 (dois) ou mais servidores, serão aplicados os seguintes critérios de desempate, nesta ordem:\nI - mais tempo sem evolução funcional;\nII - mais tempo de efetivo exercício no cargo no Camprev;\nIII - maior idade. Seção IV Fator de Governança Institucional - FATOR G\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. O Fator de Governança Institucional - Fator G é um índice composto para avaliar o resultado dos trabalhos dos servidores efetivos que atuam nas diversas áreas administrativas, executivas e de controle em relação aos níveis de gestão e efetividade do Regime Próprio de Previdência Social - RPPS, contribuindo para:\nI - o contínuo desenvolvimento de melhores práticas de gestão;\nII - o aumento da maturidade institucional;\nIII - a busca do equilíbrio financeiro e atuarial;\nIV - a regularidade e sustentabilidade do Regime;\nV - a observância aos princípios da legalidade, impessoalidade, moralidade, publicidade, eficiência, economicidade, razoabilidade, proporcionalidade, continuidade do serviço público, isonomia e segurança jurídica.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. O Fator G considera a classificação oficial do Camprev nos índices específicos aplicados para avaliar os regimes próprios de previdência social provenientes dos órgãos e entidades de fiscalização e controle competentes.\n§ 1º O Fator G será calculado com base nas classificações oficiais do Camprev nos seguintes índices:\nTexto somente para consulta. Não substitui o publicado no\nI - ISP-RPPS - Índice de Situação Previdenciária, da Secretaria de Regime Próprio e Complementar - SRPC - Ministério da Previdência Social;\nII - IEG-Prev - Índice de Efetividade de Gestão Previdenciária Municipal, do Tribunal de Contas do Estado de São Paulo - TCE-SP;\nIII - nível da certificação institucional Pró-Gestão RPPS, da Secretaria de Regime Próprio e Complementar - SRPC - Ministério da Previdência Social;\nIV - CRP vigente - Certificado de Regularidade Previdenciária, do Ministério da Previdência Social.\n§ 2º Para cada inciso do § 1º deste artigo haverá a classificação oficial do Camprev publicada, uma nota de correspondência em percentual e a fixação de um peso atribuído, os quais irão compor a média ponderada que resultará no Fator G, conforme fórmula e tabela do Anexo IV desta Lei Complementar.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. Para fins de evolução funcional, o percentual obtido no Fator G será aplicado à quantidade total de cargos efetivos do Camprev e resultará na quantidade máxima de servidores que poderão evoluir no exercício, conforme a fórmula: Quantidade Máxima de Servidores para Evolução Funcional = Quantidade Total de cargos Efetivos * Fator G (%)\nParágrafo único. Após classificação final, terão evolução funcional apenas os servidores classificados até a quantidade máxima prevista neste artigo.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. A evolução funcional fica condicionada à estrita observância ao disposto no art. 169 da Constituição Federal de 1988, nos arts. 19 e 20 da Lei Complementar Federal nº 101, de 4 de maio de 2000, e no art. 162 da Lei Orgânica do Município de Campinas.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DA REMUNERAÇÃO E DA JORNADA Texto somente para consulta. Não substitui o publicado no\n## Seção I Da Remuneração\nArt. 17. Os servidores do Camprev serão remunerados de acordo com as tabelas de vencimentos constantes no Anexo II desta Lei Complementar, as quais serão atualizadas conforme os reajustes periódicos legais.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. Os servidores ocupantes do cargo de procurador do Camprev, mediante opção expressa por dedicação exclusiva à autarquia, ressalvada a possibilidade de patrocínio de causa em nome próprio ou de parentes consanguíneos e afins até o quarto grau, ainda que no exercício de cargo em comissão, farão jus à Gratificação de Incentivo à Produtividade do Procurador - GIPP, no valor correspondente a 1.475 (mil quatrocentas e setenta e cinco) Unidades Fiscais de Campinas - UFICs, inclusive junto ao 13º salário.\n§ 1º A gratificação de que trata este artigo não será devida em quaisquer afastamentos acima de quinze dias, ainda que remunerados, salvo férias, licença-prêmio, licença para tratamento de saúde e licença-maternidade.\n§ 2º O valor da gratificação prevista no caput deste artigo não se incorpora, para nenhum efeito, à remuneração do cargo do servidor.\n§ 3º A GIPP não será computada para fins de concessão ou cálculo de benefício previdenciário ou de qualquer outra vantagem, tampouco servirá de base de cálculo para o pagamento de gratificações, inclusive aquelas decorrentes do exercício de cargo em comissão ou de função gratificada.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19. Os servidores ocupantes de cargo efetivo do Camprev nas carreiras de Nível Médio, Técnico de Nível Médio e de Nível Superior farão jus a Prêmio de Desempenho e Governança Institucional - PDGI, calculado de acordo com o resultado obtido no Fator G, conforme os Anexos IV e V desta Lei Complementar.\n§ 1º O PDGI será pago mensalmente, inclusive junto ao 13º salário.\nTexto somente para consulta. Não substitui o publicado no\n§ 2º O Fator G será calculado mensalmente pelo setor de gestão de pessoas, todo dia 15 ou no primeiro dia útil subsequente ao dia 15, tomando por base as classificações oficiais publicadas dos respectivos índices que o compõem.\n§ 3º O prêmio de que trata este artigo não será devido em quaisquer afastamentos acima de quinze dias, ainda que remunerados, salvo férias, licença-prêmio, licença para tratamento de saúde e licença-maternidade.\n§ 4º Os servidores efetivos do Camprev, quando cedidos, em exercício de cargo em comissão ou designados para função gratificada em qualquer outro órgão da Administração direta ou indireta do Município, não farão jus ao recebimento do PDGI.\n§ 5º O PDGI não se incorpora, para nenhum efeito, à remuneração do cargo do servidor.\n§ 6º O PDGI não será computado para fins de concessão ou cálculo de benefício previdenciário ou de qualquer outra vantagem, tampouco servirá de base de cálculo para o pagamento de gratificações, inclusive aquelas decorrentes do exercício de cargo em comissão ou de função gratificada.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20. Caso o resultado obtido no Fator G seja superior a 50% (cinquenta por cento), é assegurado o pagamento do valor mínimo do PDGI estabelecido no Anexo V desta Lei Complementar, sobre o qual incidirão os reajustes periódicos legais.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21. A maior remuneração, a qualquer título, atribuída aos servidores do Camprev obedecerá estritamente ao disposto no § 1º do art. 73 da Lei Orgânica do Município de Campinas e no inciso XI do art. 37 da Constituição Federal de 1988, sendo imediatamente reduzidos quaisquer valores percebidos em desacordo com esta norma, não se admitindo, neste caso, a invocação de direito adquirido ou percepção de excesso, a qualquer título, inclusive no caso de acúmulo de cargos públicos.\n§ 1º Nos casos autorizados constitucionalmente de acumulação de cargos, empregos e funções, a incidência do inciso XI do art. 37 da Constituição Federal de 1988 pressupõe consideração de cada um dos vínculos formalizados, afastada a Texto somente para consulta. Não substitui o publicado no observância do teto remuneratório quanto ao somatório dos ganhos do agente público.\n§ 2º A remuneração dos procuradores do Camprev, incluindo os honorários advocatícios e demais vantagens, sujeita-se ao teto remuneratório dos desembargadores do Tribunal de Justiça do Estado de São Paulo, nos termos do inciso XI do art. 37 da Constituição Federal de 1988.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "## Seção II Da Jornada\nArt. 22. A jornada de trabalho do quadro de servidores efetivos do Camprev será de trinta e seis horas semanais, correspondente a duzentas e dezesseis horas mensais.\nParágrafo único. A jornada de trabalho do Assistente Social é de trinta horas semanais, correspondente a cento e oitenta horas mensais, assegurada a percepção integral dos vencimentos constantes na Tabela de Vencimentos do Anexo II desta Lei Complementar, de acordo com Lei Federal nº 12.317, de 26 de agosto de 2010.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "Art. 23. O servidor sujeito a jornada de trabalho superior a seis horas diárias terá descanso obrigatório para refeição de uma hora.\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "Art. 24. Os servidores poderão trabalhar em regime especial de trabalho diurno e/ou noturno, em atendimento à natureza e necessidade do serviço, desde que respeitada a jornada mensal e devidamente autorizados pela diretoria na qual estejam lotados.\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "Art. 25. Em qualquer hipótese, é obrigatória a observância de intervalo interjornadas de, no mínimo, onze horas consecutivas.\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "Art. 26. Aplicam-se aos servidores do Camprev as disposições da Lei Complementar nº 511, de 20 de dezembro de 2024.\n"
+      },
+      "art-0027": {
+       "label": "Art. 27",
+       "kind": "article",
+       "text": "Art. 27. O ocupante de cargo em comissão ou função gratificada submete-se a regime integral de dedicação ao serviço.\nTexto somente para consulta. Não substitui o publicado no\n"
+      },
+      "art-0028": {
+       "label": "Art. 28",
+       "kind": "article",
+       "text": "## CAPÍTULO V DAS DISPOSIÇÕES TRANSITÓRIAS E FINAIS\n## Seção I Das Disposições Transitórias\nArt. 28. Os servidores ocupantes de cargo do quadro efetivo do Camprev, na data da publicação desta Lei Complementar, serão enquadrados na classe e posição da Tabela de Vencimentos do Anexo II desta Lei Complementar correspondentes ao seu tempo de experiência no cargo em 1º de janeiro de 2026, de acordo com a tabela abaixo:\n§ 1º Os servidores com experiência maior ou igual a oito anos na data de 1º de janeiro de 2026 deverão comprovar o atendimento integral dos requisitos mínimos de instrução previstos na Classe II correspondente ao seu cargo, constantes no Anexo III desta Lei Complementar.\n§ 2º Os servidores referidos no § 1º deste artigo deverão apresentar a documentação comprobatória dos requisitos mínimos de instrução até o último dia útil do mês posterior à aprovação da presente Lei Complementar.\nTexto somente para consulta. Não substitui o publicado no\n§ 3º A não apresentação da documentação exigida no § 2º deste artigo no prazo estipulado acarretará o enquadramento do servidor na Classe I, Posição 6, correspondentes ao seu cargo.\n"
+      },
+      "art-0029": {
+       "label": "Art. 29",
+       "kind": "article",
+       "text": "Art. 29. Os efeitos financeiros do enquadramento e demais parcelas remuneratórias previstos nesta Lei Complementar produzir-se-ão a partir de 1º de janeiro de 2026, desde que comprovadas a adequação orçamentária e financeira da despesa e a estrita observância ao disposto no art. 169 da Constituição Federal de 1988, nos arts.\n19 e 20 da Lei Complementar Federal nº 101, de 4 de maio de 2000, e no art. 162 da Lei Orgânica do Município de Campinas.\n"
+      },
+      "art-0030": {
+       "label": "Art. 30",
+       "kind": "article",
+       "text": "## Seção II Das Disposições Finais\nArt. 30. Fica acrescido parágrafo único ao art. 17 da Lei Complementar nº 446, de 28 de dezembro de 2023, que passa a vigorar com a seguinte redação:\n\"Art. 17........................................................\n...................................................................…\nParágrafo único. A competência prevista no inciso XI é delegável, por meio de ato específico e com prazo determinado, ao Diretor Administrativo durante as licenças e afastamentos do Diretor-Presidente.\" (NR)\n"
+      },
+      "art-0031": {
+       "label": "Art. 31",
+       "kind": "article",
+       "text": "Art. 31. Fica revogado o § 11 do art. 6º da Lei Complementar nº 10, de 30 de junho de 2004.\n"
+      },
+      "art-0032": {
+       "label": "Art. 32",
+       "kind": "article",
+       "text": "Art. 32. Esta Lei Complementar entra em vigor na data de sua publicação.\nANEXO I QUADRO DE CARGOS E REQUISITOS DE INGRESSO CARREIRA DE NÍVEL MÉDIO Texto somente para consulta. Não substitui o publicado no ANEXO II TABELAS DE VENCIMENTOS TABELA DE VENCIMENTOS PARA A CARREIRA DE NÍVEL MÉDIO - MAIO/2025 Texto somente para consulta. Não substitui o publicado no TABELA DE VENCIMENTOS PARA A CARREIRA DE NÍVEL MÉDIO - AGENTE DE SUPORTE EM TECNOLOGIAS - MAIO/2025 TABELA DE VENCIMENTOS PARA A CARREIRA DE TÉCNICO DE NÍVEL MÉDIO - MAIO/2025 Texto somente para consulta. Não substitui o publicado no TABELA DE VENCIMENTOS PARA A CARREIRA DE NÍVEL SUPERIOR - MAIO/2025 Texto somente para consulta. Não substitui o publicado no Texto somente para consulta. Não substitui o publicado no TABELA DE VENCIMENTOS PARA A CARREIRA DE PROCURADOR - MAIO/2025 ANEXO III REQUISITOS MÍNIMOS DE EXPERIÊNCIA E INSTRUÇÃO POR CARGO E CLASSE CARREIRA DE NÍVEL MÉDIO Texto somente para consulta. Não substitui o publicado no Consultar o link:\nhttps://portal-adm.campinas.sp.gov.br/sites/default/files/publicacoes-dom/dom/ 1871351395870413958718713508.pdf ANEXO IV FATOR DE GOVERNANÇA INSTITUCIONAL - FATOR G FÓRMULA: \"FATOR G\" (%) = NC¹*PESO¹ + NC²*PESO² + NC³*PESO³ + NC⁴*PESO⁴ ANEXO V PRÊMIO DE DESEMPENHO E GOVERNANÇA INSTITUCIONAL - PDGI Texto somente para consulta. Não substitui o publicado no Campinas, 07 de abril de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 580, de 7 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-16895",
+   "short": "Lei 16895/2026",
+   "title": "Lei nº 16.895, de 1 de abril de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57957",
+   "first_law": "lei-2026-16895",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-02",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/57957/lei_no_16.895-2026.pdf",
+     "sha256": "758f04d520d2c03cea9f8f324ed0928902c70ed1636f808c16e4beb77f4d7bab",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.895, DE 1 DE ABRIL DE 2026 Denomina Praça Francisco de Paula Oliveira um sistema de lazer do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\nQuarteirão 17319, Código Cartográfico 3442.54.68.0001, com área de 3.341,89m²) do loteamento Jardim Nova Abolição, situado entre a Rua 1, a Rua Júlio César de Oliveira e a Rua Vanessa Smith Tognolo, todas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 01 de abril de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.895, de 1 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-16894",
+   "short": "Lei 16894/2026",
+   "title": "Lei nº 16.894, de 1 de abril de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57956",
+   "first_law": "lei-2026-16894",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-02",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/57956/lei_no_16.894-2026.pdf",
+     "sha256": "5d0372d2c75c30953c7e1740a6d912ed2d39642a848640451eac902a46673dd8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.894, DE 1 DE ABRIL DE 2026 Denomina Rua Alda Fontes Silva Peres uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica incluído, no calendário oficial de eventos do município de Campinas, o concurso Comida di Buteco, a ser realizado anualmente no mês de abril.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O concurso Comida di Buteco tem por objetivo promover a cultura gastronômica, o convívio social dos cidadãos e o desenvolvimento socioeconômico do pequeno negócio.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As atividades relacionadas ao concurso Comida di Buteco serão coordenadas pelos organizadores do evento com o propósito de resgatar a tradição dos botecos autênticos e valorizar a culinária e a economia locais.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Ficam revogadas as disposições em contrário.\nCampinas, 01 de abril de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.894, de 1 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-16893",
+   "short": "Lei 16893/2026",
+   "title": "Lei nº 16.893, de 1 de abril de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57955",
+   "first_law": "lei-2026-16893",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-02",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/57955/lei_no_16.893-2026.pdf",
+     "sha256": "7b37aea2d675672a8190499e574065788d17fe792245f17a7951b0179839efe2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.893, DE 1 DE ABRIL DE 2026 Denomina Rua Alda Fontes Silva Peres uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Alda Fontes Silva Peres a Rua 1 do loteamento Ecovila Santa Margarida, com início no cul-de-sac entre as quadras E e F do mesmo loteamento, junto a área de preservação permanente, e término na divisa do loteamento, no encontro com a Rua Angelo Grigol, do loteamento Chácaras Santa Margarida.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 01 de abril de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.893, de 1 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-16892",
+   "short": "Lei 16892/2026",
+   "title": "Lei nº 16.892, de 1 de abril de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57954",
+   "first_law": "lei-2026-16892",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-02",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/57954/lei_no_16.892-2026.pdf",
+     "sha256": "f0227da30b87911834480758aeb533d22698fe3fc1849729e9263f135d94953e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.892, DE 1 DE ABRIL DE 2026 Denomina Rua Roberto Silveira Pinto de Moura uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Roberto Silveira Pinto de Moura a Rua 4 do loteamento Residencial Jardim Terrazul CG, com início na Rua 7 e término na Rua 1, ambas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 01 de abril de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.892, de 1 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-16891",
+   "short": "Lei 16891/2026",
+   "title": "Lei nº 16.891, de 1 de abril de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57953",
+   "first_law": "lei-2026-16891",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-02",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/57953/lei_no_16.891-2026.pdf",
+     "sha256": "b4bad89dbbac72fb302511604ac397ab8d0990f79d384750db2b7531ff57face",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.891, DE 1 DE ABRIL DE 2026 Denomina Rua Karina Pamela Zeuli Pinheiro uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Karina Pamela Zeuli Pinheiro a Rua 1 do loteamento Jardim Nova Abolição, com início na Rua 2 do mesmo loteamento e término na Rua Ana Teles Moreira, do loteamento Jardim Esmeraldina.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 01 de abril de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.891, de 1 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2026-00579",
+   "short": "LC 579/2026",
+   "title": "Lei Complementar nº 579, de 1 de abril de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57952",
+   "first_law": "lc-2026-00579",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-02",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/57952/lei_complementar_no_579_-_2026.pdf",
+     "sha256": "ff42bed40199d002caee1e4da682985faf58906d9926638cbda405873641295b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 579, DE 1 DE ABRIL DE 2026 Altera a Lei nº 5.612, de 16 de outubro de 1985, que \"desincorpora da classe de bens públicos de uso comum do povo e transfere para a de bens patrimoniais área de propriedade municipal e autoriza a doação à Casa dos Espíritos para a construção de asilo\" O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei nº 5.612, de 16 de outubro de 1985, passa a vigorar com a seguinte alteração:\n\"Art. 1º Fica desincorporada da classe de bens públicos de uso comum do povo e transferida para a de bens patrimoniais a área de propriedade da Prefeitura Municipal de Campinas identificada pela Praça 12 (sistema de recreio) do loteamento denominado Jardim Santa Genebra - 1ª Gleba, Quarteirão 08439 do Cadastro Municipal, na cidade e comarca de Campinas - SP, 2ª Circunscrição Imobiliária, com as seguintes medidas, confrontações e área: tem início no ponto 1 (coordenadas X=288281,6 e Y=7471183,6), localizado no alinhamento da Rua Alfredo Borges Teixeira, e segue por 20,14m em curva à direita de raio 15,31m até o ponto 2 (coordenadas X=288299,3 e Y=7471189,6), na confluência da Rua Alfredo Borges Teixeira com a Rua Marquês de Abrantes; segue por 16,53m até o ponto 3 (coordenadas X=288314,7 e Y=7471183,5), pelo alinhamento da Rua Marquês de Abrantes; deflete à direita e segue por 21,04m em curva à direita de raio 13,76m até o ponto 4 (coordenadas X=288321,5 e Y=7471165,7), na confluência da Rua Marquês de Abrantes com a Rua Domingos Borges de Barros; segue por 127,85m até o ponto 5 (coordenadas X=288279,5 e Y=7471044,9), pelo alinhamento da Rua Domingos Borges de Barros; deflete à direita e segue por 16,87m em curva à direita de raio 14,71m até o ponto 6 (coordenadas X=288266,6 e Y=7471035,5), na confluência da Rua Domingos Borges de Barros com a Rua Adolfo Caminha; segue por 67,62m até o ponto 7 (coordenadas X=288199,2 e Y=7471040,5), pelo alinhamento da Rua Adolfo Texto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 2 de abril de 2026 Caminha; deflete à direita e segue por 17,81m em curva à direita de raio 10,14m até o ponto 8 (coordenadas X=288193,1 e Y=7471054,9), na confluência da Rua Adolfo Caminha com a Rua Alfredo Borges Teixeira; segue por 156,20m até o ponto 1, pelo alinhamento da Rua Alfredo Borges Teixeira, fechando o perímetro e encerrando uma área de 10.265,67m².\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei Complementar entra em vigor na data de sua publicação.\nCampinas, 01 de abril de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 579, de 1 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-16890",
+   "short": "Lei 16890/2026",
+   "title": "Lei nº 16.890, de 23 de março de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57896",
+   "first_law": "lei-2026-16890",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-24",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/57896/lei_no_16.890-2026.pdf",
+     "sha256": "bdc2352c777329770b007532b425c0788446a540c2afa5b98954e3ef384dfd31",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.890, DE 23 DE MARÇO DE 2026 Denomina Avenida Eduardo Girotto uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Avenida Eduardo Girotto a Avenida 1 (lados A e B) do loteamento Jatiúna, com início na divisa do loteamento e término, do lado A, na divisa do loteamento com a diretriz viária da Gleba 53 e, do lado B, na Avenida Antonio Jonas, no loteamento Residencial Galeria Garden.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 23 de março de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.890, de 23 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-16889",
+   "short": "Lei 16889/2026",
+   "title": "Lei nº 16.889, de 23 de março de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57895",
+   "first_law": "lei-2026-16889",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-24",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/57895/lei_no_16.889-2026.pdf",
+     "sha256": "c9dd757f0b7f9c07373b8744bdaaae3e72177c949781f2a1e8970db8117b59d9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.889, DE 23 DE MARÇO DE 2026 Inclui o festival gastronômico Campinas Restaurant Week no calendário oficial de eventos do município de Campinas O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica incluído no calendário oficial de eventos do município de Campinas o festival gastronômico Campinas Restaurant Week, realizado anualmente em duas edições, uma no primeiro semestre, entre os meses de março e abril, e outra no segundo semestre, entre os meses de setembro e outubro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os órgãos municipais competentes deverão adotar as providências administrativas necessárias para o cumprimento desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 23 de março de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.889, de 23 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-16888",
+   "short": "Lei 16888/2026",
+   "title": "Lei nº 16.888, de 23 de março de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57894",
+   "first_law": "lei-2026-16888",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-24",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/57894/lei_no_16.888-2026.pdf",
+     "sha256": "34afbed08e194f77f7a2b4ccb550abff17ba4b2ac6fc734e79a3bc3597cce914",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.888, DE 23 DE MARÇO DE 2026 Denomina Praça Adailton de Freitas Wanderley - Chefia uma praça pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam estabelecidas as seguintes denominações para as vias públicas descritas, localizadas no loteamento Alphaville Dom Pedro Zero:\nI - Alameda dos Cafeeiros: Rua 01, com início na Rua Claudio Rodrigues Batata (Rua 04) e término no cul-de-sac entre as quadras H e I, ambos no mesmo loteamento;\nII - Alameda das Eritrinas: Rua 06, com início na Rua Dr. Antonio Carlos Tognolo (Rua 02) e término na Rua 03, ambas no mesmo loteamento;\nIII - Alameda das Frésias: Rua 12, com início na Rua 09 e término na Rua 10, ambas no mesmo loteamento;\nIV - Alameda das Lobélias: Rua 13, com início na Rua 09 e término na Rua 10, ambas no mesmo loteamento;\nV - Alameda dos Alissos: Rua 18 e Rua 14, com início na Rua José Ferrarezzo de Souza (Rua 08) e término na Rua 15, ambas no mesmo loteamento;\nVI - Alameda das Liatrises: Rua 23, com início na Rua 25 e término na Rua 21, ambas no mesmo loteamento;\nVII - Alameda dos Jiquiris: Rua 24, com início na Rua 25 e término na Área Verde 07, ambas no mesmo loteamento;\nVIII - Alameda das Pacovás: Rua 25, com início na Rua 24 e término no Sistema de Lazer 13, ambos no mesmo loteamento.\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 24 de março de 2026\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 23 de março de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.888, de 23 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-16887",
+   "short": "Lei 16887/2026",
+   "title": "Lei nº 16.887, de 23 de março de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57893",
+   "first_law": "lei-2026-16887",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-24",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/57893/lei_no_16.887-2026.pdf",
+     "sha256": "21297d2d1fe328bea63c5bff25d7700522b7841ffc6b5b78890daa7db6dc1942",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.887, DE 23 DE MARÇO DE 2026 Denomina Praça Adailton de Freitas Wanderley - Chefia uma praça pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Praça Adailton de Freitas Wanderley - Chefia a Praça 7 (Quarteirão 11399, Código Cartográfico 4311.54.72.0020, com área de 12.941,94m²) do loteamento Ville Sainte Anne, situada entre a Avenida Cecília Ignêz Sigolo Bonin (Avenida 2), a Avenida Dr. Mauricio Paes Leme Henry (Avenida 3), a Rua 15, a Rua 16, a Quadra F1 e a Quadra G1, todas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 23 de março de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.887, de 23 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-16886",
+   "short": "Lei 16886/2026",
+   "title": "Lei nº 16.886, de 23 de março de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57892",
+   "first_law": "lei-2026-16886",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-24",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/57892/lei_no_16.886-2026.pdf",
+     "sha256": "bf5eff8dcd976ca27c712839a43fe3ddc392ac5d2c3792fcccd69bd04f5b10de",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.886, DE 23 DE MARÇO DE 2026 Inclui o Circuito de Corridas dos Distritos no calendário oficial de eventos do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica incluído no calendário oficial de eventos do município de Campinas o Circuito de Corridas dos Distritos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A quantidade de etapas, as datas e os locais de realização do Circuito de Corridas dos Distritos serão definidos pela Secretaria Municipal de Esportes e Lazer.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os órgãos municipais competentes deverão tomar as devidas providências administrativas para o cumprimento desta Lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 23 de março de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.886, de 23 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-16885",
+   "short": "Lei 16885/2026",
+   "title": "Lei nº 16.885, de 23 de março de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57891",
+   "first_law": "lei-2026-16885",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-24",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/57891/lei_no_16.885-2026.pdf",
+     "sha256": "278d43a9700cc6b1d2907b72dd7867c8dd0bd6d7cf6618c88237579e1980e045",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.885, DE 23 DE MARÇO DE 2026 Inclui a Corrida da Catedral Metropolitana no calendário oficial de eventos do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica incluída, no calendário oficial de eventos do município de Campinas, a Corrida da Catedral Metropolitana, a ser realizada anualmente no mês de dezembro, em comemoração ao Dia de Nossa Senhora da Conceição, padroeira de Campinas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os órgãos municipais competentes deverão tomar as devidas providências administrativas para o cumprimento desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 23 de março de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.885, de 23 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-16884",
+   "short": "Lei 16884/2026",
+   "title": "Lei nº 16.884, de 23 de março de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57890",
+   "first_law": "lei-2026-16884",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-24",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/57890/lei_no_16.884-2026.pdf",
+     "sha256": "cb2b66c2793dd3847852e628821c97592b433dfbdf4ae5714df8f7155df7ecbd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.884, DE 23 DE MARÇO DE 2026 Denomina Espaço Criança Théo Coelho Lima Silva uma área pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Espaço Criança Théo Coelho Lima Silva a área do Parque Portugal - Arquiteto Denis Roberto Castro Perez destinada ao lazer infantil próxima ao Espaço Municipal Afrânio Ferreira Júnior (antigo kartódromo).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 23 de março de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.884, de 23 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-16882",
+   "short": "Lei 16882/2026",
+   "title": "Lei nº 16.882, de 13 de março de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57848",
+   "first_law": "lei-2026-16882",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-16",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/57848/lei_no_16.882-2026.pdf",
+     "sha256": "9ad2570491a1ec5d98d86411a272565eb38610f75056c2ebed1637a4c47eee24",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.882, DE 13 DE MARÇO DE 2026 Denomina Rua Jandyra Pavan Mingatto uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Jandyra Pavan Mingatto a Rua 38 do loteamento Ville Sainte Anne, com início na Rua 7 e término na Rua 41, ambas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 13 de março de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.882, de 13 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-16881",
+   "short": "Lei 16881/2026",
+   "title": "Lei nº 16.881, de 13 de março de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57847",
+   "first_law": "lei-2026-16881",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-16",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/57847/lei_no_16.881-2026.pdf",
+     "sha256": "1035b929363cf5db428651b816285f8c480954cfa7a33e9b57e96bd6490b42b6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.881, DE 13 DE MARÇO DE 2026 Altera a Lei nº 14.397, de 18 de setembro de 2012, que \"torna obrigatória a permanência de monitor nos estabelecimentos comerciais que disponibilizam brinquedoteca para as crianças e dá outras providências\".\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica alterado o art. 2º da Lei nº 14.397, de 18 de setembro de 2012, que passa a vigorar com a seguinte redação:\n\"Art. 2º Os estabelecimentos comerciais deverão afixar, em local visível, cartaz ou placa informando a disponibilização de monitores na brinquedoteca e o regramento de uso desse espaço, de acordo com os critérios de altura mínima e máxima e de limite de peso das crianças, considerando as especificações técnicas de cada brinquedo e seguindo a classificação etária disposta no Estatuto da Criança e do Adolescente - ECA.\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica a cargo do Poder Executivo, no que couber, regulamentar esta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Ficam revogadas as disposições em contrário.\nCampinas, 13 de março de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.881, de 13 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-16880",
+   "short": "Lei 16880/2026",
+   "title": "Lei nº 16.880, de 13 de março de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57846",
+   "first_law": "lei-2026-16880",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-16",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/57846/lei_no_16.880-2026.pdf",
+     "sha256": "67cd30c450beb3770bb2601a98a08ef27052bfc81dd4523cb3e74400294f3d74",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.880, DE 13 DE MARÇO DE 2026 Denomina Rua Antônia Maria Sasaki uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Antônia Maria Sasaki a Rua 42 do loteamento Reserva Dom Pedro, com início na Rua 39 e término na Rotatória 3, ambas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 13 de março de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.880, de 13 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-16879",
+   "short": "Lei 16879/2026",
+   "title": "Lei nº 16.879, de 13 de março de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57845",
+   "first_law": "lei-2026-16879",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-16",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/57845/lei_no_16.879-2026.pdf",
+     "sha256": "7f7ecbfbfae4b84d855530d0a904905e37765ed659d93ea05123f1a8740e3475",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.879, DE 13 DE MARÇO DE 2026 Denomina Avenida Antonio Rafful Kanawaty uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Avenida Antonio Rafful Kanawaty a Avenida 1 do loteamento Ville Sainte Anne, com início na divisa do loteamento próxima à Rodovia Heitor Penteado e término na Rua 4 do mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 13 de março de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.879, de 13 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-16878",
+   "short": "Lei 16878/2026",
+   "title": "Lei nº 16.878, de 13 de março de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57844",
+   "first_law": "lei-2026-16878",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-16",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/57844/lei_no_16.878-2026.pdf",
+     "sha256": "bc6a7369de700a432db01a17b3fb3a383aca37ac6323afe47a7c0c591342a571",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.878, DE 13 DE MARÇO DE 2026 Dispõe sobre o Fundo de Investimentos Culturais do Município de Campinas - FICC, revoga a Lei nº 12.355, de 10 de setembro de 2005, e dá outras providências.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Fundo de Investimentos Culturais do Município de Campinas - FICC, instituído pela Lei nº 12.355, de 10 de setembro de 2005, é destinado a apoiar projetos estritamente artísticos ou culturais de iniciativa de pessoas físicas ou de pessoas jurídicas de direito público ou privado, observadas as diretrizes de aplicação dos recursos deliberadas pelo Conselho Municipal de Política Cultural, na forma dos incisos VIII ? XVI do art. 4º da Lei nº 15.999, de 7 de outubro de 2020, bem como sua integração às instâncias de articulação, pactuação e deliberação do Sistema Municipal de Cultura de Campinas, nos termos do art. 30 da Lei nº 15.998, de 7 de outubro de 2020.\nParágrafo único. O FICC fica vinculado à Secretaria Municipal de Cultura e Turismo, órgão ao qual compete a sua gestão.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Compete ao FICC:\nI - apoiar a criação, pesquisa, produção, valorização e difusão das manifestações culturais, com base no pluralismo e na diversidade de expressão;\nII - promover o livre acesso da população aos bens, espaços, atividades e serviços culturais;\nIII - estimular o desenvolvimento cultural do município em todas as suas regiões, de maneira equilibrada, considerando o planejamento e a qualidade das ações culturais;\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 16 de março de 2026\nIV - apoiar as ações de preservação e recuperação do patrimônio cultural tangível e intangível do município;\nV - incentivar a pesquisa, a iniciação artístico-cultural, a continuidade de projetos da comunidade de relevância cultural e a divulgação do conhecimento, em especial sobre a organização da cultura e a renovação das linguagens artísticas;\nVI - incentivar o aperfeiçoamento de artistas e técnicos das diversas áreas de expressão da cultura;\nVII - promover o intercâmbio e a circulação de bens e atividades culturais com outros municípios, estados e países, destacando a produção campineira;\nVIII - valorizar os modos de fazer, criar e viver dos diferentes grupos formadores da sociedade;\nIX - definir diretrizes para a política de fomento, de acordo com a Lei nº 15.997, de 7 de outubro de 2020 - Plano Municipal de Cultura de Campinas;\nX - definir diretrizes para a política de fomento, nos termos da Lei Federal nº 14.903, de 27 de junho de 2024 - Marco Regulatório do Fomento à Cultura.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os projetos a serem financiados pelo FICC incentivarão a produção artística e cultural no município de Campinas, enquadrando-se nas áreas previstas no decreto regulamentador desta Lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Aplicam-se, no que couber e na ausência de norma específica, as disposições da Lei Federal nº 14.903, de 27 de junho de 2024 - Marco Regulatório do Fomento à Cultura, aos instrumentos de fomento, editais, termos e demais ajustes celebrados no âmbito do FIC?.\nParágrafo único. Para a seleção dos projetos que serão financiados pelo FICC, a Secretaria Municipal de Cultura e Turismo realizará chamamento público, cujo edital estabelecerá as condições, critérios e penalidades, na forma do decreto regulamentador desta Lei.\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 16 de março de 2026\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Constituem receitas do FICC:\nI - transferência à conta do Orçamento Geral do Município;\nII - auxílios, subvenções e outras contribuições de entidades públicas ou privadas, nacionais ou estrangeiras;\nIII - rendimentos de aplicações financeiras;\nIV - doações e legados;\nV - multas previstas no regulamento;\nVI - devolução prevista na alínea \"a\" do inciso IV do art. 21 desta Lei;\nVII - outros recursos a ele destinados e quaisquer outras rendas obtidas; VIII - receitas de eventos, atividades ou promoções realizadas com a finalidade de angariar recursos para o FICC;\nIX - receitas provenientes de ações realizadas com patrocínio do FICC.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º As diretrizes do FICC seguirão resolução fixada pelo Conselho Municipal de Política Cultural, na forma dos incisos VIII e XVI do art. 4º da Lei nº 15.999, de 7 de outubro de 2020, bem como sua integração às instâncias de articulação, pactuação e deliberação do Sistema Municipal de Cultura de Campinas, nos termos do art. 30 da Lei nº 15.998, de 7 de outubro de 2020.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O FICC será administrado pelo Conselho de Administração, integrado por 4 (quatro) membros, nomeados pelo Prefeito.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Integrarão o Conselho de Administração:\nI - o Secretário Municipal de Cultura e Turismo, como presidente;\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 16 de março de 2026\nII - 1 (um) representante da Coordenadoria Departamental de Gestão de Editais de Fomento, da Secretaria Municipal de Cultura e Turismo;\nIII - 1 (um) representante da Coordenadoria Departamental Orçamentária e Financeira, da Secretaria Municipal de Cultura e Turismo;\nIV - 1 (um) representante da Secretaria Municipal de Finanças.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Compete ao Conselho de Administração:\nI - administrar, promover o desenvolvimento e o cumprimento das finalidades do FICC; II - receber os adiantamentos das dotações orçamentárias que forem destinadas ao FICC;\nIII - administrar e fiscalizar a arrecadação da receita e o seu recolhimento ao FICC;\nIV - aplicar os recursos financeiros de acordo com as suas finalidades; V - autorizar despesas;\nVI - opinar na aceitação de doações, legados, subvenções e contribuições de qualquer natureza que tenham destinação especial ou condicional;\nVII - examinar e aprovar as prestações de contas do presidente;\nVIII - opinar, quanto ao mérito, na aceitação de doações de bens móveis e imóveis;\nIX - elaborar o seu regimento interno.\nParágrafo único. As decisões do Conselho de Administração serão tomadas por maioria simples dos votos.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Os recursos relativos à Conta do Orçamento Geral do Município de Campinas para o FICC deverão estar previstos em orçamento.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. À Secretaria Municipal de Finanças incumbe:\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 16 de março de 2026\nI - promover o efetivo repasse dos recursos estabelecidos pelo art. 9º para conta específica do FICC;\nII - disciplinar, em obediência ao disposto nesta Lei e em seu regulamento:\na) os controles fiscais e contábeis necessários à arrecadação dos recursos;\nb) outros casos afetos à esfera de sua competência que, direta ou indiretamente, tenham relação com o FICC.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. A Secretaria Municipal de Cultura e Turismo divulgará, semestralmente, no Diário Oficial do Município, o demonstrativo contábil, informando:\nI - recursos arrecadados ou recebidos no trimestre;\nII - recursos utilizados por trimestre;\nIII - saldo de recursos disponíveis.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. Fica determinada a abertura de conta-corrente, única e específica, na qual constará o nome do proponente, em instituição financeira de crédito oficial, para o recebimento e a movimentação dos recursos financeiros a serem repassados pelo FICC.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. Os recursos serão aplicados considerando as áreas de interesse, a interação artística e cultural e os valores a serem investidos por segmento, visando garantir a integração das políticas culturais implementadas no município.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. Caberá à Secretaria Municipal de Cultura e Turismo implementar o plano de ação cultural, considerando o processo de aplicação dos recursos destinados à comunidade, efetivado de acordo com o cronograma dos recursos auferidos pelo FICC, garantida a ampla publicidade.\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 16 de março de 2026\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. Após a aprovação do projeto não será permitida a transferência de titularidade, salvo em casos de falecimento ou invalidez do proponente e quando ocorrer o desligamento do dirigente da entidade ou empresa.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. Os benefícios do FICC não poderão ser concedidos a projeto cujo proponente:\nI - esteja inadimplente com a Fazenda Pública Municipal;\nII - esteja inadimplente com prestação de contas de projeto cultural em edições anteriores do FICC; III - não tenha domicílio no município de Campinas;\nIV - seja servidor público municipal;\nV - esteja direta ou indiretamente envolvido no chamamento ou na seleção, ou mantenha situação que possa configurar conflito de interesses;\nVI - seja pessoa jurídica não governamental que tenha, na composição de sua diretoria, pessoas que se enquadrem nos incisos II ou V deste artigo.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. Os recursos do FICC poderão ser aplicados em intervenção, construção ou conservação de bens imóveis, na forma do decreto regulamentador desta Lei, e para projetos na área de patrimônio cultural previamente validados pelos órgãos competentes.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19. Os recursos do FICC poderão ser aplicados na aquisição de materiais permanentes, desde que sejam imprescindíveis para a execução do projeto, na forma do decreto regulamentador desta Lei.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20. Deverão ser prestadas contas ao Município de Campinas dos recursos financeiros recebidos pelo proponente, na forma do decreto regulamentador desta Lei.\nParágrafo único. A prestação de contas visa a comprovar a utilização dos recursos alocados aos projetos culturais incentivados, bem como possibilitar a avaliação, pela Secretaria Municipal de Cultura e Turismo, dos resultados esperados e atingidos, dos Texto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 16 de março de 2026 objetivos previstos e alcançados, dos custos estimados e reais, da repercussão da iniciativa na sociedade e demais compromissos assumidos pelo proponente.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21. A não apresentação da prestação de contas implicará o cancelamento do repasse das demais parcelas previstas no cronograma de desembolso e a aplicação das sanções previstas.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "Art. 22. A Secretaria Municipal de Cultura e Turismo, órgão responsável pela análise da prestação de contas, poderá:\nI - solicitar documentação complementar;\nII - aprovar sem ressalvas a prestação de contas, quando o objeto for realizado integralmente;\nIII - aprovar com ressalvas a prestação de contas, quando comprovada a realização da ação cultural, mas verificada inadequação na execução do objeto ou na execução financeira, sem má-fé;\nIV - rejeitar a prestação de contas, total ou parcialmente, e determinar uma das seguintes medidas:\na) devolução de recursos em valor proporcional à inexecução de objeto verificada;\nb) pagamento de multa, nos termos do decreto regulamentador desta Lei;\nc) suspensão da possibilidade de celebrar novo instrumento, nos termos do decreto regulamentador desta Lei.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "Art. 23. A Secretaria Municipal de Cultura e Turismo publicará, no Diário Oficial do Município de Campinas, os projetos que tiverem as prestações de contas aprovadas ou rejeitadas, acompanhados dos nomes dos proponentes e dos valores investidos.\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "Art. 24. Serão considerados inadimplentes com o FICC os proponentes que não apresentarem a prestação de contas ou que tiverem suas contas rejeitadas, Texto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 16 de março de 2026 sujeitando-se às seguintes sanções, graduadas conforme a gravidade, sem prejuízo de outras cominações cíveis e criminais aplicáveis:\nI - advertência;\nII - suspensão e paralisação do projeto em execução, com tomada de contas quando cabível;\nIII - suspensão da análise e arquivamento de projetos que envolvam seus nomes e que estejam tramitando no FICC;\nIV - impedimento de celebrar novos instrumentos de fomento do FIC?.\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "Art. 25. A utilização indevida dos recursos financeiros recebidos na forma desta Lei sujeitará o proponente ao ressarcimento do valor proporcional à inexecução do objeto ao FICC, devidamente atualizado, sem prejuízo da aplicação cumulativa das sanções previstas no decreto regulamentador desta Lei.\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "Art. 26. Os projetos aprovados deverão divulgar, obrigatoriamente, em todos os produtos culturais, espetáculos, atividades, comunicações, convites, peças publicitárias audiovisuais e escritas, o apoio institucional da Prefeitura Municipal de Campinas, da Secretaria Municipal de Cultura e Turismo e do FICC, na forma do decreto regulamentador desta Lei.\n"
+      },
+      "art-0027": {
+       "label": "Art. 27",
+       "kind": "article",
+       "text": "Art. 27. Nos anos subsequentes, os projetos já aprovados e desenvolvidos anteriormente e que forem concorrer novamente aos benefícios do investimento cultural com repetição de seus conteúdos fundamentais deverão anexar um relatório de atividades contendo as ações previstas e executadas, bem como explicitar os novos conteúdos e benefícios planejados para a continuidade.\n"
+      },
+      "art-0028": {
+       "label": "Art. 28",
+       "kind": "article",
+       "text": "Art. 28. Para os efeitos desta Lei, consideram-se:\nI - projeto artístico e/ou cultural: proposta de realização de obra, ação ou evento específico ao desenvolvimento artístico e cultural e/ou à preservação do patrimônio cultural do município de Campinas;\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 16 de março de 2026\nII - proponente: pessoa física ou jurídica residente ou estabelecida no município de Campinas há mais de dois anos e responsável pelo planejamento, controle e organização do projeto artístico e/ou cultural;\nIII - parecerista: profissional com atuação comprovada em área específica da produção e difusão cultural responsável pela análise dos projetos culturais e emissão de pareceres técnicos, podendo atuar em comissão de seleção;\nIV - produto cultural: bem ou manifestação cultural de qualquer espécie resultante do projeto aprovado;\nV - evento: acontecimento de caráter artístico e/ou cultural de existência limitada a sua realização ou exibição.\n"
+      },
+      "art-0029": {
+       "label": "Art. 29",
+       "kind": "article",
+       "text": "Art. 29. Fica autorizada a despesa de 790.000 (setecentas e noventa mil) Unidades Fiscais de Campinas - UFICs para a implementação do FICC, que onerarão dotações orçamentárias próprias a serem consignadas no exercício de 2026 e anos seguintes, suplementadas e remanejadas, se necessário.\n"
+      },
+      "art-0030": {
+       "label": "Art. 30",
+       "kind": "article",
+       "text": "Art. 30. Fica revogada a Lei nº 12.355, de 10 de setembro de 2005.\n"
+      },
+      "art-0031": {
+       "label": "Art. 31",
+       "kind": "article",
+       "text": "Art. 31. O Poder Executivo regulamentará esta Lei no prazo de trinta dias contados da data de sua publicação.\n"
+      },
+      "art-0032": {
+       "label": "Art. 32",
+       "kind": "article",
+       "text": "Art. 32. Esta Lei entra em vigor na data de sua publicação.\nCampinas, 13 de março de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.878, de 13 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-16877",
+   "short": "Lei 16877/2026",
+   "title": "Lei nº 16.877, de 13 de março de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57843",
+   "first_law": "lei-2026-16877",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-16",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/57843/lei_no_16.877-2026.pdf",
+     "sha256": "6f8bcf1728f29626ced5386e6c6e951f2db5f325e74828def560288d87f9778a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.877, DE 13 DE MARÇO DE 2026 Institui a Lei Larissa, que dispõe sobre a utilização das faixas exclusivas para ônibus de transporte coletivo urbano por veículos que prestam serviços ao Programa de Acessibilidade Inclusiva - PAI e ao Serviço Especial Conveniado - SEC Ligado, por vans escolares adaptadas e por táxis e dá outras providências.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída a Lei Larissa, que dispõe sobre a utilização das faixas exclusivas para ônibus de transporte coletivo urbano por veículos, conforme previsto nesta Lei.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Todos os veículos poderão utilizar as faixas exclusivas para ônibus, exceto as destinadas ao BRT, no período das vinte e uma horas às cinco horas e trinta minutos, em qualquer dia da semana.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os táxis poderão utilizar as faixas exclusivas para ônibus, exceto as destinadas ao BRT, em quaisquer horário e dia da semana.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Os veículos que prestam serviços de transporte para pessoas com necessidades específicas poderão utilizar as faixas exclusivas para ônibus, exceto as destinadas ao BRT, durante o horário de funcionamento desses serviços.\n§ 1º Entendem-se por serviços de transporte para pessoas com necessidades específicas, para o fim de aplicação desta Lei, os serviços destinados a transportar pessoas com transtorno do espectro autista, pessoas com deficiência física, mental, intelectual, psicossocial ou múltipla e pessoas com paralisia cerebral, compreendendo:\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 16 de março de 2026\nI - os veículos que prestam serviço ao Programa de Acessibilidade Inclusiva - PAI;\nII - os veículos que prestam serviço ao Serviço Especial Conveniado - SEC Ligado;\nIII - as vans escolares adaptadas para o transporte de pessoas com deficiência, pessoas com transtorno do espectro autista e pessoas com paralisia cerebral.\n§ 2º É obrigatório o cadastro dos veículos indicados nos incisos I, II e III do § 1º deste artigo na Secretaria Municipal de Transportes de Campinas.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Os veículos referidos nesta Lei poderão utilizar as faixas exclusivas para ônibus, exceto as destinadas ao BRT, independentemente de estarem transportando passageiros.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Fica proibida a realização, nas faixas exclusivas para ônibus, de embarque e desembarque de passageiros dos veículos de que trata esta Lei.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O Poder Executivo regulamentará, no que couber, a presente Lei.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Fica revogada a Lei nº 13.906, de 21 de setembro de 2010.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.877, de 13 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-16876",
+   "short": "Lei 16876/2026",
+   "title": "Lei nº 16.876, de 4 de março de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57801",
+   "first_law": "lei-2026-16876",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-05",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/57801/lei_no_16.876-2026.pdf",
+     "sha256": "711eb446b7c64a8b8f1bfac752aa7db21a1e00e8b5ac56232e5afbd66fe6d890",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.876, DE 4 DE MARÇO DE 2026 Denomina Rua José Eduardo Peressinoto uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua José Eduardo Peressinoto a Rua 19 do loteamento Residencial Terras de São Francisco, com início na Rua 11 e término na Rua João Batista de Souza Neto, ambas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 04 de março de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.876, de 4 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-16875",
+   "short": "Lei 16875/2026",
+   "title": "Lei nº 16.875, de 4 de março de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57800",
+   "first_law": "lei-2026-16875",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-05",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/57800/lei_no_16.875-2026.pdf",
+     "sha256": "4a446d5684ffca6464804755d1db22240f8e425135e54451d3fda0a43a252984",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.875, DE 4 DE MARÇO DE 2026 Denomina Avenida Maria de Lourdes Silva Oliveira uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Avenida Maria de Lourdes Silva Oliveira a Avenida 7 do loteamento Ville Sainte Anne, com início na Rua 50 e término na Rua 8, ambas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 04 de março de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.875, de 4 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-16874",
+   "short": "Lei 16874/2026",
+   "title": "Lei nº 16.874, de 4 de março de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57799",
+   "first_law": "lei-2026-16874",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-05",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/57799/lei_no_16.874-2026.pdf",
+     "sha256": "57a03d55f0bbd11bc3032a7a6ad3f36764bb5db7a9bfde9b2815a6016f3d5982",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.874, DE 4 DE MARÇO DE 2026 Denomina Rua Emilia Luci Pinto uma via pública do município de Campinas O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Emilia Luci Pinto a Rua 9 do loteamento Alphaville Dom Pedro Zero, com início na Rua José Ferrarezzo de Souza (Rua 8) e término na Rua 12, ambas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 4 de março de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.874, de 4 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-16873",
+   "short": "Lei 16873/2026",
+   "title": "Lei nº 16.873, de 4 de março de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57798",
+   "first_law": "lei-2026-16873",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-05",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/57798/lei_no_16.873-2026.pdf",
+     "sha256": "7f24c4cd39592c944f0d9b8c11f9b5c50201231389b71a5db9718d1f20de3d0d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.873, DE 4 DE MARÇO DE 2026 Denomina Praça Alcides Fanger uma praça pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Praça Alcides Fanger a Praça 5 (Quarteirão 16307, Código Cartográfico 3361.53.96.0001, com área de 2.046,17m²) do loteamento Núcleo Habitacional Vida Nova, situada entre a Rua Durval Pinheiro, a Rua Ignez Falson Pinheiro e a Rua Luzitânia Isabel Paes Segallio, todas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 4 de março de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.873, de 4 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-16872",
+   "short": "Lei 16872/2026",
+   "title": "Lei nº 16.872, de 27 de fevereiro de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57785",
+   "first_law": "lei-2026-16872",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-02",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/57785/lei_no_16.872-2026.pdf",
+     "sha256": "4129b623f8d174467f0091096912f8523bf18db99b465cae95e25ff9919ea5d3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.872, DE 27 DE FEVEREIRO DE 2026 Denomina Rua Adhemar Penha uma via pública do município de Campinas O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Adhemar Penha a Rua 10 do loteamento Residencial Vila Profeta, com início na Rua 18 e término na Rua 8, ambas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 27 de fevereiro de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.872, de 27 de fevereiro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-16871",
+   "short": "Lei 16871/2026",
+   "title": "Lei nº 16.871, de 27 de fevereiro de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57784",
+   "first_law": "lei-2026-16871",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-02",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/57784/lei_no_16.871-2026.pdf",
+     "sha256": "155c3044efd3d84359ab6a3e269bdde4701b49308ce7ef64f7ba19ea9cc35c30",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.871, DE 27 DE FEVEREIRO DE 2026 Denomina Rua Aída de Tullio Iglesias uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Aída de Tullio Iglesias a Rua 22 do loteamento Alphaville Dom Pedro Zero, com início na Rua 21 e término na Rua 25, ambas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 27 de fevereiro de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.871, de 27 de fevereiro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-16870",
+   "short": "Lei 16870/2026",
+   "title": "Lei nº 16.870, de 27 de fevereiro de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57783",
+   "first_law": "lei-2026-16870",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-02",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/57783/lei_no_16.870-2026.pdf",
+     "sha256": "7436e51f5dd76369533aa9f2731ca9095d05688ebd27415f4b93258d7baabd59",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.870, DE 27 DE FEVEREIRO DE 2026 Denomina Rua Amanda Santos Araujo e Rua Marta de Lima vias públicas do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam estabelecidas as seguintes denominações para as vias públicas descritas, localizadas no loteamento Residencial Vilas do Rio:\nI - Rua Amanda Santos Araujo: Rua 10, com início na Avenida 1 (Lado A) e término na divisa do loteamento;\nII - Rua Marta de Lima: Rua 12, com início e término na Rua 4 do mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 27 de fevereiro de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.870, de 27 de fevereiro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-16869",
+   "short": "Lei 16869/2026",
+   "title": "Lei nº 16.869, de 27 de fevereiro de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57782",
+   "first_law": "lei-2026-16869",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-02",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/57782/lei_no_16.869-2026.pdf",
+     "sha256": "5f1583b7dfa6341570f325bd86f5686bda908a658e2c382474264b69337a0634",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.869, DE 27 DE FEVEREIRO DE 2026 Denomina Rua Dorival Falco uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Dorival Falco a Rua 3 do loteamento Alphaville Dom Pedro Zero, com início na Rua 2 e término na Rua 7, ambas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 27 de fevereiro de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.869, de 27 de fevereiro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2026-00577",
+   "short": "LC 577/2026",
+   "title": "Lei Complementar nº 577, de 27 de fevereiro de 2026",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57781",
+   "first_law": "lc-2026-00577",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-02",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/57781/lei_complementar_no_577_-_2026.pdf",
+     "sha256": "2c650c2fcb7ae58bcdb00ff3c96fbdf6eaf16f26670b86529d799bafe5095cb3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 577, DE 27 DE FEVEREIRO DE 2026 Altera a Lei Complementar nº 501, de 2 de dezembro de 2024, que \"autoriza a doação de área de propriedade da Municipalidade à Fundação José Pedro de Oliveira para a criação de um corredor ecológico conectando a Unidade de Conservação ARIE Mata de Santa Genebra aos fragmentos de vegetação da Fazenda Rio das Pedras\" O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O art. 1º da Lei Complementar nº 501, de 2 de dezembro de 2024, passa a vigorar com a seguinte redação:\n\"Art. 1º Fica autorizada a doação à Fundação José Pedro de Oliveira - Mata de Santa Genebra da área de propriedade da Municipalidade constituída por parte destacada da Gleba 40C, do Quarteirão 30.012, no distrito de Barão Geraldo, inscrita sob a Matrícula nº 108.212 do 2º Cartório de Registro de Imóveis de Campinas, com as seguintes medidas, confrontações e área: partindo do ponto B2 (coordenadas X=284083.38 Y=7474548.10), segue por 12,26m em curva de raio 60,40m até o ponto C (coordenadas X=284072.54 Y=7474542.42); deflete à direita e segue por 40,40m até o ponto D (coordenadas X=284035.78 Y=7474525.68); deflete à esquerda e segue por 39,19m em curva de raio 98,10m até o ponto E (coordenadas X=284004.06 Y=7474503.10), confrontando até aqui com o prolongamento da Rua Célia Aparecida de Souza Bouffier (Gleba 40G); deflete à direita e segue por 43,20m até o ponto F (coordenadas X=283983.84 Y=7474541.29) confrontando com a Praça 2 do loteamento Bosque de Barão Geraldo; segue por 22,93m até o ponto G (coordenadas X=283973.11 Y=7474561.54) confrontando com a área reservada à Sociedade de Abastecimento de Água e Saneamento S/A - Sanasa; deflete à direita e passa a confrontar com córrego que divide a Gleba 40C com a área da Mata de Santa Genebra com as seguintes medidas: 10,87m até o ponto H (coordenadas Texto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 2 de março de 2026 X=283977.88 Y=7474571.32); deflete à direita e segue por 32,52m até o ponto I (coordenadas X=283995.45 Y=7474598.69); deflete à esquerda e segue por 12,86m até o ponto J (coordenadas X=284001.83 Y=7474609.85); deflete à esquerda e segue por 9,49m até o ponto K (coordenadas X=284006.02 Y=7474618.37); deflete à esquerda e segue por 6,61m até o ponto L (coordenadas X=284008.50 Y=7474624.49); deflete à esquerda e segue por 12,63m até o ponto M (coordenadas X=284010.83 Y=7474636.91); deflete à direita e segue por 3,15m até o ponto M1 (coordenadas X=284013.45 Y=7474638.64); deflete à direita e segue por 94,03m até o ponto B3 (coordenadas X=284068.01 Y=7474562.05) confrontando com parte da Gleba 40C ocupada por núcleo residencial não regularizado; deflete à esquerda e segue por 20,75m até o ponto inicial confrontando com o remanescente da Gleba 40C, encerrando a área de 6.994,72m², tudo conforme os elementos da Certidão Gráfica A2-0637.\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei Complementar entra em vigor na data de sua publicação.\nCampinas, 27 de fevereiro de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 577, de 27 de fevereiro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}

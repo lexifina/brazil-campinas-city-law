@@ -1,0 +1,2141 @@
+{
+ "country": {
+  "code": "BR-SP-CAMPINAS",
+  "name": "Campinas",
+  "slug": "brazil-campinas-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Campinas (SAPL)",
+   "email": "sapl@campinas.sp.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Campinas, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.campinas.sp.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Campinas, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.campinas.sp.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-01",
+   "licence": "Texts: Câmara Municipal de Campinas, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.campinas.sp.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "45 acts in this part."
+  }
+ ],
+ "laws": {
+  "lc-2025-00530": {
+   "label": "Lei Complementar nº 530, de 30 de junho de 2025",
+   "title": "DISPÕE SOBRE A DESAFETAÇÃO DE ÁREAS DE PRAÇA DA CLASSE DE BENS PÚBLICOS DE USO COMUM DO POVO E SUA AFETAÇÃO AO USO ESPECIAL, PARA A CONSTRUÇÃO E IMPLANTAÇÃO DE UNIDADES EDUCACIONAIS E DE SAÚDE, NO LOTEAMENTO VILLAGE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-06-30",
+   "published": "2025-07-01",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56620",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16762": {
+   "label": "Lei nº 16.762, de 26 de junho de 2025",
+   "title": "INSTITUI O DIA DO CAPITALISMO HUMANISTA NO CALENDÁRIO OFICIAL DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-06-26",
+   "published": "2025-06-27",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56607",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-00529": {
+   "label": "Lei Complementar nº 529, de 26 de junho de 2025",
+   "title": "DISPÕE SOBRE O REAJUSTE AOS SERVIDORES PÚBLICOS MUNICIPAIS E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2025-06-26",
+   "published": "2025-06-27",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56606",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16761": {
+   "label": "Lei nº 16.761, de 23 de junho de 2025",
+   "title": "DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL O INSTITUTO PARA DESENVOLVIMENTO SOCIAL NIRA NUNES DO AMARAL.",
+   "kind": "law",
+   "enacted": "2025-06-23",
+   "published": "2025-06-24",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56589",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16760": {
+   "label": "Lei nº 16.760, de 12 de junho de 2025",
+   "title": "DENOMINA PRAÇA JOSÉ BRITES FILHO UMA PRAÇA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-06-12",
+   "published": "2025-06-13",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56557",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16759": {
+   "label": "Lei nº 16.759, de 12 de junho de 2025",
+   "title": "DENOMINA CAMPO ARGEMIRO PIRES GOMES UM CAMPO DE FUTEBOL DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-06-12",
+   "published": "2025-06-13",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56556",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16758": {
+   "label": "Lei nº 16.758, de 12 de junho de 2025",
+   "title": "DENOMINA BOWL FÁBIO BREAK UMA PISTA DE SKATE DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-06-12",
+   "published": "2025-06-13",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56555",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16757": {
+   "label": "Lei nº 16.757, de 12 de junho de 2025",
+   "title": "DENOMINA VIAS PÚBLICAS DO LOTEAMENTO JARDIM CAIMAN, NO MUNICÍPIO DE CAMPINAS",
+   "kind": "law",
+   "enacted": "2025-06-12",
+   "published": "2025-06-13",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56554",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16756": {
+   "label": "Lei nº 16.756, de 12 de junho de 2025",
+   "title": "DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL A FILIAL DO INSTITUTO SEGUMED EM CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-06-12",
+   "published": "2025-06-13",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56553",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-00527": {
+   "label": "Lei Complementar nº 527, de 12 de junho de 2025",
+   "title": "DISPÕE SOBRE A CRIAÇÃO DE CARGOS PÚBLICOS DE PROVIMENTO EFETIVO DE AGENTE DE EDUCAÇÃO INFANTIL NA PREFEITURA MUNICIPAL DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-06-12",
+   "published": "2025-06-13",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56550",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-00526": {
+   "label": "Lei Complementar nº 526, de 12 de junho de 2025",
+   "title": "DESAFETA PARTES DA PRAÇA 15 DO LOTEAMENTO PARQUE UNIVERSITÁRIO DE VIRACOPOS DA CLASSE DE BENS PÚBLICOS DE USO COMUM DO POVO, A FIM DE REGULARIZAR EQUIPAMENTOS PÚBLICOS COMUNITÁRIOS.",
+   "kind": "law",
+   "enacted": "2025-06-12",
+   "published": "2025-06-13",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56549",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-00525": {
+   "label": "Lei Complementar nº 525, de 12 de junho de 2025",
+   "title": "ALTERA A LEI Nº 12.986, DE 28 DE JUNHO DE 2007, QUE \"DISPÕE SOBRE O PLANO DE CARGOS, CARREIRAS E VENCIMENTOS DA GUARDA MUNICIPAL DE CAMPINAS\".",
+   "kind": "law",
+   "enacted": "2025-06-12",
+   "published": "2025-06-13",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56548",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16755": {
+   "label": "Lei nº 16.755, de 5 de junho de 2025",
+   "title": "DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL O INSTITUTO 20 MIL AMIGOS.",
+   "kind": "law",
+   "enacted": "2025-06-05",
+   "published": "2025-06-06",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56520",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16754": {
+   "label": "Lei nº 16.754, de 5 de junho de 2025",
+   "title": "DENOMINA PRAÇA CARLA FAVERO KREIMER CUNHA LOPES UM SISTEMA DE LAZER DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-06-05",
+   "published": "2025-06-06",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56519",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16753": {
+   "label": "Lei nº 16.753, de 5 de junho de 2025",
+   "title": "DENOMINA ARENINHA ANTONIO FORNER UM CAMPO DE FUTEBOL DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-06-05",
+   "published": "2025-06-06",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56518",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16752": {
+   "label": "Lei nº 16.752, de 5 de junho de 2025",
+   "title": "DENOMINA ALIRIO COSTA DO NASCIMENTO UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-06-05",
+   "published": "2025-06-06",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56517",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16751": {
+   "label": "Lei nº 16.751, de 23 de maio de 2025",
+   "title": "DISPÕE SOBRE A ISENÇÃO DA TAXA DE ESTADIA EM PÁTIO DA EMDEC OU EM PÁTIO CONVENIADO PARA VEÍCULO APREENDIDO POR INFRAÇÃO DE TRÂNSITO NOS FINAIS DE SEMANA, FERIADOS E FERIADOS PROLONGADOS E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2025-05-23",
+   "published": "2025-05-26",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56482",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16750": {
+   "label": "Lei nº 16.750, de 23 de maio de 2025",
+   "title": "DENOMINA HOSPITAL DA MULHER DR. PEDRO SERAFIM NETO O CENTRO DE REFERÊNCIA DE ASSISTÊNCIA INTEGRAL DA MULHER - CRAIM DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-05-23",
+   "published": "2025-05-26",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56481",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16749": {
+   "label": "Lei nº 16.749, de 22 de maio de 2025",
+   "title": "DENOMINA RUA JOSÉ FERRAREZZO DE SOUZA UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-05-22",
+   "published": "2025-05-23",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56476",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16748": {
+   "label": "Lei nº 16.748, de 22 de maio de 2025",
+   "title": "DENOMINA PRAÇA FRANCISCO JOSÉ MONTEIRO DE BARROS UMA PRAÇA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-05-22",
+   "published": "2025-05-23",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56475",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16747": {
+   "label": "Lei nº 16.747, de 22 de maio de 2025",
+   "title": "AUTORIZA O PODER EXECUTIVO A REPASSAR RECURSOS ORIUNDOS DO FUNDO MUNICIPAL DOS DIREITOS DA CRIANÇA E DO ADOLESCENTE - FMDCA PARA FINANCIAMENTO DE PROJETOS APROVADOS POR DELIBERAÇÃO DO CONSELHO MUNICIPAL DOS DIREITOS DA CRIANÇA E DO ADOLESCENTE.",
+   "kind": "law",
+   "enacted": "2025-05-22",
+   "published": "2025-05-23",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56474",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16746": {
+   "label": "Lei nº 16.746, de 22 de maio de 2025",
+   "title": "DENOMINA PRAÇA GILDO PASCOAL FILHO UM SISTEMA DE LAZER DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-05-22",
+   "published": "2025-05-23",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56473",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-00524": {
+   "label": "Lei Complementar nº 524, de 22 de maio de 2025",
+   "title": "DISPÕE SOBRE A DESAFETAÇÃO E AUTORIZAÇÃO DA CONCESSÃO DE DIREITO REAL DE USO DA ÁREA INSTITUCIONAL 02 - EQUIPAMENTO PÚBLICO COMUNITÁRIO DO LOTEAMENTO RESIDENCIAL RESERVA DOM PEDRO, DE PROPRIEDADE DO MUNICÍPIO, À SOCIEDADE BRASILEIRA DE PESQUISA E ASSISTÊNCIA PARA REABILITAÇÃO CRANIOFACIAL - SOBRAPAR, NA FORMA QUE ESPECIFICA.",
+   "kind": "law",
+   "enacted": "2025-05-22",
+   "published": "2025-05-26",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56480",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16745": {
+   "label": "Lei nº 16.745, de 15 de maio de 2025",
+   "title": "DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL A ORGANIZAÇÃO CIVIL DE INTERESSE PÚBLICO DE ESPORTES E CULTURA JUVENTUS - ONG EC JUVENTUS.",
+   "kind": "law",
+   "enacted": "2025-05-15",
+   "published": "2025-05-16",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56450",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16744": {
+   "label": "Lei nº 16.744, de 15 de maio de 2025",
+   "title": "DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL O GRUPO DE APOIO AO ANIMAL DE RUA - GAAR.",
+   "kind": "law",
+   "enacted": "2025-05-15",
+   "published": "2025-05-16",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56449",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16743": {
+   "label": "Lei nº 16.743, de 15 de maio de 2025",
+   "title": "DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL O PROJETO HERBERT DE SOUZA.",
+   "kind": "law",
+   "enacted": "2025-05-15",
+   "published": "2025-05-16",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56448",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16742": {
+   "label": "Lei nº 16.742, de 15 de maio de 2025",
+   "title": "DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL A ASSOCIAÇÃO DOS MOTOCICLISTAS BODES DO ASFALTO CAMPINAS - AMBAC",
+   "kind": "law",
+   "enacted": "2025-05-15",
+   "published": "2025-05-16",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56447",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16741": {
+   "label": "Lei nº 16.741, de 15 de maio de 2025",
+   "title": "DENOMINA PRAÇA CLEMENTINA NUNES RISSI UMA PRAÇA PÚBLICA DO MUNICÍPIO DE CAMPINAS",
+   "kind": "law",
+   "enacted": "2025-05-15",
+   "published": "2025-05-16",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56446",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16740": {
+   "label": "Lei nº 16.740, de 15 de maio de 2025",
+   "title": "AUTORIZA ABERTURA DE CRÉDITO ADICIONAL ESPECIAL NO ORÇAMENTO DE 2025 DA CÂMARA MUNICIPAL DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-05-15",
+   "published": "2025-05-16",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56445",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16739": {
+   "label": "Lei nº 16.739, de 15 de maio de 2025",
+   "title": "DENOMINA PRAÇA AWANDERNAL CUNHA LOPES UM SISTEMA DE LAZER DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-05-15",
+   "published": "2025-05-16",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56444",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-00520": {
+   "label": "Lei Complementar nº 520, de 13 de maio de 2025",
+   "title": "ALTERA A LEI COMPLEMENTAR Nº 415, DE 1 DE JUNHO DE 2023, QUE \"AUTORIZA A PREFEITURA MUNICIPAL DE CAMPINAS A CONTRATAR PLANO DE MEDICAMENTOS PARA OS SERVIDORES PÚBLICOS ATIVOS E INATIVOS E PARA OS PENSIONISTAS DA PREFEITURA MUNICIPAL DE CAMPINAS QUE RECEBAM PROVENTOS E PENSÕES CUJO VALOR NÃO SEJA SUPERIOR AO TRIPLO DO PISO DOS SERVIDORES DO MUNICÍPIO\".",
+   "kind": "law",
+   "enacted": "2025-05-13",
+   "published": "2025-05-14",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56432",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16738": {
+   "label": "Lei nº 16.738, de 9 de maio de 2025",
+   "title": "DENOMINA PRAÇA MARIA FEITOZA DA COSTA UMA PRAÇA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-05-09",
+   "published": "2025-05-12",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56420",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16737": {
+   "label": "Lei nº 16.737, de 9 de maio de 2025",
+   "title": "DENOMINA RUA CARLOS ANDRÉ VICENTIN UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-05-09",
+   "published": "2025-05-12",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56419",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16736": {
+   "label": "Lei nº 16.736, de 9 de maio de 2025",
+   "title": "DENOMINA RUA ARISTIDES DA SILVA VIAS PÚBLICAS DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-05-09",
+   "published": "2025-05-12",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56418",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16735": {
+   "label": "Lei nº 16.735, de 9 de maio de 2025",
+   "title": "DENOMINA RUA MANOEL MORAES DE SANTANA UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-05-09",
+   "published": "2025-05-12",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56417",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16734": {
+   "label": "Lei nº 16.734, de 9 de maio de 2025",
+   "title": "DENOMINA RUA MIGUEL GARCIA BANHOS UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-05-09",
+   "published": "2025-05-12",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56416",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16733": {
+   "label": "Lei nº 16.733, de 9 de maio de 2025",
+   "title": "DENOMINA RUA EFIGÊNIA CAMILO DA SILVA UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-05-09",
+   "published": "2025-05-12",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56415",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16732": {
+   "label": "Lei nº 16.732, de 9 de maio de 2025",
+   "title": "DENOMINA RUA JOSÉ PAES DE LIMA UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-05-09",
+   "published": "2025-05-12",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56414",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16731": {
+   "label": "Lei nº 16.731, de 9 de maio de 2025",
+   "title": "DENOMINA PRAÇA DÉBORAH CARDOSO UMA PRAÇA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-05-09",
+   "published": "2025-05-12",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56413",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16730": {
+   "label": "Lei nº 16.730, de 9 de maio de 2025",
+   "title": "DENOMINA RUA ADYR JOSÉ BANNWART UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-05-09",
+   "published": "2025-05-12",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56412",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16729": {
+   "label": "Lei nº 16.729, de 30 de abril de 2025",
+   "title": "DENOMINA PRAÇA SAMUEL PEREIRA DOS SANTOS UM SISTEMA DE LAZER DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-04-30",
+   "published": "2025-05-05",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56378",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16728": {
+   "label": "Lei nº 16.728, de 30 de abril de 2025",
+   "title": "DENOMINA PRAÇA EXPEDICIONÁRIO JOAQUIM PEGORARO UM SISTEMA DE LAZER DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-04-30",
+   "published": "2025-05-05",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56377",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16727": {
+   "label": "Lei nº 16.727, de 30 de abril de 2025",
+   "title": "DENOMINA CAMPO DE FUTEBOL DE AREIA MESSIAS DA SILVA JUNIOR UM CAMPO DE FUTEBOL DE AREIA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-04-30",
+   "published": "2025-05-05",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56376",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16726": {
+   "label": "Lei nº 16.726, de 30 de abril de 2025",
+   "title": "FICA INCLUÍDO NO CALENDÁRIO OFICIAL DO MUNICÍPIO DE CAMPINAS O EVENTO CULTURAL E GASTRONÔMICO MOSTRA JAPÃO: FESTIVAL JAPONÊS, A SER REALIZADO ANUALMENTE NO MÊS DE AGOSTO.",
+   "kind": "law",
+   "enacted": "2025-04-30",
+   "published": "2025-05-05",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56375",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16725": {
+   "label": "Lei nº 16.725, de 30 de abril de 2025",
+   "title": "ALTERA O ART. 1º DA LEI Nº 16.625, DE 24 DE SETEMBRO DE 2024, QUE \"DENOMINA RUA FERNANDO FERREIRA IZIDORO UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS\".",
+   "kind": "law",
+   "enacted": "2025-04-30",
+   "published": "2025-05-05",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56374",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lc-2025-00530",
+   "short": "LC 530/2025",
+   "title": "Lei Complementar nº 530, de 30 de junho de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56620",
+   "first_law": "lc-2025-00530",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-07-01",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56620/lei_complementar_no_530_-_2025.pdf",
+     "sha256": "769b5f69a0cfaba7cd79076376878577137d2eeb8143086a9cfd0817ab612924",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 530, DE 30 DE JUNHO DE 2025 Dispõe sobre a desafetação de áreas de praça da classe de bens públicos de uso comum do povo e sua afetação ao uso especial, para a construção e implantação de unidades educacionais e de saúde, no loteamento Village Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam desincorporadas da classe de bens públicos de uso comum do povo e transferidas para a classe de bens de uso especial as partes destacadas da Praça 1 do loteamento Village Campinas, Quarteirão 15.328, a seguir descritas e caracterizadas:\nI - área destinada à implantação de escola de ensino infantil, com as seguintes medidas, confrontações e área: 24,37m de frente para a Rua Dr. Avelino Valente do Couto, mais 14,50m de frente para o Lote 1, mais 12,14m de frente para o Lote 19; 54,88m à direita do lote, confrontando com parte da Parte 3 da Praça 01; 47,54m à esquerda, confrontando com a Parte 4 da Praça 01; 45,09m ao fundo, confrontando com a Fazenda Monte d'Este, encerrando uma área de 2.447,51m²;\nII - área destinada à implantação de escola de ensino fundamental, identificada pelas seguintes medidas, confrontações e área: 28,00m de frente, pela Rua Dr.\nAristides Lopes Monteiro (antiga Rua 2A); do lado direito, 60,36m, confrontando com o Lote 19 do Quarteirão 15.183, deflete à direita e segue em linha reta por 47,54m, confrontando com a área descrita no inciso I deste artigo; do lado esquerdo, 59,59m, confrontando com o Lote 1 do Quarteirão 15.265, deflete à esquerda e segue em linha reta por 26,71m, confrontando com o remanescente da Praça 1; e, de fundo, 112,35m, deflete à esquerda e segue em linha reta por 41,47m, confrontando com propriedade da Fazenda Monte d'Este, encerrando uma área de 5.361,65m²;\nIII - área destinada à implantação de centro de saúde, com as seguintes medidas, confrontações e área: do ponto A (X=288835.64, Y=7481938.70), segue por 68,50m até atingir o ponto Z (X=288890.44, Y=7481980.24), Texto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 1º de julho de 2025 confrontando com a Avenida Francisco Cândido Xavier; deflete à esquerda por 26,00m até atingir o ponto Y (X=288873.58, Y=7482000.03), 16,00m até o ponto X (X=288863.20, Y=7482012.20) e 27,91m até o ponto W (X=288845.94, Y=7482032.47), tudo confrontando com o Lote 1; segue reto por 14,50m até o ponto V (X=288834.94, Y=7482045.38), confrontando com o Lote 18, e segue por mais 3,63m até o ponto V1 (X=288833.35, Y=7482047.24), confrontando com a Rua Dr. Avelino Valente do Couto; deflete à esquerda por 54,88m, confrontando com o remanescente da Parte 03 da Praça 01, até o ponto C1 (X=288787.73, Y=7482016.73); deflete à esquerda 49,48m até o ponto C (X=288813.62, Y=7481974.57), segue por mais 16,00m até o ponto B e por mais 25,08m até o ponto A (X=288835.64, Y=7481938.70), confrontando com a Fazenda Monte d'Este e fechando o perímetro, encerrando uma área de 5.532,48m².\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As áreas descritas no art. 1º desta Lei Complementar têm seu uso destinado a equipamentos públicos de educação e de saúde.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica revogada a Lei Complementar nº 392, de 23 de dezembro de 2022.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei Complementar entra em vigor na data de sua publicação.\nCampinas, 30 de junho de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 530, de 30 de junho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16762",
+   "short": "Lei 16762/2025",
+   "title": "Lei nº 16.762, de 26 de junho de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56607",
+   "first_law": "lei-2025-16762",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-06-27",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56607/lei_no_16.762-2025.pdf",
+     "sha256": "2259236a595462c8074b3a68e53307b445f1c1270a6c59990627116faa3776ec",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.762, DE 26 DE JUNHO DE 2025 Institui o Dia do Capitalismo Humanista no calendário oficial do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no calendário oficial do município de Campinas, o Dia do Capitalismo Humanista, a ser comemorado anualmente no dia 28 de junho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 26 de junho de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.762, de 26 de junho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-00529",
+   "short": "LC 529/2025",
+   "title": "Lei Complementar nº 529, de 26 de junho de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56606",
+   "first_law": "lc-2025-00529",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-06-27",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56606/lei_complementar_no_529_-_2025.pdf",
+     "sha256": "7b0fbbb245a10e61ecb9d8a4809eb0714c60617884e7b9f4bd2e558a3ade95ef",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 529, DE 26 DE JUNHO DE 2025 Dispõe sobre o reajuste aos servidores públicos municipais e dá outras providências.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam reajustados em 6% (seis por cento), a partir de maio de 2025, os padrões salariais e as demais parcelas remuneratórias dos cargos e empregos públicos.\nParágrafo único. O reajuste previsto no caput deste artigo não será aplicável aos vencimentos do prefeito municipal, vice-prefeito e secretários municipais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica assegurado o reajuste previsto no art. 1º desta Lei Complementar aos proventos dos servidores inativos e aos benefícios dos pensionistas do Instituto de Previdência Social do Município de Campinas - Camprev.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O valor do auxílio-refeição, para os servidores da ativa com jornada de trabalho igual ou superior a 20 (vinte) horas semanais, a partir de maio de 2025, será reajustado em 12,85% (doze inteiros e oitenta e cinco centésimos por cento), correspondente ao valor de R$ 2.000,11 (dois mil reais e onze centavos).\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O valor do auxílio nutricional concedido aos servidores aposentados e aos pensionistas com proventos e pensões não superiores a três vezes o piso dos servidores públicos municipais, correspondente ao menor vencimento-padrão fixado no Quadro Geral de Cargos do Anexo I - A - Quadro Geral da Lei nº 12.985, de 28 de junho de 2007, a partir de maio de 2025, será reajustado em 16,67% (dezesseis inteiros e sessenta e sete centésimos por cento), correspondente ao valor de R$ 350,01 (trezentos e cinquenta reais e um centavo).\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Ficam as autarquias e fundações públicas autorizadas a aplicar aos seus servidores, mediante ato próprio, as disposições contidas nesta Lei Complementar.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º As despesas decorrentes da execução desta Lei Complementar correrão por conta de dotações orçamentárias próprias, consignadas em orçamento, suplementadas se necessário.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei Complementar entra em vigor na data de sua publicação.\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 27 de junho de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 529, de 26 de junho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16761",
+   "short": "Lei 16761/2025",
+   "title": "Lei nº 16.761, de 23 de junho de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56589",
+   "first_law": "lei-2025-16761",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-06-24",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56589/lei_no_16.761-2025.pdf",
+     "sha256": "d0c62029ff964e7232898c64fcc7abef9349dc55bdab0e230152b5eb18f5971f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.761, DE 23 DE JUNHO DE 2025 Declara órgão de utilidade pública municipal o Instituto para Desenvolvimento Social Nira Nunes do Amaral.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarado órgão de utilidade pública municipal o Instituto para Desenvolvimento Social Nira Nunes do Amaral, associação sem fins lucrativos, localizada no município de Campinas - SP, inscrita no Cadastro Nacional da Pessoa Jurídica - CNPJ sob o número 49.452.966/0001-59.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 23 de junho de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.761, de 23 de junho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16760",
+   "short": "Lei 16760/2025",
+   "title": "Lei nº 16.760, de 12 de junho de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56557",
+   "first_law": "lei-2025-16760",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-06-13",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56557/lei_no_16.760-2025.pdf",
+     "sha256": "9fbedad1d31964b644f299855d19dc08663201eb4c244826900c720a63a07b04",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.760, DE 12 DE JUNHO DE 2025 Denomina Praça José Brites Filho uma praça pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Praça José Brites Filho a Praça B (Quarteirão 16.740, Código Cartográfico 3434.3228.0001, com área de 4.274,00m²) do loteamento Parque da Figueira, situada entre a Avenida Estados Unidos (Avenida 01), a Rua Torrinha (Rua 03) e os lados direito e esquerdo da Avenida Joaquim Payolla (Rua 26 e Rua 27).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 12 de junho de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.760, de 12 de junho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16759",
+   "short": "Lei 16759/2025",
+   "title": "Lei nº 16.759, de 12 de junho de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56556",
+   "first_law": "lei-2025-16759",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-06-13",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56556/lei_no_16.759-2025.pdf",
+     "sha256": "52c2bbc642f04d7ed917df661b3d2255c91afc342e2371dfca70c73d0d57e334",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.759, DE 12 DE JUNHO DE 2025 Denomina Campo Argemiro Pires Gomes um campo de futebol do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado Campo Argemiro Pires Gomes o campo de futebol localizado na Praça Maria Mãe do Povo, no Conjunto Habitacional Vila Padre Manoel da Nóbrega - 2ª Parte.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 12 de junho de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.759, de 12 de junho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16758",
+   "short": "Lei 16758/2025",
+   "title": "Lei nº 16.758, de 12 de junho de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56555",
+   "first_law": "lei-2025-16758",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-06-13",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56555/lei_no_16.758-2025.pdf",
+     "sha256": "039e24e3d9d5a55992acab640863ee465dc79c3d4d8eda8b82d38c1db5d5b0fd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.758, DE 12 DE JUNHO DE 2025 Denomina Bowl Fábio Break uma pista de skate do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Bowl Fábio Break a pista de skate do tipo bowl localizada no Parque Portugal - Arquiteto Denis Roberto Castro Perez (Parque do Taquaral).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 12 de junho de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.758, de 12 de junho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16757",
+   "short": "Lei 16757/2025",
+   "title": "Lei nº 16.757, de 12 de junho de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56554",
+   "first_law": "lei-2025-16757",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-06-13",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56554/lei_no_16.757-2025.pdf",
+     "sha256": "3304040d4f79bf7a1ef3620ef09769fe0c46eca5f0759f777154a0d7bc8b0dd1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.757, DE 12 DE JUNHO DE 2025 Denomina vias públicas do loteamento Jardim Caiman, no município de Campinas O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam estabelecidas as seguintes denominações para as vias públicas descritas, localizadas no loteamento Jardim Caiman:\nI - Rua Maximina da Conceição dos Santos: Rua 07, com início na Rua Conceição de Oliveira Leopoldini (Rua 04) e término na divisa do loteamento junto às Chácaras Morumbi;\nII - Rua Rosa de Carvalho Torres: Rua 08, com início na Rua Zulma Leopoldina Minela de Vera (Rua 02) e término na Rua Conceição de Oliveira Leopoldini (Rua 04);\nIII - Rua Maycon Torres da Silva: Rua 10, com início na Rua Conceição de Oliveira Leopoldini (Rua 04) e término na divisa do loteamento junto às Chácaras Marisa.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 12 de junho de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.757, de 12 de junho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16756",
+   "short": "Lei 16756/2025",
+   "title": "Lei nº 16.756, de 12 de junho de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56553",
+   "first_law": "lei-2025-16756",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-06-13",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56553/lei_no_16.756-2025.pdf",
+     "sha256": "352d7ce9f7bbdc654d1960294382de923d5ef4f9ed42ffb27272c3d8ab83facc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.756, DE 12 DE JUNHO DE 2025 Declara órgão de utilidade pública municipal a filial do Instituto Segumed em Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarada órgão de utilidade pública municipal a filial do Instituto Segumed localizada no município de Campinas - SP e inscrita no Cadastro Nacional da Pessoa Jurídica - CNPJ sob o número 29.578.473/0013-96.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 12 de junho de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.756, de 12 de junho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-00527",
+   "short": "LC 527/2025",
+   "title": "Lei Complementar nº 527, de 12 de junho de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56550",
+   "first_law": "lc-2025-00527",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-06-13",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56550/lei_complementar_no_527_-_2025.pdf",
+     "sha256": "72bd4db10a8f020f0f9b6a6e99eb6d717fc8b9dbe442357e8126a2911c5eb47d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 527, DE 12 DE JUNHO DE 2025 Dispõe sobre a criação de cargos públicos de provimento efetivo de Agente de Educação Infantil na Prefeitura Municipal de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam criados 500 (quinhentos) cargos públicos de provimento efetivo de Agente de Educação Infantil, que passam a integrar o Grupo D do Quadro Geral de Cargos da Lei nº 12.985, de 28 de junho de 2007, que \"dispõe sobre o Plano de Cargos, Carreiras e Vencimentos dos Servidores do Município de Campinas e dá outras providências\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os cargos a que se refere o art. 1º desta Lei Complementar serão providos exclusivamente por concurso público de provas ou de provas e títulos, conforme estabelecido no art. 5º da Lei nº 12.985, de 28 de junho de 2007, e em suas alterações posteriores.\nParágrafo único. Os requisitos de ingresso e a descrição das atribuições dos cargos criados por esta Lei Complementar constam do Anexo I-A e do Anexo II-A da Lei nº 12.985, de 28 de junho de 2007, e de suas alterações posteriores.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas com a execução desta Lei Complementar correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei Complementar entra em vigor na data de sua publicação.\nCampinas, 12 de junho de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 527, de 12 de junho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-00526",
+   "short": "LC 526/2025",
+   "title": "Lei Complementar nº 526, de 12 de junho de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56549",
+   "first_law": "lc-2025-00526",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-06-13",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56549/lei_complementar_no_526_-_2025.pdf",
+     "sha256": "a8ef190b35aed32d1c9f429d5f18c27ad68d153fbf9cb654b56cb70597fdd244",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 526, DE 12 DE JUNHO DE 2025 Desafeta partes da Praça 15 do loteamento Parque Universitário de Viracopos da classe de bens públicos de uso comum do povo, a fim de regularizar equipamentos públicos comunitários.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam desincorporadas da classe de bens de uso comum do povo e transferidas para a classe de bens dominicais:\nI - a área de parte da Praça 15 do loteamento Parque Universitário de Viracopos, Quarteirão 8.398 do Cadastro Municipal, utilizada pela Escola Estadual Professora Conceição Ribeiro, com área de 3.527,45m² e as seguintes medidas e confrontações: 90,00m confrontando com a Avenida Sinimbu (Avenida Perimetral), 36,00m confrontando com parte da Praça 15 a ser concedida à Fundação para o Desenvolvimento da Educação - FDE, 90,00m confrontando com a Rua Aneyri (Rua 6), 14,13m em curva de concordância entre a Rua Aneyri (Rua 6) e a Rua Abaré (Rua 11), 18,00m confrontando com a Rua Abaré (Rua 11) e 14,13m em curva de concordância entre a Rua Abaré (Rua 11) e a Avenida Sinimbu (Avenida Perimetral), fechando o perímetro no ponto inicial desta descrição, tudo conforme os elementos da Certidão Gráfica A3-0649;\nII - a área de parte da Praça 15 do loteamento Parque Universitário de Viracopos, Quarteirão 8.398 do Cadastro Municipal, com área de 864,00m² e as seguintes medidas e confrontações: 24,00m confrontando com a Avenida Sinimbu (Avenida Perimetral), 36,00m confrontando com parte da Praça 15 utilizada pela EMEI Helena Novaes Rodrigues, 24,00m confrontando com a Rua Aneyri (Rua 6) e 36,00m confrontando com parte da Praça 15 utilizada pela Escola Estadual Professora Conceição Ribeiro, fechando o perímetro no ponto inicial desta descrição, tudo conforme os elementos da Certidão Gráfica A3-0649.\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 13 de junho de 2025\n§ 1º Fica autorizada a doação da área descrita no inciso I deste artigo, ocupada pela Escola Estadual Professora Conceição Ribeiro, ao Governo do Estado de São Paulo, para a regularização da unidade escolar.\n§ 2º Fica autorizada a cessão de uso da área descrita no inciso II deste artigo à FDE, para a construção e conservação de quadra de esportes.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Ficam revogadas as disposições em contrário, em especial o inciso I do art. 1º da Lei Complementar nº 430, de 27 de setembro de 2023.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei Complementar entra em vigor na data de sua publicação.\nCampinas, 12 de junho de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 526, de 12 de junho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-00525",
+   "short": "LC 525/2025",
+   "title": "Lei Complementar nº 525, de 12 de junho de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56548",
+   "first_law": "lc-2025-00525",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-06-13",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56548/lei_complementar_no_525_-_2025.pdf",
+     "sha256": "86094a0b2e6ef4c933e872a82c5ab62c3befafe947eb2845f6a695e447c79242",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 525, DE 12 DE JUNHO DE 2025 Altera a Lei nº 12.986, de 28 de junho de 2007, que dispõe sobre o Plano de Cargos, Carreiras e Vencimentos da Guarda Municipal de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica alterado o inciso IV do art. 5º da Lei nº 12.986, de 28 de junho de 2007, que passa a vigorar com a seguinte redação:\n\"Art. 5º....................................\n.................................................\nIV - altura mínima de 1,60m (um metro e sessenta centímetros) para homens e de 1,55m (um metro e cinquenta e cinco centímetros) para mulheres; ................................................\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei Complementar entra em vigor na data de sua publicação.\nCampinas, 12 de junho de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 525, de 12 de junho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16755",
+   "short": "Lei 16755/2025",
+   "title": "Lei nº 16.755, de 5 de junho de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56520",
+   "first_law": "lei-2025-16755",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-06-06",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56520/lei_no_16.755-2025.pdf",
+     "sha256": "e10976cd4e680c67f123bdc7d9badfccbef8d2e064753d0b46b6e8fc385ee49b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.755, DE 5 DE JUNHO DE 2025 Declara órgão de utilidade pública municipal o Instituto 20 Mil Amigos.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarado órgão de utilidade pública municipal o Instituto 20 Mil Amigos, localizado no município de Campinas-SP e inscrito no Cadastro Nacional da Pessoa Jurídica - CNPJ sob o número 26.860.289/0001-02.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 05 de junho de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.755, de 5 de junho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16754",
+   "short": "Lei 16754/2025",
+   "title": "Lei nº 16.754, de 5 de junho de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56519",
+   "first_law": "lei-2025-16754",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-06-06",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56519/lei_no_16.754-2025.pdf",
+     "sha256": "cfcba6a8eb21eb025699dd45c2f1c139509f1b29f6fe12228e5262ac0cf1c590",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.754, DE 5 DE JUNHO DE 2025 Denomina Praça Carla Favero Kreimer Cunha Lopes um sistema de lazer do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado Praça Carla Favero Kreimer Cunha Lopes o Sistema de Lazer 02 (Quarteirão 11.414, Código Cartográfico 4311.52.10.0001, com área de 1.497,71m²) do loteamento Ville Sainte Anne, no distrito de Sousas, localizado entre a Rua 04 (rotatória) em confluência com a Avenida 01 e a Avenida 02, todas do mesmo loteamento, e a Avenida Dona Júlia Conceição Alves (Avenida 01), do loteamento Parque das Hortências.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 05 de junho de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.754, de 5 de junho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16753",
+   "short": "Lei 16753/2025",
+   "title": "Lei nº 16.753, de 5 de junho de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56518",
+   "first_law": "lei-2025-16753",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-06-06",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56518/lei_no_16.753-2025.pdf",
+     "sha256": "3f711c9a4512b22b6cf6925aa5921bedd09fe659559319b288abf843b8bda68d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.753, DE 5 DE JUNHO DE 2025 Denomina Areninha Antonio Forner um campo de futebol do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado Areninha Antonio Forner o campo de futebol localizado em área da Praça Cabo Denivaldo Gomes, do Conjunto Habitacional Monsenhor Luís Fernandes de Abreu - DIC I, perimetrada pela Rua José Luís Santana (Nenê), Rua Alcides Fonseca Júnior (Juninho), Rua Guarani Futebol Clube e Rua Carlos Roberto Gallo (Carlos).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 05 de junho de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.753, de 5 de junho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16752",
+   "short": "Lei 16752/2025",
+   "title": "Lei nº 16.752, de 5 de junho de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56517",
+   "first_law": "lei-2025-16752",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-06-06",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56517/lei_no_16.752-2025.pdf",
+     "sha256": "c841e47d6f54a4a61212e1bd7cb01fec5b4361a77c04928010859e4c4e2cfd96",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.752, DE 5 DE JUNHO DE 2025 Denomina Alirio Costa do Nascimento uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Conforme o Decreto nº 17.454, de 6 de dezembro de 2011, que regulamenta a Lei nº 12.650, de 5 de outubro de 2006, fica denominada Rua Alirio Costa do Nascimento a Rua 06 do Núcleo Residencial Jardim Novo Planalto, com início na Rua 03 e término na Rua 10, ambas no mesmo núcleo residencial.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 05 de junho de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.752, de 5 de junho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16751",
+   "short": "Lei 16751/2025",
+   "title": "Lei nº 16.751, de 23 de maio de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56482",
+   "first_law": "lei-2025-16751",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-26",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56482/lei_no_16.751-2025.pdf",
+     "sha256": "904cd4911a883ed3fe830353560f2c57f21e94c26661291324454b1a9ec2910d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.751, DE 23 DE MAIO DE 2025 Dispõe sobre a isenção da taxa de estadia em pátio da Emdec ou em pátio conveniado para veículo apreendido por infração de trânsito nos finais de semana, feriados e feriados prolongados e dá outras providências.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O proprietário que tiver seu veículo apreendido pela fiscalização e removido para o Pátio Municipal de Recolhimento de Veículos ou para pátio conveniado a partir das quinze horas de sexta-feira gozará de isenção total da taxa de estadia referente ao dia da apreensão, ao sábado e ao domingo.\n§ 1º O disposto no caput deste artigo também se aplicará ao proprietário que tiver seu veículo apreendido a partir das quinze horas de véspera de feriado ou feriado prolongado.\n§ 2º Após os períodos referidos no caput e no § 1º deste artigo, a taxa será aplicada a partir do primeiro dia útil, incluindo os finais de semana, feriados ou feriados prolongados subsequentes.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A isenção instituída por esta Lei não se aplicará:\nI - aos veículos apreendidos por motivo de documentação irregular;\nII - nos casos em que a empresa responsável pelo pátio oferecer ao proprietário meios para a retirada do veículo nos períodos referidos no caput e no § 1º do art. 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 23 de maio de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.751, de 23 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16750",
+   "short": "Lei 16750/2025",
+   "title": "Lei nº 16.750, de 23 de maio de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56481",
+   "first_law": "lei-2025-16750",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-26",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56481/lei_no_16.750-2025.pdf",
+     "sha256": "d0d3e3b04b76d9bd6369e414de98dfbc274902ac9891df9fefc327c3a21747bb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.750, DE 23 DE MAIO DE 2025 Denomina Hospital da Mulher Dr.\nPedro Serafim Neto o Centro de Referência de Assistência Integral da Mulher - Craim do Município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado Hospital da Mulher Dr. Pedro Serafim Neto o Centro de Referência de Assistência Integral da Mulher - Craim, situado entre a Avenida das Amoreiras e a Avenida Prefeito Faria Lima, perto do Hospital Municipal Dr.\nMario Gatti.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 23 de maio de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.750, de 23 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16749",
+   "short": "Lei 16749/2025",
+   "title": "Lei nº 16.749, de 22 de maio de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56476",
+   "first_law": "lei-2025-16749",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-23",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56476/lei_no_16.749-2025.pdf",
+     "sha256": "b90d0970b6c1b3f39072611363ae45e70fbf222d9f9a6f1ac4662dadac32f5b6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.749, DE 22 DE MAIO DE 2025 Denomina Rua José Ferrarezzo de Souza uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua José Ferrarezzo de Souza a Rua 08 do loteamento Alphaville Dom Pedro Zero, com início no cul-de-sac entre as quadras L e M e término na Rua 17 do mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 22 de maio de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.749, de 22 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16748",
+   "short": "Lei 16748/2025",
+   "title": "Lei nº 16.748, de 22 de maio de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56475",
+   "first_law": "lei-2025-16748",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-23",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56475/lei_no_16.748-2025.pdf",
+     "sha256": "4c530407671415783555ebd35cfe406a44331ca8665862e70d8c9cc08c21a290",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.748, DE 22 DE MAIO DE 2025 Denomina Praça Francisco José Monteiro de Barros uma praça pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Praça Francisco José Monteiro de Barros a praça sem designação identificada pelo Código Cartográfico 3434.52.73.0001 (Quarteirão 8786, com área de 2.214,00m2), do loteamento Jardim Stella, situada entre a Rua Amaury Egydio de Souza Aranha (Rua 01), a Avenida Roque Melillo (Avenida 02) e a Avenida 01, todas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 22 de maio de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.748, de 22 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16747",
+   "short": "Lei 16747/2025",
+   "title": "Lei nº 16.747, de 22 de maio de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56474",
+   "first_law": "lei-2025-16747",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-23",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56474/lei_no_16.747-2025.pdf",
+     "sha256": "abd2aefb9e6bcce80faaaa1da71be149e390d1c55ef37b640927f609a462c120",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.747, DE 22 DE MAIO DE 2025 Autoriza o Poder Executivo a repassar recursos oriundos do Fundo Municipal para a Defesa da Criança e do Adolescente - FMDCA para financiamento de projetos aprovados por deliberação do Conselho Municipal dos Direitos da Criança e do Adolescente.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a repassar recursos oriundos do Fundo Municipal para a Defesa da Criança e do Adolescente - FMDCA destinados ao financiamento de projetos autorizados para captação de recursos e indicados pelo contribuinte para recebimento da destinação conforme a relação apresentada no Anexo Único desta Lei.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O montante global a ser despendido para o financiamento dos projetos aprovados nos termos do art. 1º não ultrapassará o valor de R$ 5.066.350,06 (cinco milhões sessenta e seis mil trezentos e cinquenta reais e seis centavos).\nParágrafo único. O valor de que trata o caput deste artigo já se encontra com a retenção de 20% (vinte por cento) dos recursos captados para o FMDCA.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A efetiva concessão dos repasses às organizações da sociedade civil relacionadas no Anexo Único desta Lei ficará vinculada ao estrito cumprimento:\nI - da Lei Federal nº 13.019, de 31 de julho de 2014;\nII - das resoluções específicas do Conselho Municipal dos Direitos da Criança e do Adolescente de Campinas;\nIII - das normas das políticas pertinentes ao plano de trabalho;\nIV - da comprovação, pelas beneficiárias, da capacidade jurídica e regularidade fiscal, assim como da regularidade na prestação de contas de recursos públicos anteriormente recebidos, para o integral atendimento do disposto no art. 32 da Lei nº 16.600, de 11 de julho de 2024 - Lei de Diretrizes Orçamentárias;\nV - das instruções do Tribunal de Contas do Estado de São Paulo e demais normativas relacionadas ao tema.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nANEXO ÚNICO Campinas, 22 de maio de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.747, de 22 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16746",
+   "short": "Lei 16746/2025",
+   "title": "Lei nº 16.746, de 22 de maio de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56473",
+   "first_law": "lei-2025-16746",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-23",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56473/lei_no_16.746-2025.pdf",
+     "sha256": "a99924eb017f2b3f15ef07c47b92f0e0602154c3077560bcdc630154b745d228",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.746, DE 22 DE MAIO DE 2025 Denomina Praça Gildo Pascoal Filho um sistema de lazer do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado Praça Gildo Pascoal Filho o Sistema de Lazer 03 (Quarteirão 11306, Código Cartográfico 4313.21.28.3415, com área de 40.995,59m²) do loteamento Ville Sainte Anne, situado entre a Avenida 01, a Quadra G, a Avenida 02, a Área Verde 03, a Quadra E e a Quadra M, todas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 22 de maio de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.746, de 22 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-00524",
+   "short": "LC 524/2025",
+   "title": "Lei Complementar nº 524, de 22 de maio de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56480",
+   "first_law": "lc-2025-00524",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-26",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56480/lei_complementar_no_524_-_2025.pdf",
+     "sha256": "f27dd84ef53cd25bc5a8534af913826623d293e1cd769202e21001132ec5a09b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 524, DE 22 DE MAIO DE 2025 Dispõe sobre a desafetação e autorização da concessão de direito real de uso da Área Institucional 02 - Equipamento Público Comunitário do Loteamento Residencial Reserva Dom Pedro, de propriedade do Município, à Sociedade Brasileira de Pesquisa e Assistência para Reabilitação Craniofacial - Sobrapar na forma que especifica.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica desincorporada da classe de bens públicos de uso especial e transferida para a classe de bens dominicais, bem como autorizada a concessão de direito real de seu uso à Sociedade Brasileira de Pesquisa e Assistência para Reabilitação Craniofacial - Sobrapar a Área Institucional 2 - Equipamento Público Comunitário, Quarteirão 17998 do Loteamento Residencial Reserva Dom Pedro, de propriedade do Município, com as seguintes medidas, confrontações e área: inicia-se no Ponto 7, localizado sobre o alinhamento predial da Rua 30, confrontando com a divisa do Prédio Institucional sob nºs 166 e 100 da Avenida Adolfo Lutz - Gleba 21 (Matrícula nº 158.667 do 2º CRI de Campinas-SP); daí segue na divisa do Prédio Institucional sob nºs 166 e 100 da Avenida Adolfo Lutz - Gleba 21 (Matrícula nº 158.667 do 2º CRI de Campinas- -SP), no Rumo 64°23'08\"SE e distância de 288,85m, até encontrar o Ponto 7-A; daí vira à esquerda e segue, nessa divisa, no Rumo 47°59'18\"NE e distância de 33,70m, confrontando com o Prédio Institucional sob nºs 166 e 100 da Avenida Adolfo Lutz - Gleba 21 (Matrícula nº 158.667 do 2º CRI de Campinas-SP) até encontrar o Ponto S-03, na divisa da Área Institucional 07 - Equipamento Público Urbano; daí vira à direita e segue na divisa da Área Institucional 07 - Equipamento Público Urbano, no Rumo 42°36'01\"NW e distância 59,45m, até encontrar o Ponto S-02; daí vira à esquerda e segue, no Rumo 69°59'26\"NW e distância de 64,90m, confrontando com a Área Institucional 07 - Equipamento Público Urbano, até encontrar o Ponto S-01 na divisa da Avenida Adolfo Lutz; daí vira à direita e segue, por este alinhamento predial, no Rumo 42°36'01\"SE e distância de 16,73m, até encontrar a confluência da Avenida Adolfo Lutz com a Rua 29; daí vira à direita e segue, por essa confluência, em curva à direita, de raio 9,00m e Texto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 26 de maio de 2025 desenvolvimento de 10,06m, até encontrar o alinhamento predial da Rua 29;\ndaí segue por esse alinhamento, na distância de 8,83m, até encontrar o início da confluência da Rua 29 com a Avenida 05 - Lado A; daí segue por essa confluência, em curva à direita, de raio 9,00m e desenvolvimento de 12,92m, até encontrar o alinhamento predial da Avenida 05 - Lado A; daí segue por esse alinhamento, em curva à esquerda, de raio 125,00m e desenvolvimento de 33,93m; daí segue, em curva à direita, de raio 237,00m e desenvolvimento 171,01m; daí segue, em curva à esquerda, de raio 173,00m e desenvolvimento 96,50m; daí segue em curva à direita, de raio 1047,00m e desenvolvimento de 133,94m, até encontrar a confluência da Avenida 05 - Lado A com a Rua 30; daí segue, por essa confluência, em curva à direita, de raio 9,00m e desenvolvimento de 15,50m, até encontrar o alinhamento predial da Rua 30;\ndaí segue por esse alinhamento, na distância de 75,36m, até encontrar o Ponto 7, do início desta descrição, fechando o perímetro e encerrando uma área de 25.082,50m²; tudo conforme os elementos da Certidão Gráfica A2-0629.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O bem público descrito no art. 1º desta Lei Complementar deverá ser utilizado pela concessionária para ampliação de suas instalações.\n§ 1º Fica vedada à concessionária do bem público objeto desta Lei Complementar a cessão a terceiros, a qualquer título, bem como o seu uso para fins diversos do estabelecido.\n§ 2º Não poderá a concessionária utilizar o bem público objeto desta Lei Complementar para exibir ou permitir propaganda de qualquer espécie, notadamente de cunho político, religioso ou comercial.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A concessão do direito real de uso de que trata esta Lei Complementar será outorgada, em caráter gratuito e intransferível, pelo prazo de trinta anos, prorrogável por igual período.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A concessão do direito real de uso será formalizada por termo a ser lavrado pela Procuradoria-Geral do Município.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A concessionária responderá, a partir do termo de concessão do direito real de uso, por todos os encargos civis, administrativos e tributários que venham a incidir sobre o imóvel.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º A presente concessão poderá ser revogada a qualquer tempo se a concessionária não der o destino designado à área concedida e caso ocorra Texto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 26 de maio de 2025 desvio de finalidade ou descumprimento das condições constantes do termo de concessão, ou ainda quando o interesse público assim o exigir.\n§ 1º No caso de revogação da concessão, a concessionária deverá restituir ao Poder Público municipal o bem concedido em prazo não superior a sessenta dias contados da data da revogação, obrigando-se, enquanto estiver sob sua guarda, a zelar pelo seu bom estado de conservação.\n§ 2º A revogação de que trata o caput deste artigo não confere à concessionária direito a indenização de qualquer natureza, inclusive por benfeitorias introduzidas no imóvel, que passarão a integrar o patrimônio público municipal.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º As despesas decorrentes da presente Lei Complementar ficarão a cargo da concessionária.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Esta Lei Complementar entra em vigor na data de sua publicação.\nCampinas, 22 de maio de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 524, de 22 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16745",
+   "short": "Lei 16745/2025",
+   "title": "Lei nº 16.745, de 15 de maio de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56450",
+   "first_law": "lei-2025-16745",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-16",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56450/lei_no_16.745-2025.pdf",
+     "sha256": "affb850a16547048a60bfd21d841b770b9d3080171d92d3c7606e5dea9b8d569",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.745, DE 15 DE MAIO DE 2025 Declara órgão de utilidade pública municipal a Organização Civil de Interesse Público de Esportes e Cultura Juventus - ONG EC Juventus.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarada órgão de utilidade pública municipal a Organização Civil de Interesse Público de Esportes e Cultura Juventus - ONG EC Juventus, localizada no município de Campinas - SP e inscrita no Cadastro Nacional da Pessoa Jurídica - CNPJ sob o número 40.241.187/0001-30.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 15 de maio de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.745, de 15 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16744",
+   "short": "Lei 16744/2025",
+   "title": "Lei nº 16.744, de 15 de maio de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56449",
+   "first_law": "lei-2025-16744",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-16",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56449/lei_no_16.744-2025.pdf",
+     "sha256": "59cd8e925d008e2d122cb81c897a0125719dfb67a9daecd11e9684fdd282b8e9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.744, DE 15 DE MAIO DE 2025 Declara órgão de utilidade pública municipal o Grupo de Apoio ao Animal de Rua - Gaar.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarado órgão de utilidade pública municipal o Grupo de Apoio ao Animal de Rua - Gaar, localizado no município de Campinas - SP e inscrito no Cadastro Nacional da Pessoa Jurídica - CNPJ sob o número 04.825.442/0001-28.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 15 de maio de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.744, de 15 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16743",
+   "short": "Lei 16743/2025",
+   "title": "Lei nº 16.743, de 15 de maio de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56448",
+   "first_law": "lei-2025-16743",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-16",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56448/lei_no_16.743-2025.pdf",
+     "sha256": "97876255d62fbd27702b839cdcffb617fcb6a436f1981f5dd52b5df65e729270",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.743, DE 15 DE MAIO DE 2025 Declara órgão de utilidade pública municipal o Projeto Herbert de Souza.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarado órgão de utilidade pública municipal o Projeto Herbert de Souza, localizado no município de Campinas - SP e inscrito no Cadastro Nacional da Pessoa Jurídica - CNPJ sob o número 05.684.946/0001-38.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 15 de maio de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.743, de 15 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16742",
+   "short": "Lei 16742/2025",
+   "title": "Lei nº 16.742, de 15 de maio de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56447",
+   "first_law": "lei-2025-16742",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-16",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56447/lei_no_16.742-2025.pdf",
+     "sha256": "db350d303ca7c1abff6eb4dfe6444babfde89a70edbfd986ec0275bb2a5b29ec",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.742, DE 15 DE MAIO DE 2025 Declara órgão de utilidade pública municipal o Projeto Herbert de Souza.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarada órgão de utilidade pública municipal a Associação dos Motociclistas Bodes do Asfalto Campinas - Ambac.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Ficam revogadas as disposições em contrário.\nCampinas, 15 de maio de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.742, de 15 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16741",
+   "short": "Lei 16741/2025",
+   "title": "Lei nº 16.741, de 15 de maio de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56446",
+   "first_law": "lei-2025-16741",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-16",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56446/lei_no_16.741-2025.pdf",
+     "sha256": "3537a414bc811e03714da64671427a7bb6f5c69965365161f2cd41efca00087e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.741, DE 15 DE MAIO DE 2025 Denomina Praça Clementina Nunes Rissi uma praça pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Praça Clementina Nunes Rissi a praça sem designação identificada pelo Código Cartográfico 3254.32.13.0824 (Quarteirão 6282, Quadra 20, com área de 800,00m²), do loteamento Vila Presidente Costa e Silva, situada entre a Rua dos Guaicanãs (Rua 31) e a Rua dos Gradaús (Rua 32), ambas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 15 de maio de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.741, de 15 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16740",
+   "short": "Lei 16740/2025",
+   "title": "Lei nº 16.740, de 15 de maio de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56445",
+   "first_law": "lei-2025-16740",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-16",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56445/lei_no_16.740-2025.pdf",
+     "sha256": "fbe08b406bc28d5d52ca285ccf2996ec49783a8a75ebaf1f0acc5ab34a7aa31d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.740, DE 15 DE MAIO DE 2025 Autoriza abertura de crédito adicional especial no Orçamento de 2025 da Câmara Municipal de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto crédito adicional especial no Orçamento de 2025 da Câmara Municipal de Campinas, em conformidade com o inciso II do art. 41 da Lei Federal nº 4.320, de 17 de março de 1964, de acordo com a dotação orçamentária a seguir:\n01.031.3001.4004.3.3.90.46.00-AUXÍLIO ALIMENTAÇÃO....................................... R$ 9.240.000,00 TOTAL …………………………………………………………………................................................. R$ 9.240.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A abertura de crédito adicional especial de que trata o art. 1º será suportada pela anulação parcial da seguinte dotação:\n01.031.3001.4004.3.3.90.39.00 - OUTROS SERVIÇOS DE TERCEIROS-PESSOA JURÍDICA....………………………………………….R$ 9.240.000,00 TOTAL ...................................................................................................................... R$ 9.240.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 15 de maio de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.740, de 15 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16739",
+   "short": "Lei 16739/2025",
+   "title": "Lei nº 16.739, de 15 de maio de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56444",
+   "first_law": "lei-2025-16739",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-16",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56444/lei_no_16.739-2025.pdf",
+     "sha256": "4fd4017c6032aa7cac54de3dc2e8b07a649173f86874d0461d6ab1ebde4cbf4c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.739, DE 15 DE MAIO DE 2025 Denomina Praça Awandernal Cunha Lopes um sistema de lazer do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado Praça Awandernal Cunha Lopes o Sistema de Lazer 01 (Quarteirão 11.413, Código Cartográfico 4311.52.01.0001, com área de 1.909,60m²) do loteamento Ville Sainte Anne, situado entre a Avenida Dona Júlia Conceição Alves (Avenida 01), no loteamento Parque das Hortências, a Rua Quatro, a Avenida Um, a Rua Três e a Rua Dois, todas no loteamento Ville Sainte Anne.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 15 de maio de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.739, de 15 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-00520",
+   "short": "LC 520/2025",
+   "title": "Lei Complementar nº 520, de 13 de maio de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56432",
+   "first_law": "lc-2025-00520",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-14",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56432/lei_complementar_no_520_-_2025.pdf",
+     "sha256": "02874aa8def4bf3646546cc0e5f4fe4ef30dcf4e0cc442708b23ba1b1852daf9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 520, DE 13 DE MAIO DE 2025.\nAltera a Lei Complementar nº 415, de 1º de junho de 2023, que \"autoriza a Prefeitura Municipal de Campinas a contratar plano de medicamentos para os servidores públicos ativos e inativos e para os pensionistas da Prefeitura Municipal de Campinas que recebam proventos e pensões cujo valor não seja superior ao triplo do piso dos servidores do Município\" O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica alterado o parágrafo único do art. 4º da Lei Complementar nº 415, de 1º de junho de 2023, que passa a vigorar com a seguinte redação:\n\"Art. 4º.......................................................\nParágrafo único. A contraprestação prevista no caput deste artigo será fixada por beneficiário (servidor ativo e inativo e pensionista), no valor máximo de R$ 104,42 (cento e quatro reais e quarenta e dois centavos), reajustada anualmente pelo Índice Nacional de Preços ao Consumidor Amplo - IPCA, nos termos de procedimento licitatório que contemple critério de ampla concorrência ou por contrato por inexigibilidade oriundo de procedimento de credenciamento, que garanta oportunidade a todos os interessados.\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei Complementar entra em vigor na data da sua publicação.\nCampinas, 13 de maio de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 520, de 13 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16738",
+   "short": "Lei 16738/2025",
+   "title": "Lei nº 16.738, de 9 de maio de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56420",
+   "first_law": "lei-2025-16738",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-12",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56420/lei_no_16.738-2025.pdf",
+     "sha256": "aab8601b6e56d81f4925281c75cdb798773e51550531775ee8925f348fc485b1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.738 DE 9 DE MAIO DE 2025 Denomina Praça Maria Feitoza da Costa uma praça pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Praça Maria Feitoza da Costa a Praça 9 (Quarteirão 16923, Código Cartográfico 3342.4336.0001, com área de 1.071,00m²) do loteamento Cidade Satélite Íris, situada no cruzamento da Rua Antonio Fonsechi (Rua 43) com a Rua Nagib Mansur (Rua 31), ambas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 09 de maio de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.738, de 9 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16737",
+   "short": "Lei 16737/2025",
+   "title": "Lei nº 16.737, de 9 de maio de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56419",
+   "first_law": "lei-2025-16737",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-12",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56419/lei_no_16.737-2025.pdf",
+     "sha256": "ffac42f57601ac3ddec8d1b9cb6194a90fc68ff1ab6790d3ffcadd592ef6093a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.737 DE 9 DE MAIO DE 2025 Denomina Rua Carlos André Vicentin uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Carlos André Vicentin a Rua 01 do loteamento Fazenda Santana da Lapa, no distrito de Joaquim Egídio, com início na divisa do loteamento junto à Estrada Municipal Dona Isabel Fragoso Ferrão e término na outra divisa, junto ao loteamento Colinas do Ermitage.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 09 de maio de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.737, de 9 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16736",
+   "short": "Lei 16736/2025",
+   "title": "Lei nº 16.736, de 9 de maio de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56418",
+   "first_law": "lei-2025-16736",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-12",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56418/lei_no_16.736-2025.pdf",
+     "sha256": "57039e5a04f8444937b3c6caa0f6fa17b69d748ef0593a9b6daacf8669a6a9d5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.736 DE 9 DE MAIO DE 2025 Denomina Rua Aristides da Silva vias públicas do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam denominadas Rua Aristides da Silva a Rua 02 e a Ruela 02 do Núcleo Residencial Jardim Santa Mônica - 1ª Fase, com início na Rua 01 do mesmo núcleo residencial e término na divisa com os loteamentos Jardim Santa Mônica e Jardim São Marcos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 09 de maio de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.736, de 9 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16735",
+   "short": "Lei 16735/2025",
+   "title": "Lei nº 16.735, de 9 de maio de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56417",
+   "first_law": "lei-2025-16735",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-12",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56417/lei_no_16.735-2025.pdf",
+     "sha256": "7b895709b7a19340c52e3b313b05c2f146f9b9f5dbe06030b9b7a214a8604112",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.735 DE 9 DE MAIO DE 2025 Denomina Rua Manoel Moraes de Santana uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Manoel Moraes de Santana a Rua 04 do Núcleo Residencial Jardim Santa Mônica - 1ª Fase, com início na Rua 01 do mesmo núcleo residencial e término na Rua Júlia Lopes de Almeida (parte da Rua 18 do loteamento Jardim Santa Mônica).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 09 de maio de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.735, de 9 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16734",
+   "short": "Lei 16734/2025",
+   "title": "Lei nº 16.734, de 9 de maio de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56416",
+   "first_law": "lei-2025-16734",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-12",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56416/lei_no_16.734-2025.pdf",
+     "sha256": "145ec5bf62f7ebb3a2ebf4e0408e7fed1a8ffe2ba2f9ae3f70cc4f12ca15bb82",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.734 DE 9 DE MAIO DE 2025 Denomina Rua Miguel Garcia Banhos uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Miguel Garcia Banhos a Rua 03 do Núcleo Residencial Jardim Santa Mônica - 1ª Fase, com início na Rua 01 do mesmo núcleo residencial e término na Rua Júlia Lopes de Almeida (parte da Rua 18) do loteamento Jardim Santa Mônica.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 09 de maio de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.734, de 9 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16733",
+   "short": "Lei 16733/2025",
+   "title": "Lei nº 16.733, de 9 de maio de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56415",
+   "first_law": "lei-2025-16733",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-12",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56415/lei_no_16.733-2025.pdf",
+     "sha256": "5c688586561ac30a722495966f5ab71a563c06b0edf297ccba515dd69a6f6cf0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.733 DE 9 DE MAIO DE 2025 Denomina Rua Efigênia Camilo da Silva uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Efigênia Camilo da Silva a Rua 06 do Núcleo Residencial Jardim Santa Mônica - 1ª Fase, com início na Rua 01 do mesmo núcleo residencial e término no encontro da Rua Júlia Lopes de Almeida com a Rua Filinto de Almeida, no loteamento Jardim Santa Mônica.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 09 de maio de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.733, de 9 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16732",
+   "short": "Lei 16732/2025",
+   "title": "Lei nº 16.732, de 9 de maio de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56414",
+   "first_law": "lei-2025-16732",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-12",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56414/lei_no_16.732-2025.pdf",
+     "sha256": "cf68fc2c0c6b9c743be594c006908465c59b62e5ed1d7936ea3d08c5d38d30fb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.732 DE 9 DE MAIO DE 2025 Denomina Rua José Paes de Lima uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua José Paes de Lima a Rua 05 do Núcleo Residencial Jardim Santa Mônica - 1ª Fase, com início na Rua 06 e término na Rua 09, ambas no mesmo núcleo residencial.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 09 de maio de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.732, de 9 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16731",
+   "short": "Lei 16731/2025",
+   "title": "Lei nº 16.731, de 9 de maio de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56413",
+   "first_law": "lei-2025-16731",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-12",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56413/lei_no_16.731-2025.pdf",
+     "sha256": "7451b87f557c6ff7f4d0f20ab9f1cfba0de55a222bcbf54e533db3db876c7b0f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.731 DE 9 DE MAIO DE 2025 Denomina Praça Déborah Cardoso uma praça pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Praça Déborah Cardoso a praça sem designação identificada pelo Código Cartográfico 3254.3212.0624 (Quarteirão 6283) e com área de 800,00m², do loteamento Vila Presidente Costa e Silva, situada entre a Rua dos Gradaús (Rua 32) e a Rua dos Itatins (Rua 33), ambas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 09 de maio de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.731, de 9 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16730",
+   "short": "Lei 16730/2025",
+   "title": "Lei nº 16.730, de 9 de maio de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56412",
+   "first_law": "lei-2025-16730",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-12",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56412/lei_no_16.730-2025.pdf",
+     "sha256": "389833a242f4a051c0d0c9e9579146373f67ab67447137fc83f4b475c5ab5b5c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.730 DE 9 DE MAIO DE 2025 Denomina Rua Adyr José Bannwart uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Adyr José Bannwart a Rua 52 do loteamento Reserva Dom Pedro, com início na Rua 38 e término na Rua 57, ambas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 09 de maio de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.730, de 9 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16729",
+   "short": "Lei 16729/2025",
+   "title": "Lei nº 16.729, de 30 de abril de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56378",
+   "first_law": "lei-2025-16729",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-05",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56378/lei_no_16.729-2025.pdf",
+     "sha256": "3baf614484b4754fa1f059a6fafc7de079731f218b29d8c5e34125b64e72ae67",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.729 DE 30 DE ABRIL DE 2025 Denomina Praça Samuel Pereira dos Santos um sistema de lazer do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado Praça Samuel Pereira dos Santos o Sistema de Lazer 3 (Quarteirão 17550, Código Cartográfico 3342.52.71.1270, com área de 16.386,37m²) do loteamento Residencial Bela Aliança, situado entre a Área Verde 2, a Avenida Parque Nacional de Itatiaia (Avenida 03), a Rua Parque Nacional da Serra das Confusões (Rua 35), a Rua Parque Nacional das Nascentes do Rio Parnaíba (Rua 24), a Rua Parque Nacional Serra da Cutia (Rua 21), a Área Institucional 4, a Área Verde 1 e a divisa do loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 30 de abril de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.729, de 30 de abril de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16728",
+   "short": "Lei 16728/2025",
+   "title": "Lei nº 16.728, de 30 de abril de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56377",
+   "first_law": "lei-2025-16728",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-05",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56377/lei_no_16.728-2025.pdf",
+     "sha256": "4ee93b5be36efc8e91845c667ecf3fbd9d509cf53a9f4b3123b8430af0b37355",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.728 DE 30 DE ABRIL DE 2025 Denomina Praça Expedicionário Joaquim Pegoraro um sistema de lazer do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\nCartográfico 3361.63.42.0036, com área de 3.974,98m²) do loteamento Terras do Friburgo, situado entre a Rua Benedito Alves de Oliveira (Rua 06), a Rua Luiza Helena Di Tella Ferreira (Rua 19), a Área Verde 03 e a divisa do loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 30 de abril de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.728, de 30 de abril de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16727",
+   "short": "Lei 16727/2025",
+   "title": "Lei nº 16.727, de 30 de abril de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56376",
+   "first_law": "lei-2025-16727",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-05",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56376/lei_no_16.727-2025.pdf",
+     "sha256": "fa1663c3ace4b7542e02ce169857fa8b02f779c2eecccd10f2674cbfdfbd88e7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.727 DE 30 DE ABRIL DE 2025 Denomina Campo de Futebol de Areia Messias da Silva Junior um campo de futebol de areia do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado Campo de Futebol de Areia Messias da Silva Junior o campo de futebol de areia localizado na Praça Humberto Luchini, no loteamento Nova Sousas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 30 de abril de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.727, de 30 de abril de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16726",
+   "short": "Lei 16726/2025",
+   "title": "Lei nº 16.726, de 30 de abril de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56375",
+   "first_law": "lei-2025-16726",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-05",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56375/lei_no_16.726-2025.pdf",
+     "sha256": "0af7f997cf18ef5428283d8f943981e6a0c7cb0a3578069714566e063fcd4732",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.726 DE 30 DE ABRIL DE 2025 Inclui no calendário oficial do município de Campinas o evento cultural e gastronômico Mostra Japão: Festival Japonês, a ser realizado anualmente no mês de agosto.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica incluído no calendário oficial do município de Campinas o evento cultural e gastronômico Mostra Japão: Festival Japonês, a ser realizado anualmente no mês de agosto.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O festival tem como objetivo promover a apreciação e a divulgação da cultura japonesa por meio de atividades culturais, apresentações artísticas, exibições tradicionais e experiências gastronômicas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica autorizada a realização de parcerias com entidades culturais, associações japonesas e outras organizações para a estruturação adequada do festival, possibilitando a integração da comunidade e o enriquecimento da experiência dos participantes.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 30 de abril de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.726, de 30 de abril de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16725",
+   "short": "Lei 16725/2025",
+   "title": "Lei nº 16.725, de 30 de abril de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/56374",
+   "first_law": "lei-2025-16725",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-05",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56374/lei_no_16.725-2025.pdf",
+     "sha256": "583b7d51fbc337d1182e97b39851c567a4483590ab8d68c08dbe68fc0e5bea4e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.725 DE 30 DE ABRIL DE 2025 Altera o art. 1º da Lei nº 16.625, de 24 de setembro de 2024, que \"denomina Rua Fernando Ferreira Izidoro uma via pública do município de Campinas\".\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica alterado o art. 1º da Lei nº 16.625, de 24 de setembro de 2024, que passa a vigorar com a seguinte redação:\n\"Art. 1º Fica denominada Rua Fernando Ferreira Izidoro a Rua 09 do loteamento Residencial Fazenda Lagoa, com início na Rua Roseli dos Santos Pereira (Rua 05), do mesmo loteamento, e término na Rua Manoel Leite (Rua 02), do loteamento Parque das Praças.\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 30 de abril de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.725, de 30 de abril de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}

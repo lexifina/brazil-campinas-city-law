@@ -1,0 +1,34 @@
+{
+ "folder": "brazil-campinas-city-law",
+ "host": "sapl.campinas.sp.leg.br",
+ "city": "Campinas",
+ "uf": "SP",
+ "code": "BR-SP-CAMPINAS",
+ "slug": "brazil-campinas-city",
+ "tz": "America/Sao_Paulo",
+ "email_domain": "campinas.sp.leg.br",
+ "laws": true,
+ "lom_pdf": {
+  "url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1990/1/lom_emenda_no_55_07052025.pdf",
+  "norma": 1,
+  "after": "^Lei Org[âa]nica do Munic[íi]pio de Campinas$",
+  "start": "^PRE[ÂA]MBULO$",
+  "end": "^Sala de Sess[õo]es, em 30 de [Mm]ar[çc]o de 1990\\.$",
+  "note": "\\(\\s*(?:(?:Cap[íi]tulo|Se[çc][ãa]o|Subse[çc][ãa]o|T[íi]tulo|Artigo|Par[áa]grafo|Inciso|Al[íi]nea)\\s+)?(?:Nova\\s+)?(?:Reda[çc][ãa]o|Acrescid[oa]s?|Renumerad[oa]s?|Revogad[oa]s?|Suprimid[oa]s?|Inclu[íi]d[oa]s?)\\b[^()]*\\)",
+  "void": "\\(\\s*Declarad[oa]s?\\s+inconstitucional[^()]*\\)",
+  "law_key": "lom-1990",
+  "label": "Lei Orgânica do Município de Campinas, de 30 de março de 1990",
+  "title": "Lei Orgânica do Município de Campinas",
+  "enacted": "1990-03-30",
+  "published": null,
+  "from": "2025-05-06",
+  "mode": "consolidated",
+  "rule": "The Lei Orgânica is given as the Câmara's compiled edition \"Atualizada até a Emenda nº 55, de 6 de maio de 2025\", dated 6 May 2025 (the day of that Emenda) and committed as the publisher's text; the text as promulgated on 30 March 1990 and the earlier wordings are not reconstructed.",
+  "vnote": "Text in force as compiled by the Câmara Municipal de Campinas (Coordenadoria de Biblioteca), \"Atualizada até a Emenda nº 55, de 6 de maio de 2025\"; the edition's notes are left out, and the provisions it marks as declared unconstitutional are left out.",
+  "source_name": "the Lei Orgânica, compiled edition to Emenda nº 55 of 6 May 2025 (PDF)",
+  "decisions": [
+   "The Lei Orgânica is given only as the Câmara's compiled edition (\"Atualizada até a Emenda nº 55, de 6 de maio de 2025\"), from the PDF its SAPL holds, dated 6 May 2025 and committed as the publisher's text (the oldest version available). The text as promulgated on 30 March 1990 and the wordings the amendments replaced are not reconstructed.",
+   "The PDF is read line by line: the letterhead and footer on every page, page numbers, the table of contents before the preamble and the signatures after \"Sala de Sessões, em 30 de Março de 1990.\" are left out. The edition's notes in parentheses (\"(Nova redação dada pela Emenda nº ...)\", \"(Acrescido pela Emenda nº ...)\", \"(Revogado pela ...)\") are left out of the text, and each provision the edition marks \"(Declarado inconstitucional pela ADIn nº ...)\" is left out whole. Lines are joined into paragraphs (a new paragraph at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\"). One file per Art.; the transitional provisions, numbered from 1 again, are adt-*."
+  ]
+ }
+}

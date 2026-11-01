@@ -1,0 +1,17 @@
+{
+ "name": "Campinas (city)",
+ "full": "the Município de Campinas, São Paulo",
+ "code": "BR-SP-CAMPINAS",
+ "slug": "brazil-campinas-city",
+ "parent": "br-sp",
+ "official": "Diário Oficial do Município de Campinas",
+ "publisher": "Câmara Municipal de Campinas",
+ "site": "Câmara Municipal de Campinas, SAPL",
+ "site_url": "https://sapl.campinas.sp.leg.br/norma/1",
+ "holds": "| Folder | Act | Versions |\n| --- | --- | ---: |\n| `lei-organica/` | Lei Orgânica do Município de Campinas, de 30 de março de 1990 | 1 (text in force as compiled) |\n\n**The Lei Orgânica.** The Lei Orgânica is given only as the Câmara's compiled edition (\"Atualizada até a Emenda nº 55, de 6 de maio de 2025\"), from the PDF its SAPL holds, dated 6 May 2025 and committed as the publisher's text (the oldest version available). The text as promulgated on 30 March 1990 and the wordings the amendments replaced are not reconstructed.\n\nState law is in [brazil-sao-paulo-law](https://github.com/lexifina/brazil-sao-paulo-law); federal law is in [brazil-law](https://github.com/lexifina/brazil-law).",
+ "dates": "The Lei Orgânica is given as the Câmara's compiled edition \"Atualizada até a Emenda nº 55, de 6 de maio de 2025\", dated 6 May 2025 (the day of that Emenda) and committed as the publisher's text; the text as promulgated on 30 March 1990 and the earlier wordings are not reconstructed. Commits are at noon in Campinas.",
+ "built": "The PDF is read line by line: the letterhead and footer on every page, page numbers, the table of contents before the preamble and the signatures after \"Sala de Sessões, em 30 de Março de 1990.\" are left out. The edition's notes in parentheses (\"(Nova redação dada pela Emenda nº ...)\", \"(Acrescido pela Emenda nº ...)\", \"(Revogado pela ...)\") are left out of the text, and each provision the edition marks \"(Declarado inconstitucional pela ADIn nº ...)\" is left out whole. Lines are joined into paragraphs (a new paragraph at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\"). One file per Art.; the transitional provisions, numbered from 1 again, are adt-*.",
+ "limits": "The record is SAPL's: a version is only as exact as the Câmara's text for it. Ordinary and complementary laws are not in yet. The text is not the official version: only the Diário Oficial do Município is authoritative.",
+ "build": "built: the law of Campinas from the Câmara Municipal's SAPL",
+ "terms": "- SAPL (the source): \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\" (CC BY-SA 4.0): source credited above.\n"
+}

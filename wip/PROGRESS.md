@@ -4,3 +4,4 @@ Private. Municipal tier, SAPL wave via global-law-main-composer. Source: Câmara
 - 2026-11-01T06:15:40Z: repo ready; PUBLISHed: 10-lei-organica.PUBLISH 
 - 2026-11-01T07:19:35Z: repo ready; PUBLISHed: 10-lei-organica.PUBLISH 30-leis-001.PUBLISH 
 - 2026-11-01T08:17:29Z: repo ready; PUBLISHed: 10-lei-organica.PUBLISH 30-leis-001.PUBLISH 30-leis-002.PUBLISH 
+- 2026-11-01T11:21:25Z: repo ready; PUBLISHed: 10-lei-organica.PUBLISH 30-leis-001.PUBLISH 30-leis-002.PUBLISH 30-leis-003.PUBLISH 30-leis-004.PUBLISH 30-leis-005.PUBLISH 

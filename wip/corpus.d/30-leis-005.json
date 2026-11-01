@@ -1,0 +1,2605 @@
+{
+ "country": {
+  "code": "BR-SP-CAMPINAS",
+  "name": "Campinas",
+  "slug": "brazil-campinas-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Campinas (SAPL)",
+   "email": "sapl@campinas.sp.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Campinas, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.campinas.sp.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Campinas, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.campinas.sp.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-01",
+   "licence": "Texts: Câmara Municipal de Campinas, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.campinas.sp.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "46 acts in this part."
+  }
+ ],
+ "laws": {
+  "lc-2025-00554": {
+   "label": "Lei Complementar nº 554, de 10 de dezembro de 2025",
+   "title": "ALTERA A LEI Nº 5.118, DE 14 DE JULHO DE 1981, QUE \"AUTORIZA O PODER EXECUTIVO A INSTITUIR A FUNDAÇÃO JOSÉ PEDRO DE OLIVEIRA, CRIA UMA RESERVA FLORESTAL E DÁ OUTRAS PROVIDÊNCIAS\".",
+   "kind": "law",
+   "enacted": "2025-12-10",
+   "published": "2025-12-11",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57501",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16838": {
+   "label": "Lei nº 16.838, de 9 de dezembro de 2025",
+   "title": "PROÍBE A COMERCIALIZAÇÃO E A ADMINISTRAÇÃO DE MEDICAMENTOS INIBIDORES DO ESTRO (MEDICAMENTOS ANTICIO) EM FÊMEAS DAS ESPÉCIES CANINA E FELINA NO MUNICÍPIO DE CAMPINAS E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2025-12-09",
+   "published": "2025-12-09",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57499",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16837": {
+   "label": "Lei nº 16.837, de 9 de dezembro de 2025",
+   "title": "DENOMINA PRAÇA CICERO AVELINO DA SILVA UMA PRAÇA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-12-09",
+   "published": "2025-12-10",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57498",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16836": {
+   "label": "Lei nº 16.836, de 9 de dezembro de 2025",
+   "title": "DENOMINA PRAÇA ANERSIO RAMPAZZO O REMANESCENTE DE UMA PRAÇA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-12-09",
+   "published": "2025-12-10",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57497",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16835": {
+   "label": "Lei nº 16.835, de 4 de dezembro de 2025",
+   "title": "INSTITUI, EM CAMPINAS, O DIA MUNICIPAL DA PREMATURIDADE E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2025-12-04",
+   "published": "2025-12-05",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57485",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16834": {
+   "label": "Lei nº 16.834, de 4 de dezembro de 2025",
+   "title": "DENOMINA RUA LUIZ MONTAGNER UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-12-04",
+   "published": "2025-12-05",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57484",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16833": {
+   "label": "Lei nº 16.833, de 4 de dezembro de 2025",
+   "title": "DENOMINA RUA YOLANDA FAVARO FANTUCCI UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-12-04",
+   "published": "2025-12-05",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57483",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16832": {
+   "label": "Lei nº 16.832, de 4 de dezembro de 2025",
+   "title": "DENOMINA PRAÇA ROBERTO TEIXEIRA REIS UMA PRAÇA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-12-04",
+   "published": "2025-12-05",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57482",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16831": {
+   "label": "Lei nº 16.831, de 4 de dezembro de 2025",
+   "title": "DENOMINA PRAÇA ANITA MENDES ALEIXO SARAN UM SISTEMA DE LAZER DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-12-04",
+   "published": "2025-12-05",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57481",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16830": {
+   "label": "Lei nº 16.830, de 26 de novembro de 2025",
+   "title": "INSTITUI A SEMANA DA IMPERATRIZ E A INCLUI NO CALENDÁRIO OFICIAL DE EVENTOS DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-11-26",
+   "published": "2025-11-27",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57430",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-00553": {
+   "label": "Lei Complementar nº 553, de 26 de novembro de 2025",
+   "title": "ALTERA A LEI COMPLEMENTAR Nº 40, DE 1º DE OUTUBRO DE 2013, QUE \"AUTORIZA A DOAÇÃO DE TERRENO MUNICIPAL À UNIÃO PARA FINS DE INSTALAÇÃO DA SEDE DO DEPARTAMENTO DE POLÍCIA FEDERAL EM CAMPINAS\"",
+   "kind": "law",
+   "enacted": "2025-11-26",
+   "published": "2025-11-27",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57429",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-00551": {
+   "label": "Lei Complementar nº 551, de 24 de novembro de 2025",
+   "title": "INSTITUI A IMPLANTAÇÃO DAS MICROFLORESTAS URBANAS NO MUNICÍPIO DE CAMPINAS E O SEU PROGRAMA DE ADOÇÃO, ESTABELECE SEUS OBJETIVOS, PROCESSOS, LIMITAÇÕES, RESPONSABILIDADES E BENEFÍCIOS DOS ADOTANTES.",
+   "kind": "law",
+   "enacted": "2025-11-24",
+   "published": "2025-11-25",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57415",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16828": {
+   "label": "Lei nº 16.828, de 14 de novembro de 2025",
+   "title": "DENOMINA RUA LUIZ GOMES UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-11-14",
+   "published": "2025-11-17",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57394",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16827": {
+   "label": "Lei nº 16.827, de 14 de novembro de 2025",
+   "title": "INSTITUI A SEMANA MUNICIPAL CARLOS TEIXEIRA DE CONSCIENTIZAÇÃO E COMBATE AO BULLYING, NO ÂMBITO DO MUNICÍPIO DE CAMPINAS, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2025-11-14",
+   "published": "2025-11-17",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57393",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16826": {
+   "label": "Lei nº 16.826, de 14 de novembro de 2025",
+   "title": "DENOMINA RUA BRASILINA ALVES PEREIRA PANUCHE VIAS PÚBLICAS DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-11-14",
+   "published": "2025-11-17",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57392",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16825": {
+   "label": "Lei nº 16.825, de 14 de novembro de 2025",
+   "title": "DENOMINA AVENIDA NIRA NUNES DO AMARAL UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-11-14",
+   "published": "2025-11-17",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57391",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16824": {
+   "label": "Lei nº 16.824, de 14 de novembro de 2025",
+   "title": "DISPÕE SOBRE O PLANO PLURIANUAL PARA O QUADRIÊNIO 2026-2029",
+   "kind": "law",
+   "enacted": "2025-11-14",
+   "published": "2025-11-17",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57390",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-00549": {
+   "label": "Lei Complementar nº 549, de 14 de novembro de 2025",
+   "title": "DISPÕE SOBRE OS CRITÉRIOS PARA INSTALAÇÃO E FUNCIONAMENTO DE ESTABELECIMENTOS BANCÁRIOS E DEMAIS INSTITUIÇÕES FINANCEIRAS, NA FORMA QUE ESPECIFICA.",
+   "kind": "law",
+   "enacted": "2025-11-14",
+   "published": "2025-11-17",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57388",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16823": {
+   "label": "Lei nº 16.823, de 12 de novembro de 2025",
+   "title": "DENOMINA SISTEMA DE LAZER JAIR COLOMBINI UM SISTEMA DE LAZER DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-11-12",
+   "published": "2025-11-13",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57374",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16822": {
+   "label": "Lei nº 16.822, de 12 de novembro de 2025",
+   "title": "DENOMINA PRAÇA PAULINA BUENO MENDONÇA UMA PRAÇA PÚBLICA DO MUNICÍPIO DE CAMPINAS",
+   "kind": "law",
+   "enacted": "2025-11-12",
+   "published": "2025-11-13",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57373",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16821": {
+   "label": "Lei nº 16.821, de 12 de novembro de 2025",
+   "title": "DENOMINA RUA ADELICE FRANCISCA DA SILVA SANTOS UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-11-12",
+   "published": "2025-11-13",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57372",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16820": {
+   "label": "Lei nº 16.820, de 10 de novembro de 2025",
+   "title": "DENOMINA RUA ALDA DE OLIVEIRA GADIA UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-11-10",
+   "published": "2025-11-11",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57360",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16819": {
+   "label": "Lei nº 16.819, de 10 de novembro de 2025",
+   "title": "DENOMINA AVENIDA DANIEL VICTOR PEREIRA RINALDI UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-11-10",
+   "published": "2025-11-11",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57359",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16818": {
+   "label": "Lei nº 16.818, de 10 de novembro de 2025",
+   "title": "DENOMINA PRAÇA LUIZ FELIPPE TONHI UMA PRAÇA PÚBLICA DO MUNICÍPIO DE CAMPINAS",
+   "kind": "law",
+   "enacted": "2025-11-10",
+   "published": "2025-11-11",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57358",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-00548": {
+   "label": "Lei Complementar nº 548, de 10 de novembro de 2025",
+   "title": "DISPÕE SOBRE A ALTERAÇÃO DA DESTINAÇÃO DE ÁREA PÚBLICA MUNICIPAL, NA FORMA QUE ESPECIFICA.",
+   "kind": "law",
+   "enacted": "2025-11-10",
+   "published": "2025-11-11",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57357",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16817": {
+   "label": "Lei nº 16.817, de 5 de novembro de 2025",
+   "title": "DENOMINA RUA CLEUSA BONITA VIAS PÚBLICAS DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-11-05",
+   "published": "2025-11-06",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57344",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16816": {
+   "label": "Lei nº 16.816, de 5 de novembro de 2025",
+   "title": "DENOMINA RUA JOSÉ TAVARES DOS SANTOS UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-11-05",
+   "published": "2025-11-06",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57343",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16815": {
+   "label": "Lei nº 16.815, de 31 de outubro de 2025",
+   "title": "DENOMINA RUA CARLOS PAPA UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-10-31",
+   "published": "2025-11-03",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57328",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16814": {
+   "label": "Lei nº 16.814, de 31 de outubro de 2025",
+   "title": "ESTABELECE O PROCEDIMENTO DE NOTIFICAÇÃO COMPULSÓRIA DOS CASOS DE INTOXICAÇÃO POR METANOL ATENDIDOS EM ESTABELECIMENTOS DE SAÚDE PÚBLICOS E PRIVADOS NO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-10-31",
+   "published": "2025-11-03",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57327",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-00547": {
+   "label": "Lei Complementar nº 547, de 31 de outubro de 2025",
+   "title": "DESINCORPORA DA CLASSE DE BENS PÚBLICOS DE USO COMUM DO POVO, TRANSFERE PARA A CLASSE DE BENS DOMINICAIS E AUTORIZA O PODER EXECUTIVO A ALIENAR EXCLUSIVAMENTE AOS PROPRIETÁRIOS DOS IMÓVEIS LINDEIROS ÁREA DE PASSAGEM DE PEDESTRES DE PROPRIEDADE MUNICIPAL LOCALIZADA NO LOTEAMENTO JARDIM DOS OLIVEIRAS - 3ª PARTE E DÁ OUTRAS PROVIDÊNCIAS",
+   "kind": "law",
+   "enacted": "2025-10-31",
+   "published": "2025-11-03",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57326",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16813": {
+   "label": "Lei nº 16.813, de 21 de outubro de 2025",
+   "title": "INSTITUI A SEMANA DE CONSCIENTIZAÇÃO SOBRE O CLIMATÉRIO NO MUNICÍPIO DE CAMPINAS E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2025-10-21",
+   "published": "2025-10-22",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57283",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16812": {
+   "label": "Lei nº 16.812, de 21 de outubro de 2025",
+   "title": "ALTERA DISPOSITIVO DA LEI Nº 6.849, DE 17 DE DEZEMBRO DE 1991, QUE \"CRIA O CONSELHO MUNICIPAL DE POLÍTICAS SOBRE DROGAS - COMAD\".",
+   "kind": "law",
+   "enacted": "2025-10-21",
+   "published": "2025-10-22",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57282",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-00546": {
+   "label": "Lei Complementar nº 546, de 21 de outubro de 2025",
+   "title": "ALTERA A LEI Nº 5.472, DE 25 DE SETEMBRO DE 1984, QUE \"DESINCORPORA DA CLASSE DE BENS PÚBLICOS DE USO COMUM DO POVO E TRANSFERE PARA A DE BENS PATRIMONIAIS FAIXAS DE TERRENO DE PROPRIEDADE DA PREFEITURA MUNICIPAL DE CAMPINAS E AUTORIZA A VENDA AOS PROPRIETÁRIOS LINDEIROS\"",
+   "kind": "law",
+   "enacted": "2025-10-21",
+   "published": "2025-10-22",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57281",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-00545": {
+   "label": "Lei Complementar nº 545, de 21 de outubro de 2025",
+   "title": "DESAFETA ÁREA DE PROPRIEDADE MUNICIPAL DA CLASSE DE BENS ESPECIAIS, TRANSFERE-A PARA A CLASSE DE BENS DOMINICAIS E AUTORIZA SUA DOAÇÃO EM FAVOR DO CONDOMÍNIO RESIDENCIAL BRISA DA MATA.",
+   "kind": "law",
+   "enacted": "2025-10-21",
+   "published": "2025-10-22",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57279",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-00544": {
+   "label": "Lei Complementar nº 544, de 21 de outubro de 2025",
+   "title": "DESAFETA BENS PÚBLICOS MUNICIPAIS E AUTORIZA O PODER EXECUTIVO A ALIENAR, EXCLUSIVAMENTE AOS PROPRIETÁRIOS LINDEIROS, ÁREA DE VIELA DE PASSAGEM DE PEDESTRES, DE PROPRIEDADE DA MUNICIPALIDADE, DO LOTEAMENTO CAMINHOS DE SAN CONRADO.",
+   "kind": "law",
+   "enacted": "2025-10-21",
+   "published": "2025-10-22",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57280",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16811": {
+   "label": "Lei nº 16.811, de 14 de outubro de 2025",
+   "title": "DENOMINA PRAÇA ISAC BENICIO CARDOSO PARTE DE UMA PRAÇA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-10-14",
+   "published": "2025-10-15",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57243",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16810": {
+   "label": "Lei nº 16.810, de 14 de outubro de 2025",
+   "title": "DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL O CENTRO DE REFERÊNCIA PAICA - PROGRAMA DE ATENÇÃO INTEGRAL À CRIANÇA E AO ADOLESCENTE.",
+   "kind": "law",
+   "enacted": "2025-10-14",
+   "published": "2025-10-15",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57242",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16809": {
+   "label": "Lei nº 16.809, de 14 de outubro de 2025",
+   "title": "OBRIGA AS CONCESSIONÁRIAS DE VEÍCULOS SITUADAS NO MUNICÍPIO DE CAMPINAS A AFIXAR EM SUAS DEPENDÊNCIAS INFORMATIVO SOBRE OS DIREITOS DA PESSOA COM DEFICIÊNCIA REFERENTES À LEI FEDERAL Nº 8.989, DE 24 DE FEVEREIRO DE 1995, QUE \"DISPÕE SOBRE A ISENÇÃO DO IMPOSTO SOBRE PRODUTOS INDUSTRIALIZADOS (IPI) NA AQUISIÇÃO DE AUTOMÓVEIS PARA TRANSPORTE AUTÔNOMO DE PASSAGEIROS, BEM COMO POR PESSOAS COM DEFICIÊNCIA\".",
+   "kind": "law",
+   "enacted": "2025-10-14",
+   "published": "2025-10-15",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57241",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16808": {
+   "label": "Lei nº 16.808, de 14 de outubro de 2025",
+   "title": "DENOMINA RUA ANTONIO BEZERRA DOS SANTOS UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-10-14",
+   "published": "2025-10-15",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57240",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-00543": {
+   "label": "Lei Complementar nº 543, de 14 de outubro de 2025",
+   "title": "DESAFETA BENS PÚBLICOS MUNICIPAIS E AUTORIZA O PODER EXECUTIVO A ALIENAR, EXCLUSIVAMENTE AOS PROPRIETÁRIOS LINDEIROS, ÁREA DE VIELA DE PASSAGEM DE PEDESTRES, DE PROPRIEDADE DA MUNICIPALIDADE, DO LOTEAMENTO ARRUAMENTO D.A.E., QUARTEIRÃO Nº 2.749.",
+   "kind": "law",
+   "enacted": "2025-10-14",
+   "published": "2025-10-15",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57237",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-00542": {
+   "label": "Lei Complementar nº 542, de 14 de outubro de 2025",
+   "title": "DISPÕE SOBRE A TRANSFORMAÇÃO DE CARGOS PÚBLICOS DE PROVIMENTO EFETIVO DE ENGENHEIRO NA PREFEITURA MUNICIPAL DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-10-14",
+   "published": "2025-10-15",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57236",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-00541": {
+   "label": "Lei Complementar nº 541, de 14 de outubro de 2025",
+   "title": "AUTORIZA O PODER EXECUTIVO A DOAR ÁREAS DE PROPRIEDADE MUNICIPAL AO FUNDO DE ARRENDAMENTO RESIDENCIAL - FAR, REPRESENTADO PELA CAIXA ECONÔMICA FEDERAL - CEF, PARA FINS DE CONSTRUÇÃO DE MORADIAS DESTINADAS A ALIENAÇÃO NO ÂMBITO DO PROGRAMA MINHA CASA, MINHA VIDA - PMCMV",
+   "kind": "law",
+   "enacted": "2025-10-14",
+   "published": "2025-10-15",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57234",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16807": {
+   "label": "Lei nº 16.807, de 7 de outubro de 2025",
+   "title": "DENOMINA PRAÇA ANTONIO MENDONÇA SOBRINHO UMA PRAÇA PÚBLICA DO MUNICÍPIO DE CAMPINAS",
+   "kind": "law",
+   "enacted": "2025-10-07",
+   "published": "2025-10-08",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57213",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-00540": {
+   "label": "Lei Complementar nº 540, de 7 de outubro de 2025",
+   "title": "DESINCORPORA DA CLASSE DOS BENS DE USO COMUM DO POVO, TRANSFERE PARA A CLASSE DOS BENS DOMINICAIS E AUTORIZA O PODER EXECUTIVO A DOAR ÁREA DE PROPRIEDADE DA MUNICIPALIDADE À ARQUIDIOCESE DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-10-07",
+   "published": "2025-10-08",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57212",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-00539": {
+   "label": "Lei Complementar nº 539, de 7 de outubro de 2025",
+   "title": "DISPÕE SOBRE O PROGRAMA DE REGULARIZAÇÃO FISCAL DE CAMPINAS - REFIS CAMPINAS 2025, QUE OFERECE CONDIÇÕES ESPECIAIS POR TEMPO DETERMINADO PARA PAGAMENTO, À VISTA OU PARCELADO, DE CRÉDITOS TRIBUTÁRIOS E NÃO TRIBUTÁRIOS, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2025-10-07",
+   "published": "2025-10-08",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57211",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-16806": {
+   "label": "Lei nº 16.806, de 2 de outubro de 2025",
+   "title": "DENOMINA CAMPO DE FUTEBOL JOSÉ APARECIDO DOS SANTOS - ARENA CIDÃO SANTOS, UMA ÁREA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2025-10-02",
+   "published": "2025-10-03",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57190",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lc-2025-00554",
+   "short": "LC 554/2025",
+   "title": "Lei Complementar nº 554, de 10 de dezembro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57501",
+   "first_law": "lc-2025-00554",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-12-11",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57501/lei_complementar_no_554_-_2025.pdf",
+     "sha256": "bc51b52179667026a5f913dcb7b1b4d18fe97cb339af203422bae93b7d56bb65",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 554, DE 10 DE DEZEMBRO DE 2025 Altera a Lei nº 5.118, de 14 de julho de 1981, que \"autoriza o Poder Executivo a instituir a Fundação José Pedro de Oliveira, cria uma reserva florestal e dá outras providências\".\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei nº 5.118, de 14 de julho de 1981, passa a vigorar com as seguintes alterações:\n\"Art. 4º-A. Para a consecução de seu objeto institucional, a Fundação José Pedro de Oliveira deverá observar como diretrizes básicas:\nI - promover a conservação e a recuperação da natureza, a produção de conhecimento e a educação ambiental na região de Campinas;\nII - ser referência em gestão integrada de áreas protegidas e na articulação dos diversos setores da sociedade para a produção de conhecimento e a realização de educação ambiental transformadora;\nIII - manter o comprometimento, a eficiência, a ética, o respeito, a responsabilidade socioambiental e a qualidade de vida.\n............................................................\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º A Fundação contará com as seguintes receitas e recursos:\nI - dotação consignada anualmente no orçamento do Município de Campinas;\nII - subvenções e auxílios provenientes de entidades públicas e privadas;\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 11 de dezembro de 2025\nIII - doações de pessoas físicas ou jurídicas, nacionais ou estrangeiras;\nIV - rendas eventuais;\nV - outros recursos decorrentes de contratos e convênios;\nVI - recursos provenientes do uso de produtos, subprodutos e serviços decorrentes da exploração da imagem e do espaço da Unidade de Conservação;\nVII - o valor das multas administrativas impostas pela prática de atos lesivos ao meio ambiente e das taxas incidentes sobre a utilização de recursos ambientais ocorridos na zona de amortecimento;\nVIII - recursos decorrentes de contrapartidas financeiras originárias de autorizações, permissões de uso e concessões;\nIX - recursos decorrentes de cursos, capacitações, consultorias, estudos, pesquisas e realização de eventos;\nX - recursos decorrentes de prestação de serviços de consultoria ambiental e assessoria para instituições públicas e privadas, inclusive para outros Municípios.\nParágrafo único. As situações previstas nos incisos VI, VIII, IX e X serão definidas em portaria publicada pela Fundação José Pedro de Oliveira, observado o disposto nos planos de manejo das unidades de conservação instituídas pelo Município de Campinas.\n.....................................................................\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º.........................................................\n.....................................................................\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 11 de dezembro de 2025\n§ 8º Caso não haja interesse por parte das instituições relacionadas nos incisos VIII e IX do caput, outros representantes poderão ser indicados por instituições de ensino estabelecidas no município.\n"
+      },
+      "art-0009-a": {
+       "label": "Art. 9º-A",
+       "kind": "article",
+       "text": "Art. 9º-A. O Conselho de Administração da Fundação reunir-se-á ordinariamente em reunião semestral, com convocação antecipada de no mínimo 10 (dez) dias, por meio da imprensa oficial do Município e de meio eletrônico.\nParágrafo único. A ausência não justificada dos representantes de um assento do Conselho em 3 (três) reuniões ordinárias consecutivas ou em 4 (quatro) reuniões alternadas implicará a perda do mandato, sendo assegurada a oportunidade de justificar as ausências.\n"
+      },
+      "art-0009-b": {
+       "label": "Art. 9º-B",
+       "kind": "article",
+       "text": "Art. 9º-B. São atribuições do Conselho de Administração:\nI - deliberar sobre o planejamento de atividades estratégicas plurianuais e o relatório anual de prestação de contas;\nII - elaborar e aprovar seu regimento interno, bem como suas alterações;\nIII - deliberar sobre a organização do quadro de funcionários da Fundação;\nIV - pronunciar-se sobre resoluções, portarias e demais instrumentos normativos expedidos pela Presidência da Fundação José Pedro de Oliveira, ressalvados os atos de mero expediente;\nV - manter intercâmbio com outros colegiados de políticas públicas de conservação e defesa do meio ambiente e da biodiversidade, gestão de áreas protegidas, pesquisa científica e educação, promovendo a articulação interinstitucional e a troca de experiências;\nVI - solicitar, avaliar e emitir pareceres sobre os relatórios do sistema interno e de auditoria da Fundação José Pedro de Oliveira;\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 11 de dezembro de 2025\nVII - conceder ou cassar títulos de membros honorários e beneméritos da Fundação José Pedro de Oliveira.\n"
+      },
+      "art-0009-c": {
+       "label": "Art. 9º-C",
+       "kind": "article",
+       "text": "Art. 9º-C. O Conselho Fiscal será composto de 3 (três) membros efetivos e respectivos 3 (três) membros suplentes, indicados pelo presidente da Fundação e aprovados pelo Conselho de Administração da Fundação, entre pessoas com formação e experiência compatíveis com as atribuições do Conselho Fiscal.\n§ 1º O presidente do Conselho Fiscal será eleito dentre os seus membros efetivos.\n§ 2º É vedada a acumulação da função de membro efetivo ou suplente do Conselho Fiscal com qualquer outra função da Fundação.\n§ 3º O mandato dos membros do Conselho Fiscal será de 2 (dois) anos, permitida a recondução.\n§ 4º O Conselho Fiscal reunir-se-á anualmente em sessões ordinárias e extraordinariamente quando convocado por seu presidente, por 2 (dois) de seus membros ou pelo presidente da Fundação.\n§ 5º Perderá o mandato o membro do Conselho Fiscal que deixar de comparecer a 2 (duas) reuniões consecutivas ou a 3 (três) reuniões alternadas, sem justificativa, no período de 2 (dois) anos.\n§ 6º São atribuições do Conselho Fiscal:\nI - apreciar as contas, balancetes e balanços da Fundação;\nII - opinar sobre os assuntos de contabilidade, gestão orçamentária, patrimonial e financeira, por solicitação do presidente da Fundação ou do Conselho de Administração;\nIII - elaborar o seu regimento interno;\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 11 de dezembro de 2025\nIV - requisitar da Presidência da Fundação as informações necessárias ao bom desempenho de suas atribuições.\n§ 7º O Conselho Fiscal poderá requisitar e examinar, a qualquer tempo, documentos, processos ou papéis relacionados à administração financeira, orçamentária e patrimonial da Fundação.\n...................................................................\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12.......................................................\nI - que a mata seja conservada como Reserva Florestal e usada exclusivamente para estudos, pesquisas e outras atividades de caráter científico e cultural, sendo vedado o seu uso para passeios públicos, lazeres e distrações, bem como para fins econômicos, exceto nas atividades previstas no Plano de Manejo e no Sistema Nacional de Unidades de Conservação - SNUC;\nII - que seja mantida a proibição de corte de qualquer árvore, exceto de espécies exóticas invasoras e com risco de queda na área de uso público;\n...................................................................\nParágrafo único. O não cumprimento de qualquer das condições referidas neste artigo, bem como o desvio das finalidades previstas no art. 4º desta Lei, ou a desapropriação de área adjacente à mata, exceto, neste último caso, para ampliar a proteção da Reserva Florestal, importará em revogação da doação e no retorno da mata para o patrimônio de Jandyra Pamplona de Oliveira ou seus sucessores.\" (NR)\nArt. 2º Esta Lei Complementar entra em vigor na data da sua publicação.\nCampinas, 10 de dezembro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 554, de 10 de dezembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16838",
+   "short": "Lei 16838/2025",
+   "title": "Lei nº 16.838, de 9 de dezembro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57499",
+   "first_law": "lei-2025-16838",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-12-09",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57499/lei_no_16.838-2025.pdf",
+     "sha256": "3f3fd6f796c88dbcf1713ac1d5d2ec0579484984220638d4bc15b694755a650f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.838, DE 9 DE DEZEMBRO DE 2025 Proíbe a comercialização e a administração de medicamentos inibidores do estro (medicamentos anticio) em fêmeas das espécies canina e felina no município de Campinas e dá outras providências O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam proibidas, no âmbito do município de Campinas, a comercialização e a administração de medicamentos inibidores do estro (medicamentos anticio) em fêmeas das espécies canina e felina.\nParágrafo único. Excetua-se da proibição do caput a medicação prescrita por médico--veterinário e utilizada de acordo com o receituário, o qual deverá, obrigatoriamente, descrever os motivos que justificam a prescrição dessa medicação.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A infração a esta Lei sujeitará o autor a apreensão dos medicamentos e a multa no valor de 1.000 (mil) a 2.000 (duas mil) Unidades Fiscais de Campinas - UFICs, bem como às sanções descritas no § 1º-A do art. 32 da Lei Federal nº 9.605, de 12 de fevereiro de 1998.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei poderá ser regulamentada pelo chefe do Poder Executivo no que couber, mediante decreto.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 09 de dezembro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.838, de 9 de dezembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16837",
+   "short": "Lei 16837/2025",
+   "title": "Lei nº 16.837, de 9 de dezembro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57498",
+   "first_law": "lei-2025-16837",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-12-10",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57498/lei_no_16.837-2025.pdf",
+     "sha256": "82e7817cf49945db0413c6dadb09f9d624ff80418d9c62e6ed511aab40d47663",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.837, DE 9 DE DEZEMBRO DE 2025 Denomina Praça Cicero Avelino da Silva uma praça pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Praça Cicero Avelino da Silva a Parte 2 da Praça 4 (Quarteirão 17097, Código Cartográfico 3442.54.43.0001, com área de 779,85m²) do loteamento Jardim Esmeraldina, situada entre a Avenida Edmundo Vignatti, a Rua José Maurício Garcia e a Rua Achilles Brasil, todas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 09 de dezembro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.837, de 9 de dezembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16836",
+   "short": "Lei 16836/2025",
+   "title": "Lei nº 16.836, de 9 de dezembro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57497",
+   "first_law": "lei-2025-16836",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-12-10",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57497/lei_no_16.836-2025.pdf",
+     "sha256": "562888599d6cb5a476cf2edcae8dcc750a13e4c5b502ccd5a25271fcf05b9087",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.836, DE 9 DE DEZEMBRO DE 2025 Denomina Praça Anersio Rampazzo o remanescente de uma praça pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado Praça Anersio Rampazzo o Remanescente da Praça 2 (Quarteirão 8009, Código Cartográfico 3244.31.98.0838, com área de 36.868,94m²) do loteamento Parque dos Pomares, situado entre a Rua Lucio Peigo, a Rua 27 e a Rua Antonio Ramos, todas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 09 de dezembro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.836, de 9 de dezembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16835",
+   "short": "Lei 16835/2025",
+   "title": "Lei nº 16.835, de 4 de dezembro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57485",
+   "first_law": "lei-2025-16835",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-12-05",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57485/lei_no_16.835-2025.pdf",
+     "sha256": "6f20c5d40c3d26242ca50d2bf8f28a128cddcb7dd2b12325ffac4f20f79f65c0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.835, DE 4 DE DEZEMBRO DE 2025 Institui, em Campinas, o Dia Municipal da Prematuridade e dá outras providências.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no calendário oficial de eventos do município de Campinas, o dia 17 de novembro de cada ano como o Dia Municipal da Prematuridade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A instituição do Dia Municipal da Prematuridade tem como objetivo promover a conscientização sobre a prematuridade e a divulgação dos fatores de risco.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica a critério do Poder Público municipal estabelecer e organizar o calendário das atividades que serão desenvolvidas no Dia Municipal da Prematuridade.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 04 de dezembro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.835, de 4 de dezembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16834",
+   "short": "Lei 16834/2025",
+   "title": "Lei nº 16.834, de 4 de dezembro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57484",
+   "first_law": "lei-2025-16834",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-12-05",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57484/lei_no_16.834-2025.pdf",
+     "sha256": "34b07a19e0df7043eb19c3fd1689e41b7af31cd933d04d677bf61355bbd18275",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.834, DE 4 DE DEZEMBRO DE 2025 Denomina Rua Luiz Montagner uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Luiz Montagner a Rua 3 do loteamento Residencial Vista Campinas, com início na Rua 12 e término na Rua 8, ambas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 04 de dezembro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.834, de 4 de dezembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16833",
+   "short": "Lei 16833/2025",
+   "title": "Lei nº 16.833, de 4 de dezembro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57483",
+   "first_law": "lei-2025-16833",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-12-05",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57483/lei_no_16.833-2025.pdf",
+     "sha256": "a18a6723b3ead356ab12e2f3da88394b9c41d0c4beb3f93125630f96a33478ff",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.833, DE 4 DE DEZEMBRO DE 2025 Denomina Rua Yolanda Favaro Fantucci uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Yolanda Favaro Fantucci a Rua 9 do loteamento Ville Sainte Anne, com início na Rua 11 e término na Rua 6, ambas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 04 de dezembro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.833, de 4 de dezembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16832",
+   "short": "Lei 16832/2025",
+   "title": "Lei nº 16.832, de 4 de dezembro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57482",
+   "first_law": "lei-2025-16832",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-12-05",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57482/lei_no_16.832-2025.pdf",
+     "sha256": "33db760a008e8e5f75d4df646aaf4c392df9d9c930c395a11ee58557699ba081",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.832, DE 4 DE DEZEMBRO DE 2025 Denomina Praça Roberto Teixeira Reis uma praça pública do município de Campinas O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Praça Roberto Teixeira Reis a Praça 1 (Quarteirão 16733, Código Cartográfico 3441.12.12.0001, com área de 108,30m²) do loteamento Avenida da Saudade, situada entre a Avenida Washington Luiz e a Avenida Marechal Carmona, ambas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 4 de dezembro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.832, de 4 de dezembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16831",
+   "short": "Lei 16831/2025",
+   "title": "Lei nº 16.831, de 4 de dezembro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57481",
+   "first_law": "lei-2025-16831",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-12-05",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57481/lei_no_16.831-2025.pdf",
+     "sha256": "b43053d92b23f3894fdec897076f61a5b11e5e26aeb166dcaff110723739fae8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.831, DE 4 DE DEZEMBRO DE 2025 Denomina Praça Anita Mendes Aleixo Saran um sistema de lazer do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado Praça Anita Mendes Aleixo Saran o Sistema de Lazer 11 (Quarteirão 17762, Código Cartográfico 3264.22.46.0001, com área de 9.523,44m²) do loteamento Alphaville Dom Pedro Zero, situado entre a Avenida 2, o Lado A da Avenida Monsenhor José Antonio Moraes Busch - Padre Busch (Avenida 4), a Rua José Ferrarezzo de Souza (Rua 8) e a Avenida 3, todos no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 4 de dezembro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.831, de 4 de dezembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16830",
+   "short": "Lei 16830/2025",
+   "title": "Lei nº 16.830, de 26 de novembro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57430",
+   "first_law": "lei-2025-16830",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-27",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57430/lei_no_16.830-2025.pdf",
+     "sha256": "c0667c11484f846d38f077e50076499aa3b75b55ea023395764e3a24a009e63c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.830, DE 26 DE NOVEMBRO DE 2025 Institui a Semana da Imperatriz e a inclui no calendário oficial de eventos do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída e incluída no calendário oficial de eventos do município de Campinas a Semana da Imperatriz, a ser comemorada anualmente na primeira semana do mês de setembro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Na Semana da Imperatriz serão envidados esforços, em homenagem às mulheres e às mães do Brasil, para destacar a cultura brasileira, principalmente a arte antiga, nas suas mais variadas formas de manifestação, visando resgatar a história e a importância da mulher na história, nas artes e na cultura, bem como o protagonismo e a liderança feminina, no passado e no presente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 26 de novembro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.830, de 26 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-00553",
+   "short": "LC 553/2025",
+   "title": "Lei Complementar nº 553, de 26 de novembro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57429",
+   "first_law": "lc-2025-00553",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-27",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57429/lei_complementar_no_553_-_2025.pdf",
+     "sha256": "44d83543581cdd6c27237c169baa42995d630305cfeb4d5b9a35fe8a32261c7b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 553, DE 26 DE NOVEMBRO DE 2025 Altera a Lei Complementar nº 40, de 1º de outubro de 2013, que \"autoriza a doação de terreno municipal à União para fins de instalação da sede do Departamento de Polícia Federal em Campinas\" O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei Complementar nº 40, de 1º de outubro de 2013, passa a vigorar com as seguintes alterações:\nEmenta: \"Autoriza a doação de terreno municipal à União para fins de instalação da sede da Delegacia de Polícia Federal em Campinas.\" (NR) \"Art. 1º...............................................................................\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a doação da área descrita no art. 1º desta Lei Complementar à União, para fins de instalação da sede da Delegacia de Polícia Federal em Campinas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A donatária fica obrigada a dar à área objeto desta doação a destinação prevista no art. 2º desta Lei Complementar.\n§ 1º Verificado o descumprimento da destinação prevista no art. 2º desta Lei Complementar, o Município constituirá a donatária em mora, assinalando-lhe prazo para regularização, findo o qual, sem atendimento, ocorrerá a reversão do bem ao patrimônio municipal, sem ônus para a Municipalidade.\n§ 2º Em caso de reversão, as benfeitorias eventualmente introduzidas no imóvel passarão a integrar o patrimônio municipal, independentemente de qualquer indenização.\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 27 de novembro de 2025 .............................................................................................\" (NR)\nArt. 2º Esta Lei Complementar entra em vigor na data de sua publicação.\nCampinas, 26 de novembro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 553, de 26 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-00551",
+   "short": "LC 551/2025",
+   "title": "Lei Complementar nº 551, de 24 de novembro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57415",
+   "first_law": "lc-2025-00551",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-25",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57415/lei_complementar_no_551_-_2025.pdf",
+     "sha256": "f1c2ca0538ae8a94148d7194993aac74a3b403125db94ef5f2ed7025b2d183f5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 551, DE 24 DE NOVEMBRO DE 2025 Institui a implantação das microflorestas urbanas no município de Campinas e o seu programa de adoção, e estabelece os seus objetivos, processos e limitações e as responsabilidades e benefícios dos adotantes O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída a implantação das microflorestas urbanas no âmbito do município de Campinas, com as seguintes definições, objetivos e critérios de localização:\nI - microflorestas urbanas são aglomerados de árvores mais densos que a arborização urbana, podendo também ser oriundas de plantios de reflorestamento convencional, de modo a criar um ecossistema florestal em espaços pequenos de áreas públicas;\nII - as microflorestas, fundamentalmente, atuam como captadores de carbono, absorvendo dióxido de carbono (CO2) da atmosfera e contribuindo para a diminuição do aquecimento global, prezando-se pelos Objetivos de Desenvolvimento Sustentável - ODS referentes às Cidades e Comunidades Sustentáveis, à Ação Contra a Mudança Global do Clima e à Vida Terrestre, bem como contribuem positivamente com o meio ambiente local, na medida em que melhoram o microclima, trazendo mais sombreado, umidade e frescor, sendo também produtoras de alimentos para a fauna local, atraindo e dando refúgio a animais na promoção da biodiversidade, além de serem zonas de nidificação, visando melhorar, de forma geral, a qualidade de vida urbana;\nIII - a localização das microflorestas será determinada em função da disponibilidade de áreas e dos índices de arborização das regiões em que se estrutura o município, e Texto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 25 de novembro de 2025 as microflorestas serão implantadas em bens públicos de uso comum do povo, como praças, parques, bosques, rotatórias e canteiros centrais e laterais das vias públicas, distribuídos por todo o município de Campinas, e sua dimensão se dará de acordo com as características físicas e limitações técnicas de cada local, sendo prioritariamente instaladas nas áreas de muito alto risco às ondas de calor, conforme Plano Local de Ação Climática, nas áreas de conectividade previstas no Plano Municipal do Verde e nos distritos do Campo Grande, Ouro Verde, Barão Geraldo, Sousas, Joaquim Egídio e Nova Aparecida.\nParágrafo único. As áreas institucionais, os equipamentos públicos urbanos, os equipamentos públicos comunitários e todos os bens públicos classificados como de uso especial, assim como os bens dominicais, não poderão ser utilizados para a implantação de microflorestas urbanas.\n"
+      },
+      "art-0002": {
+       "label": "Art 2º",
+       "kind": "article",
+       "text": "Art 2º Fica instituído o Programa de Adoção das Microflorestas Urbanas - PAMU, no âmbito do Município de Campinas, com os seguintes objetivos, entre outros:\nI - promover a participação da sociedade civil organizada e das pessoas jurídicas na urbanização sustentável e nos cuidados e na manutenção das microflorestas urbanas do Município de Campinas, em conjunto com o Poder Público municipal;\nII - estabelecer e implantar uma cultura de preservação e sustentabilidade nas áreas urbanas, com a conscientização da população e dos parceiros quanto ao desenvolvimento sustentável e à modulação do clima, bem como à valorização do espaço urbano, de modo a entenderem esses espaços como de responsabilidade concorrente com o Poder Público municipal;\nIII - propiciar que grupos organizados da sociedade, bem como empresas, auxiliem na idealização de projetos de preservação ambiental, sua manutenção e utilização, observando as necessidades especiais da população.\n"
+      },
+      "art-0003": {
+       "label": "Art 3º",
+       "kind": "article",
+       "text": "Art 3º Podem participar do Programa de Adoção das Microflorestas Urbanas - PAMU entidades da sociedade civil, associações de moradores, sociedades de amigos de bairro e pessoas jurídicas legalmente constituídas e cadastradas no Município de Campinas.\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 25 de novembro de 2025\n"
+      },
+      "art-0004": {
+       "label": "Art 4º",
+       "kind": "article",
+       "text": "Art 4º A adoção será formalizada por meio do Termo de Adoção, a ser celebrado entre o Município de Campinas, representado pelo titular da Secretaria Municipal de Serviços Públicos, e o adotante.\n§ 1º O Termo de Adoção terá vigência de até sessenta meses, podendo ser prorrogado sucessivas vezes, e deverá conter em suas cláusulas todas as condições a que fica subordinado o adotante, assim como as responsabilidades da Municipalidade e do adotante.\n§ 2º Poderá qualquer uma das partes rescindir o Termo de Adoção antes de seu término, devendo comunicá-lo à outra com antecedência mínima de trinta dias, sem qualquer direito à indenização por benfeitorias.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O processo para adoção das microflorestas urbanas será iniciado por requerimento do interessado dirigido à Prefeitura Municipal de Campinas, contendo:\nI - a qualificação completa do requerente, acompanhada de seu contrato ou estatuto social, ata de eleição da diretoria e documentos de identificação pessoal (RG e CPF) de seu representante legal;\nII - a identificação da área pretendida, por meio de croquis, fotografias, imagens de satélite ou indicação de suas coordenadas geográficas;\nIII - o projeto a ser desenvolvido no local indicado.\n§ 1º O cadastramento dos participantes do programa, os detalhes que o projeto deve conter, o rito do processo de adoção e suas etapas de análise, bem como o modelo-padrão do Termo de Adoção, serão regulamentados por decreto.\n§ 2º A proposta de projeto aprovada será publicada no Diário Oficial do Município de Campinas pela Secretaria Municipal de Serviços Públicos.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º A adoção de uma microfloresta urbana pode destinar-se à:\nI - implantação de microfloresta urbana;\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 25 de novembro de 2025\nII - conservação e manutenção de microfloresta urbana já implantada;\nIII - realização de atividades culturais, educacionais e ambientais.\nParágrafo único. Na hipótese do inciso I, as entidades e pessoas jurídicas que vierem a participar do Programa de Adoção das Microflorestas Urbanas - PAMU deverão zelar pela manutenção e conservação da microfloresta urbana por elas implantada.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Caberão ao Poder Executivo municipal, por meio dos órgãos competentes:\nI - a elaboração dos projetos para as microflorestas urbanas a serem implantadas pela própria Municipalidade;\nII - a definição das diretrizes a serem observadas nos projetos a serem executados pelos participantes do Programa de Adoção das Microflorestas Urbanas - PAMU;\nIII - a análise e aprovação dos projetos de que trata o art. 6º para as microflorestas urbanas a serem implantadas pela iniciativa privada no âmbito do programa; IV - a fiscalização da implantação do projeto aprovado e do cumprimento do estipulado no Termo de Adoção firmado.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Caberão ao adotante as seguintes responsabilidades:\nI - a elaboração dos projetos a serem apresentados ao Município para aprovação, observadas as diretrizes estabelecidas pelo Poder Executivo;\nII - a implantação dos projetos aprovados ou, quando elaborados pelo Poder Executivo municipal, sua execução com a utilização de recursos próprios (insumos e mão de obra);\nIII - a preservação e manutenção da área adotada, conforme as condições estabelecidas no Termo de Adoção e no projeto aprovado;\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 25 de novembro de 2025\nIV - o desenvolvimento de programas que digam respeito ao uso e à conservação da microfloresta urbana, conforme estabelecido no projeto aprovado, notadamente quanto à realização de atividades culturais, educacionais e ambientais.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º A adoção das microflorestas urbanas opera-se sem prejuízo da função do Poder Executivo de administrar e fiscalizar os próprios municipais.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Toda e qualquer alteração do projeto original mencionado no Termo de Adoção deverá, previamente, ser submetida ao órgão responsável da Secretaria Municipal de Serviços Públicos que o aprovou.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. A adoção não gera qualquer direito ao adotante de exploração econômica da área adotada e não altera a natureza jurídica do bem público de uso comum do povo.\nParágrafo único. É proibida a utilização do espaço público para a exibição de propagandas de qualquer espécie, notadamente as de natureza política, comercial e religiosa.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Os adotantes ficarão autorizados, após a assinatura do Termo de Adoção, a afixar na área adotada uma ou mais placas padronizadas alusivas ao processo de colaboração com o Poder Executivo municipal, bem como ao objetivo da adoção, conforme modelo a ser estabelecido em decreto regulamentador.\n§ 1º O ônus com relação à elaboração e colocação das placas será de inteira responsabilidade dos adotantes, observados os critérios estabelecidos pela legislação.\n§ 2º A fiscalização da publicidade nas áreas públicas municipais adotadas, nos termos autorizados pelo caput, será de responsabilidade do Departamento de Parques e Jardins da Secretaria Municipal de Serviços Públicos.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. A assinatura do Termo de Adoção não confere direito à concessão de uso ou à permissão de uso, sendo expressamente vedada a utilização da área adotada para quaisquer outras finalidades que não sejam a implantação de microflorestas urbanas.\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 25 de novembro de 2025\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. O descumprimento das obrigações legais ou daquelas estabelecidas no Termo de Adoção implicará a revogação automática da adoção e o cancelamento do respectivo termo, devendo o adotante providenciar a retirada de todas as estruturas que não sejam compatíveis com o objeto desta Lei Complementar, inclusive a placa mencionada no art. 12, incorporando-se as microflorestas urbanas ao patrimônio público, sem direito a qualquer indenização.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. O Poder Executivo regulamentará esta Lei Complementar, no que couber, no prazo de sessenta dias, a contar de sua publicação.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. Ficam revogadas as disposições em contrário.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. Esta Lei Complementar entra em vigor na data de sua publicação.\nCampinas, 24 de novembro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 551, de 24 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16828",
+   "short": "Lei 16828/2025",
+   "title": "Lei nº 16.828, de 14 de novembro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57394",
+   "first_law": "lei-2025-16828",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-17",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57394/lei_no_16.828-2025.pdf",
+     "sha256": "9ce557ab6ed3ce9484b324f8900d001d700d01eb3292fc90b70bc498ab82d64e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.828, DE 14 DE NOVEMBRO DE 2025 Denomina Rua Luiz Gomes uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Luiz Gomes a Rua 22 do loteamento Ville Sainte Anne, com início na Avenida 2 e término na Rua 27, ambas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 14 de novembro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.828, de 14 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16827",
+   "short": "Lei 16827/2025",
+   "title": "Lei nº 16.827, de 14 de novembro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57393",
+   "first_law": "lei-2025-16827",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-17",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57393/lei_no_16.827-2025.pdf",
+     "sha256": "eaccc97d8387fcd49c44a060039b430c707eaf479aa384356043eb1ebaeaeb97",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.827, DE 14 DE NOVEMBRO DE 2025 Institui a Semana Municipal Carlos Teixeira de Conscientização e Combate ao Bullying, no âmbito do município de Campinas, e dá outras providências.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída, no município de Campinas, a Semana Municipal Carlos Teixeira de Conscientização e Combate ao Bullying, a ser realizada, anualmente, na semana que compreender o dia 16 de abril.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Semana Municipal Carlos Teixeira de Conscientização e Combate ao Bullying tem por objetivos:\nI - promover a conscientização da sociedade sobre a gravidade do bullying e seus efeitos;\nII - estimular a realização de palestras, debates, seminários e campanhas educativas em escolas, universidades, entidades comunitárias e demais espaços sociais;\nIII - incentivar a cultura da paz, da solidariedade, da empatia e do respeito mútuo;\nIV - homenagear a memória de Carlos Teixeira, falecido na cidade de Praia Grande, em 16 de abril de 2024, aos treze anos de idade, tornando seu nome símbolo da luta contra o bullying e todas as formas de violência psicológica, moral e física\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A Secretaria Municipal de Educação - SME poderá, a seu critério e dentro das possibilidades administrativas, promover atividades alusivas à semana de que trata esta Lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A semana ora instituída passa a integrar o calendário oficial de eventos do município de Campinas.\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 17 de novembro de 2025\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas decorrentes da execução da presente Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 14 de novembro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.827, de 14 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16826",
+   "short": "Lei 16826/2025",
+   "title": "Lei nº 16.826, de 14 de novembro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57392",
+   "first_law": "lei-2025-16826",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-17",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57392/lei_no_16.826-2025.pdf",
+     "sha256": "eb89121b05c85ee5853e8c2f0753d36b7d1fe0bcf0ae8d4ce7dcc462141a4a48",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.826, DE 14 DE NOVEMBRO DE 2025 Denomina Rua Brasilina Alves Pereira Panuche vias públicas do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam denominadas Rua Brasilina Alves Pereira Panuche a Rua 3, a Rua 5, a Rua 7 e a Rua 8 do loteamento Residencial Parque Dunlop, com início no Sistema de Lazer 3 e término na Rua 8, ambos no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 14 de novembro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.826, de 14 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16825",
+   "short": "Lei 16825/2025",
+   "title": "Lei nº 16.825, de 14 de novembro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57391",
+   "first_law": "lei-2025-16825",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-17",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57391/lei_no_16.825-2025.pdf",
+     "sha256": "f1140bbb142b225d9139cc30834363f17f8c85ac69527cbb4ce24a89a905f4ef",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.825, DE 14 DE NOVEMBRO DE 2025 Denomina Avenida Nira Nunes do Amaral uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Avenida Nira Nunes do Amaral a Avenida 3 do loteamento Residencial Vilas do Rio, com início na Rotatória 1 e término na divisa do loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 14 de novembro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.825, de 14 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16824",
+   "short": "Lei 16824/2025",
+   "title": "Lei nº 16.824, de 14 de novembro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57390",
+   "first_law": "lei-2025-16824",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-17",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57390/lei_no_16.824-2025.pdf",
+     "sha256": "55c2b0c2a37f350e80880fbee31e15c8f31d4f3520bf434a6e9ee3c8e67d2bb8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.824, DE 14 DE NOVEMBRO DE 2025 Dispõe sobre o Plano Plurianual para o Quadriênio 2026-2029 O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta Lei institui o Plano Plurianual para o Quadriênio 2026-2029 - PPA 2026-2029, em cumprimento ao disposto no § 1º do art. 165 da Constituição Federal e no inciso I do art. 5º das Disposições Transitórias da Lei Orgânica do Município.\nParágrafo único. Fazem parte desta Lei os seguintes anexos:\nI - Anexo - I - Dimensão Estratégica e Diagnóstico;\nII - Anexo - II - Programas e Ações;\nIII - Anexo - III - Resumo por Unidade Gestora;\nIV - Anexo - IV - Receitas da Administração Direta e Indireta - Fontes de Financiamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O PPA 2026-2029 é o instrumento de planejamento governamental que estabelece diretrizes, objetivos e programas da Administração Pública municipal e da Câmara Municipal, dos quais decorrem as despesas de capital e outras delas decorrentes e as despesas relativas a programas de duração continuada.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Constituem diretrizes fundamentais da Administração Pública municipal e dos programas estabelecidos no PPA 2026-2029:\nI - qualidade de vida;\nII - desenvolvimento econômico;\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 17 de novembro de 2025\nIII - sustentabilidade.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As ações governamentais no PPA 2026-2029 estão estruturadas em programas, em conformidade com as diretrizes fundamentais, elaborados com base:\nI - nas demandas da população;\nII - no Programa de Metas Municipal;\nIII - no Plano Diretor Municipal;\nIV - nos Planos Setoriais Municipais;\nV - nos Objetivos de Desenvolvimento Sustentável - ODS da Organização das Nações Unidas - ONU;\nVI - nos diagnósticos setoriais;\nVII - na capacidade fiscal e nos limites financeiros do período.\nParágrafo único. Os programas constituem o elo básico de integração entre os objetivos do Plano Plurianual, as prioridades e metas fixadas nas Leis de Diretrizes Orçamentárias e programações estabelecidas nas Leis Orçamentárias Anuais correspondentes aos exercícios abrangidos pelo período do Plano Plurianual.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º São reconhecidos, no âmbito do ??? 2026-2029, como programas transversais:\nI - o programa Primeira Infância Campineira - PIC, que implanta políticas públicas que garantem a proteção integral, a promoção e a defesa da criança de zero a seis anos, conforme os princípios da Declaração Universal dos Direitos das Crianças do Fundo das Nações Unidas para a Infância e nos termos da Lei nº 16.436, de 18 de setembro de 2023;\nII - o Plano Local de Ação Climática - Plac, que promove ações integradas para mitigação das emissões de gases de efeito estufa e aumento da resiliência urbana Texto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 17 de novembro de 2025 frente às mudanças climáticas, alinhadas às prioridades sociais, ambientais e econômicas do Município, nos termos do Decreto nº 23.435, de 27 de junho de 2024.\n§ 1º Para os fins desta Lei, programas transversais são iniciativas estratégicas de caráter intersetorial, cujas diretrizes e objetivos se concretizam por meio de ações inseridas em diferentes programas temáticos, sob responsabilidade de múltiplas unidades gestoras, com vistas à promoção de políticas públicas integradas e à maximização da efetividade governamental.\n§ 2º Os programas transversais destinam-se a integrar esforços institucionais, promover a articulação entre áreas de governo e garantir o alinhamento de ações com prioridades estratégicas de interesse coletivo.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Fica o Poder Executivo autorizado a promover, por meio de ato próprio, revisões no PPA 2026-2029 para:\nI - alterar, incluir ou excluir indicadores, mantendo a compatibilidade com os respectivos programas, produtos e objetivos estratégicos;\nII - fundir ou desmembrar programas e respectivos produtos;\nIII - alterar metas;\nIV - alterar qualquer atributo constante nas fichas dos programas do Anexo II desta Lei, desde que não modifique a essência, o público-alvo e o objetivo do programa e vise a sanear incorreções.\n§ 1º As revisões realizadas nos termos dos incisos I a IV deste artigo serão publicadas em portal do governo municipal e deverão ser informadas à Câmara Municipal e ao Tribunal de Contas do Estado, através do sistema Audesp.\n§ 2º A transferência ou o remanejamento de dotações orçamentárias decorrentes da autorização de que trata o caput deste artigo não poderá resultar em alteração dos valores globais das programações aprovadas na Lei Orçamentária Anual.\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 17 de novembro de 2025\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º As inclusões ou exclusões de programas e seus atributos, que alterem os valores globais das programações, serão propostas pelo Poder Executivo, por meio dos projetos de lei dos orçamentos anuais.\nParágrafo único. Os projetos de lei dos orçamentos anuais, no período abrangido pelo PP? 2026-2029, deverão explicitar, em anexo específico, as alterações de programas e seus respectivos atributos.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º As codificações dos programas deste Plano Plurianual serão observadas nas Leis de Diretrizes Orçamentárias e nas Leis Orçamentárias.\nParágrafo único. Os códigos a que se refere este artigo prevalecerão até a conclusão dos programas correspondentes.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º O Poder Executivo poderá adicionar recursos aos programas de que trata o art. 1º desta Lei, desde que provenientes de emendas parlamentares impositivas, convênios ou transferências de outras esferas de governo, mantida a finalidade do respectivo programa.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Acompanha esta Lei o anexo que contém as metas e prioridades para o exercício de 2026, conforme definido na Lei nº 16.779, de 16 de julho de 2025.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Ficam revogadas as disposições em contrário.\nCampinas, 14 de novembro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.824, de 14 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-00549",
+   "short": "LC 549/2025",
+   "title": "Lei Complementar nº 549, de 14 de novembro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57388",
+   "first_law": "lc-2025-00549",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-17",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57388/lei_complementar_no_549_-_2025.pdf",
+     "sha256": "b324a00b55805af80475be86e2a77994fca1c22f96452565e2d442c63bc49534",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 549, DE 14 DE NOVEMBRO DE 2025 Dispõe sobre os critérios para instalação e funcionamento de estabelecimentos bancários e demais instituições financeiras, na forma que especifica O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A concessão do alvará de uso e o regular funcionamento de estabelecimentos bancários e demais instituições financeiras no município de Campinas ficam condicionados à observância dos critérios de acessibilidade, nos termos da Lei Federal nº 10.098, de 19 de dezembro de 2000, e respectivas normas técnicas aplicáveis, conforto e segurança e demais disposições atinentes previstas na legislação municipal e especialmente:\nI - sanitários e bebedouros; e\nII - porta giratória, detector de metais, painéis opacos nos caixas e câmeras de vigilância.\nParágrafo único. Não se aplica o disposto no inciso II deste artigo quando não houver guarda ou movimentação de numerário no estabelecimento ou plano de segurança aprovado nos termos dos arts. 31 e 33 da Lei Federal nº 14.967, de 9 de setembro de 2024.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O descumprimento das disposições desta Lei Complementar sujeitam o infrator às penalidades previstas na Lei nº 11.749, de 13 de novembro de 2003.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica revogada a Lei nº 7.605, de 9 de setembro de 1993.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei Complementar entra em vigor na data de sua publicação.\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 17 de novembro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 549, de 14 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16823",
+   "short": "Lei 16823/2025",
+   "title": "Lei nº 16.823, de 12 de novembro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57374",
+   "first_law": "lei-2025-16823",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-13",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57374/lei_no_16.823-2025.pdf",
+     "sha256": "28dd55214e69f5c616d3004ac8bf774b29f298d51e2db65d74b11d5a11223bf6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.823, DE 12 DE NOVEMBRO DE 2025 Denomina Sistema de Lazer Jair Colombini um sistema de lazer do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado Sistema de Lazer Jair Colombini o Sistema de Lazer 1 (Quarteirão 17678, Código Cartográfico 3264.61.16.0001, com área de 1.653,95m²) do loteamento Residencial Vista Campinas, situado entre a Rua 17, a Avenida 1, a Avenida 2 e a Avenida 4, todas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 12 de novembro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.823, de 12 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16822",
+   "short": "Lei 16822/2025",
+   "title": "Lei nº 16.822, de 12 de novembro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57373",
+   "first_law": "lei-2025-16822",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-13",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57373/lei_no_16.822-2025.pdf",
+     "sha256": "f9bda4b4a5c1a63149f7ed18db6963dedf9d819aec4255dd97916140383b9739",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.822, DE 12 DE NOVEMBRO DE 2025 Denomina Praça Paulina Bueno Mendonça uma praça pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Praça Paulina Bueno Mendonça a praça sem designação identificada pelo Código Cartográfico 3254.32.23.0091 (Quarteirão 6281, Quadra 19) e com área de 800,00m², do loteamento Vila Presidente Costa e Silva, situada entre a Rua dos Guainumbis (Rua 29) e a Rua dos Guaicanãs (Rua 31), ambas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 12 de novembro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.822, de 12 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16821",
+   "short": "Lei 16821/2025",
+   "title": "Lei nº 16.821, de 12 de novembro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57372",
+   "first_law": "lei-2025-16821",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-13",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57372/lei_no_16.821-2025.pdf",
+     "sha256": "32640d1e0574e8ed45af2cecdb7262a76a0fdd2cae9cf7f614ed2bafc46b81e6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.821, DE 12 DE NOVEMBRO DE 2025 Denomina Rua Adelice Francisca da Silva Santos uma via pública do município de Campinas O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Adelice Francisca da Silva Santos a Rua 14 do loteamento Residencial Vilas do Rio, com início na Rotatória 1 e término na Rua 18, ambas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 12 de novembro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.821, de 12 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16820",
+   "short": "Lei 16820/2025",
+   "title": "Lei nº 16.820, de 10 de novembro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57360",
+   "first_law": "lei-2025-16820",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-11",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57360/lei_no_16.820-2025.pdf",
+     "sha256": "bd699ec9406cde6093afd7cdb470df085a5a0c67b294502d01298ddbea40826c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.820, DE 10 DE NOVEMBRO DE 2025 Denomina Rua Alda de Oliveira Gadia uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Alda de Oliveira Gadia a Rua 7 do loteamento Residencial Vista Campinas, com início na Rua 14 e término na Rua 10, ambas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 10 de novembro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.820, de 10 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16819",
+   "short": "Lei 16819/2025",
+   "title": "Lei nº 16.819, de 10 de novembro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57359",
+   "first_law": "lei-2025-16819",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-11",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57359/lei_no_16.819-2025.pdf",
+     "sha256": "ffc79de771ff5fd6e70743c1c6081efc6113f650c900d86ba8a598d5df37180e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.819, DE 10 DE NOVEMBRO DE 2025 Denomina Avenida Daniel Victor Pereira Rinaldi uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Avenida Daniel Victor Pereira Rinaldi a Avenida 1 (lados A e B) do loteamento Residencial Vilas do Rio, com início na Rua 1 e na Rua 3 e término na Rotatória 1, todas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 10 de novembro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.819, de 10 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16818",
+   "short": "Lei 16818/2025",
+   "title": "Lei nº 16.818, de 10 de novembro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57358",
+   "first_law": "lei-2025-16818",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-11",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57358/lei_no_16.818-2025.pdf",
+     "sha256": "a64b7af9914ec9bc9ee461c101f5192bda5f56516ffee20fcc50fb38a87a55cd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.818, DE 10 DE NOVEMBRO DE 2025 Denomina Praça Luiz Felippe Tonhi uma praça pública do município de Campinas O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Praça Luiz Felippe Tonhi a praça sem designação identificada pelo Código Cartográfico 3322.34.60.0670 (Quarteirão 6184, Quadra 3), do loteamento Vila Boa Vista, situada entre a Rua dos Salgueiros (Rua 7), a Rua dos Angelins (Rua 8) e a Rua das Acácias (Rua H), todas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 10 de novembro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.818, de 10 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-00548",
+   "short": "LC 548/2025",
+   "title": "Lei Complementar nº 548, de 10 de novembro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57357",
+   "first_law": "lc-2025-00548",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-11",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57357/lei_complementar_no_548_-_2025.pdf",
+     "sha256": "96d77cd3c538b1ba15dc50874ed6e71adf0ab67fb4cc4b958f827fd8505a4967",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 548, DE 10 DE NOVEMBRO DE 2025 Dispõe sobre a alteração da destinação de área pública municipal, na forma que especifica.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica desincorporada da classe de bens públicos de uso comum do povo e transferida para a classe de bens de uso especial, para implantação de equipamento público comunitário destinado ao uso da Secretaria Municipal de Desenvolvimento e Assistência Social, parte da Praça 1 do loteamento Jardim Santa Genebra - Gleba 2, Quarteirão 00642 do distrito de Barão Geraldo, com as seguintes medidas, confrontações e área: 46,00m de frente para a Rua 2; 14,80m em curva na concordância da Rua 2 com a Rua 3; pela lateral esquerda, 30,55m pelo alinhamento da Rua 3; pela lateral direita, 30,55m pelo alinhamento da Avenida Albino José Barbosa de Oliveira; 14,14m em curva na concordância da Avenida Albino José Barbosa de Oliveira com a Rua 2; 63,80m pelos fundos, confrontando a Praça Antonio de Souza; encerrando a área de 2.500,50m², tudo conforme os elementos da Certidão Gráfica A0-220.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A área descrita no art. 1º desta Lei Complementar fica destinada a equipamento público comunitário, com reserva para a Secretaria Municipal de Desenvolvimento e Assistência Social.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei Complementar entra em vigor na data de sua publicação.\nCampinas, 10 de novembro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 548, de 10 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16817",
+   "short": "Lei 16817/2025",
+   "title": "Lei nº 16.817, de 5 de novembro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57344",
+   "first_law": "lei-2025-16817",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-06",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57344/lei_no_16.817-2025.pdf",
+     "sha256": "bd5f276f2dfa73175c6ab7efb4f3c84222766d43d6302c8c39646ed248eed139",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.817, DE 5 DE NOVEMBRO DE 2025 Denomina Rua Cleusa Bonita vias públicas do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam denominadas Rua Cleusa Bonita parte da Rua 1 e a Ruela 1 do Núcleo Residencial Jardim Santa Mônica - 1ª Fase, com início na outra parte da Rua 1 e término na divisa com o Núcleo Residencial Jardim São Marcos - 2ª Fase.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 05 de novembro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.817, de 5 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16816",
+   "short": "Lei 16816/2025",
+   "title": "Lei nº 16.816, de 5 de novembro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57343",
+   "first_law": "lei-2025-16816",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-06",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57343/lei_no_16.816-2025.pdf",
+     "sha256": "90782c712c8fc45609173b84db19aa9d184052026978b8a25612447927a84f20",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.816, DE 5 DE NOVEMBRO DE 2025 Denomina Rua José Tavares dos Santos uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua José Tavares dos Santos parte da Rua 1 do Núcleo Residencial Jardim Santa Mônica - 1ª Fase, com início na Rua 6 e término na outra parte da Rua 1, no mesmo núcleo residencial.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 05 de novembro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.816, de 5 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16815",
+   "short": "Lei 16815/2025",
+   "title": "Lei nº 16.815, de 31 de outubro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57328",
+   "first_law": "lei-2025-16815",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-03",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57328/lei_no_16.815-2025.pdf",
+     "sha256": "3e3d4dbe7556204ec2eb429f905417ea00a043c55f8b3de13c40127380b4b27f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.815, DE 31 DE OUTUBRO DE 2025 Denomina Rua Carlos Papa uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Carlos Papa a Rua 5 do loteamento Residencial Reserva das Araucárias, com início na Rua Maria Helena Eugenio de Angelis (Rua 2 e Rua 4), no mesmo loteamento, e término na divisa do loteamento junto à antiga Estrada Municipal Campinas-Sousas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 31 de outubro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.815, de 31 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16814",
+   "short": "Lei 16814/2025",
+   "title": "Lei nº 16.814, de 31 de outubro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57327",
+   "first_law": "lei-2025-16814",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-03",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57327/lei_no_16.814-2025.pdf",
+     "sha256": "a5315369688b2c35e948b23e56253ae321dc36fd860a727fad1603ea23dfa078",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.814, DE 31 DE OUTUBRO DE 2025 Estabelece o procedimento de notificação compulsória dos casos de intoxicação por metanol atendidos em estabelecimentos de saúde públicos e privados no município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica estabelecido no município de Campinas que a intoxicação por metanol, por qualquer via de contaminação ou intencionalidade, é de notificação compulsória imediata, ou seja, realizada em até vinte e quatro horas após o atendimento da vítima, em qualquer estabelecimento de assistência à saúde, público ou privado.\n§ 1º As notificações serão encaminhadas à Secretaria Municipal de Saúde para registro no sistema de informação oficial, o Sistema de Informações de Agravos de Notificação - Sinan.\n§ 2º A Secretaria Municipal de Saúde e o Centro de Informação e Assistência Toxicológica - Ciatox de Campinas emitirão as orientações técnicas quanto à notificação, ao tratamento da vítima e à investigação epidemiológica e realizarão ações de comunicação em saúde para dar visibilidade aos riscos da ingestão do metanol e para promoção da saúde.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As unidades de atendimento às vítimas de intoxicação por metanol deverão acionar os órgãos de segurança pública, para investigação criminal, quando confirmada a intoxicação exógena por metanol.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O descumprimento do disposto nesta Lei implicará sanções administrativas a quem deu causa à infração sanitária.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 3 de novembro de 2025\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Poder Executivo regulamentará a presente Lei no que couber.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 31 de outubro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.814, de 31 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-00547",
+   "short": "LC 547/2025",
+   "title": "Lei Complementar nº 547, de 31 de outubro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57326",
+   "first_law": "lc-2025-00547",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-03",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57326/lei_complementar_no_547_-_2025.pdf",
+     "sha256": "3bb85909e461cc47c184793a5ee8e112be74b22f6af9b367b568af0294bf6012",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 547, DE 31 DE OUTUBRO DE 2025 Desincorpora da classe de bens públicos de uso comum do povo, transfere para a classe de bens dominicais e autoriza o Poder Executivo a alienar exclusivamente aos proprietários dos imóveis lindeiros área de passagem de pedestres de propriedade municipal localizada no loteamento Jardim dos Oliveiras - 3ª Parte e dá outras providências O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica desincorporada da classe de bens públicos de uso comum do povo e transferida para a classe de bens dominicais a área de terreno, de propriedade da Municipalidade, reservada à viela para passagem de pedestres localizada entre os lotes 7, 8, 51 e 52 da Quadra T, Quarteirão 2.894, do loteamento Jardim dos Oliveiras - 3ª Parte, subdividida em duas partes a seguir descritas e caracterizadas:\nI - 1ª Parte, localizada entre os lotes 7 e 8 da Quadra T, Quarteirão 2.894, do loteamento Jardim dos Oliveiras - 3ª Parte, com as seguintes medidas, confrontações e área: medindo 3,00m de frente pela Rua Luiz Mariano Bueno; do lado direito, 25,65m confrontando com o Lote 7; do lado esquerdo, 25,65m confrontando com o Lote 8; e, de fundo, 3,00m confrontando com a segunda parte da subdivisão, encerrando a área de 76,95m², conforme a Matrícula nº 273.018 do 3º Cartório de Registro de Imóveis de Campinas;\nII - 2ª Parte, localizada entre os lotes 51 e 52 da Quadra T, Quarteirão 2.894, do loteamento Jardim dos Oliveiras - 3ª Parte, com as seguintes medidas, confrontações e área: medindo 3,00m de frente pela Rua José Pedro dos Santos; do lado direito, 26,25m confrontando com o Lote 51; do lado esquerdo, 26,25m confrontando com o lote 52; e, de fundo, 3,00m confrontando com a primeira parte da subdivisão, Texto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 3 de novembro de 2025 encerrando a área de 78,75m², conforme a Matrícula nº 273.019 do 3º Cartório de Registro de Imóveis de Campinas.\n§ 1º Ficam instituídas servidões de viela sanitária em favor da Sociedade de Abastecimento de Água e Saneamento S/A - Sanasa e de passagem de águas pluviais em favor da Prefeitura Municipal de Campinas nas áreas descritas nos incisos I e II do caput deste artigo.\n§ 2º Fica vedada qualquer edificação nas áreas descritas nos incisos I e II do caput deste artigo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica o Município de Campinas autorizado a alienar, mediante avaliação prévia e cumprimento das normas de licitações e contratos da Administração Pública, os imóveis descritos no art. 1º desta Lei Complementar exclusivamente aos proprietários lindeiros confrontantes, nos termos da Lei Complementar nº 288, de 9 de setembro de 2020.\nParágrafo único. A aquisição obriga o proprietário a providenciar a anexação da área adquirida ao lote respectivo e a decorrente averbação no cartório de registro de imóveis competente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Serão adotados os procedimentos previstos na Lei Complementar nº 288, de 9 de setembro de 2020, para a venda das áreas descritas no art. 1º desta Lei Complementar.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes da venda autorizada por esta Lei Complementar ficarão a cargo dos adquirentes.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Ficam revogadas:\nI - a Lei Complementar nº 96, de 18 de dezembro de 2014; e\nII - a Lei Complementar nº 197, de 22 de junho de 2018.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei Complementar entra em vigor na data de sua publicação.\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 3 de novembro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 547, de 31 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16813",
+   "short": "Lei 16813/2025",
+   "title": "Lei nº 16.813, de 21 de outubro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57283",
+   "first_law": "lei-2025-16813",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-22",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57283/lei_no_16.813-2025.pdf",
+     "sha256": "e4ba019d8f8730f8f181cccc21b54cc624c8a788621a028daf4b98c2354c759e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.813, DE 21 DE OUTUBRO DE 2025 Institui a Semana de Conscientização sobre o Climatério no Município de Campinas e dá outras providências O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída a Semana de Conscientização sobre o Climatério no Município de Campinas, a ser realizada anualmente na semana em que incidir o dia 18 de outubro, Dia Mundial da Menopausa, com o objetivo de informar e sensibilizar as pessoas sobre o climatério e apresentar políticas públicas que favoreçam o tratamento adequado, a assistência e o amparo à saúde física e mental durante o climatério.\n§ 1º A Semana de Conscientização sobre o Climatério no Município de Campinas passa a integrar o calendário oficial de eventos do município.\n§ 2º Para os efeitos desta Lei, consideram-se:\nI - climatério: a fase de evolução biológica da mulher em que ocorre o processo de transição marcada pelo declínio da capacidade reprodutiva e por alterações hormonais significativas e em que o corpo se prepara para a fase não reprodutiva;\nII - perimenopausa: o primeiro estágio do climatério, o qual antecede a menopausa, caracterizado pelo início das mudanças endocrinológicas, clínicas e biológicas, incluindo a queda gradual da produção do hormônio estrogênio e a irregularidade menstrual;\nIII - menopausa: a interrupção definitiva e permanente da menstruação, marcada pela cessação da função dos ovários e diagnosticada após doze meses consecutivos sem o ciclo menstrual;\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 21 de outubro de 2025\nIV - pós-menopausa: a etapa que sucede à menopausa e em que pode ser observada a permanência ou intensificação dos sintomas, demandando cuidados que evitem complicações de saúde, osteoporose e outras doenças associadas a essa etapa.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º São objetivos da Semana de Conscientização sobre o Climatério no Município de Campinas:\nI - discutir e apoiar a elaboração de diretrizes para a conscientização sobre o climatério no município;\nII - promover a humanização dos serviços de atendimento às mulheres que se encontram no período de climatério em todas as unidades de saúde;\nIII - destacar a importância da avaliação individualizada da mulher e do acesso a terapias que amenizem os efeitos dos períodos citados nesta Lei, com orientações sobre terapêutica hormonal e tratamento durante o climatério, orientações e acompanhamentos nutricionais, orientações sobre os benefícios da prática de exercícios físicos regulares, acompanhamentos psicológicos e disponibilização de medicamentos na rede pública de saúde;\nIV - buscar novas estratégias para a promoção da saúde da mulher, considerando as especificidades da evolução de seu corpo ao longo da vida;\nV - observar, monitorar e debater a implementação de políticas de conscientização sobre o climatério já implantadas nas esferas estadual e federal;\nVI - aprimorar, no que couber, os serviços de saúde do município de Campinas voltados à disseminação de informações, orientações e tratamentos relativos à perimenopausa, menopausa e pós-menopausa, bem como ao reflexo do climatério na vida das mulheres e nas relações sociais;\nVII - quebrar tabus sociais criados acerca da menstruação e da natureza do corpo feminino, promovendo o respeito, a compreensão e a equidade entre os gêneros;\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 21 de outubro de 2025\nVIII - incentivar o desenvolvimento de projetos sociais que concorram para o alcance dos objetivos desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Poder Executivo, para promover a semana instituída por esta Lei, poderá firmar convênios e parcerias com instituições do terceiro setor que trabalhem com ações na área da mulher ou entidades do Poder Público que atuem com esse conteúdo. Parágrafo único. Caberá ao Poder Executivo regulamentar as formas de captação de recursos privados, definindo critérios de transparência e controle dos valores arrecadados e aplicados.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário, podendo ser custeadas, ainda, com recursos provenientes de:\nI - parcerias, patrocínios ou doações celebrados com entidades públicas ou privadas, de acordo com a legislação vigente;\nII - convênios celebrados com organizações sociais e/ou entidades.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Poder Executivo regulamentará esta Lei no que couber.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Ficam revogadas as disposições em contrário, bem como a Lei nº 11.440, de 23 de dezembro de 2002.\nCampinas, 21 de outubro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.813, de 21 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16812",
+   "short": "Lei 16812/2025",
+   "title": "Lei nº 16.812, de 21 de outubro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57282",
+   "first_law": "lei-2025-16812",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-22",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57282/lei_no_16.812-2025.pdf",
+     "sha256": "843dd3eb544ce84da9332f7ff0b7221877f70b77bee85d6d35c84bd9fbc11c91",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.812, DE 21 DE OUTUBRO DE 2025 Altera dispositivo da Lei nº 6.849, de 17 de dezembro de 1991, que \"cria o Conselho Municipal de Políticas sobre Drogas - Comad\".\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica alterado o § 1º do art. 4º da Lei nº 6.849, de 17 de dezembro de 1991, que passa a vigorar com a seguinte redação:\n\"Art. 4º ..............................................................\n...........................................................................\n§ 1º Os conselheiros terão mandato de dois anos, admitindo-se sua recondução. ................................................................\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 21 de outubro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.812, de 21 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-00546",
+   "short": "LC 546/2025",
+   "title": "Lei Complementar nº 546, de 21 de outubro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57281",
+   "first_law": "lc-2025-00546",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-22",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57281/lei_complementar_no_546_-_2025.pdf",
+     "sha256": "9942c4ee6f3993178a95a3b95859d1e874d7c658ef2aaba363dd731d81427839",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 546, DE 21 DE OUTUBRO DE 2025 Altera a Lei nº 5.472, de 25 de setembro de 1984, que \"desincorpora da classe de bens públicos de uso comum do povo e transfere para a de bens patrimoniais faixas de terreno de propriedade da Prefeitura Municipal de Campinas e autoriza a venda aos proprietários lindeiros\" PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica alterado o art. 2º da Lei nº 5.472, de 25 de setembro de 1984, que passa a vigorar com a seguinte redação:\n\"Art. 2º Fica a Prefeitura Municipal autorizada a vender as faixas de terreno descritas nos incisos I e II do art. 1º desta Lei, por meio de procedimento licitatório, exclusivamente aos proprietários lindeiros. Parágrafo único. Serão adotados os procedimentos previstos no art. 21 e seguintes da Lei Complementar nº 288, de 9 de setembro de 2020, para a venda das áreas descritas nos incisos I e II do art. 1º desta Lei.\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Ficam revogados os arts. 3º, 4º, 6º e 7º da Lei nº 5.472, de 25 de setembro de 1984.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei Complementar entra em vigor na data de sua publicação.\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 22 de outubro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 546, de 21 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-00545",
+   "short": "LC 545/2025",
+   "title": "Lei Complementar nº 545, de 21 de outubro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57279",
+   "first_law": "lc-2025-00545",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-22",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57279/lei_complementar_no_545_-_2025.pdf",
+     "sha256": "b720748919339a62710a23822bdb4403006878185edb4c931913fd27742daac7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 545, DE 21 DE OUTUBRO DE 2025 Desafeta área de propriedade municipal da classe de bens especiais, transfere-a para a classe de bens dominicais e autoriza sua doação em favor do Condomínio Residencial Brisa da Mata.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica desincorporada da classe de bens públicos de uso especial e transferida para a classe de bens dominicais uma faixa do imóvel objeto da Matrícula nº 169.886 do 3º Cartório de Registro de Imóveis de Campinas - 3º CRI, de propriedade da Municipalidade, com as seguintes medidas, confrontações e área: 23,53m de frente, onde confronta com uma faixa destacada da Gleba 40 do Quarteirão 30.029, objeto da Matrícula nº 169.885 do 3º CRI, destinada à diretriz viária de alargamento da Rodovia Visconde de Porto Seguro - SP-332 (antiga Estrada da Coudelaria); 18,35m de fundo, onde confronta com a Gleba 45 do Quarteirão 30.029; 65,25m pelo lado esquerdo, onde confronta com o Remanescente da Gleba 40 do Quarteirão 30.029, objeto da Matrícula nº 169.888 do 3º CRI; e 78,80m do lado direito, onde confronta com o remanescente do próprio imóvel, encerrando uma área de 1.310,00m²; tudo conforme Certidão Gráfica A2-0313.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a doação da área descrita no art. 1º desta Lei Complementar em favor do Condomínio Residencial Brisa da Mata, com a finalidade de integrar a referida área à área constante da Matrícula nº 169.888 do 3º CRI.\nParágrafo único. A doação prevista no caput deste artigo destina-se ao cumprimento do termo de ajustamento de conduta - TAC firmado nos autos da ação de reintegração de posse, Processo nº 3000081-90.2013.8.26.0114, em trâmite na 2ª Vara da Fazenda Pública da Comarca de Campinas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas decorrentes da execução desta Lei Complementar correrão por conta da donatária.\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 22 de outubro de 2025\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei Complementar entra em vigor na data de sua publicação.\nCampinas, 21 de outubro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 545, de 21 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-00544",
+   "short": "LC 544/2025",
+   "title": "Lei Complementar nº 544, de 21 de outubro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57280",
+   "first_law": "lc-2025-00544",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-22",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57280/lei_complementar_no_544_-_2025.pdf",
+     "sha256": "1c77fa38877bd3f4354c6cc780111bb6d32590d1d3a0a6317d28f880555b2567",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 544, DE 21 DE OUTUBRO DE 2025 Desafeta bens públicos municipais e autoriza o Poder Executivo a alienar, exclusivamente aos proprietários lindeiros, área de viela de passagem de pedestres, de propriedade da Municipalidade, do loteamento Caminhos de San Conrado.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica desincorporada da classe de bens de uso comum do povo e transferida para a classe de bens dominicais a área da Viela de Passagem de Pedestres nº 25, de propriedade da Municipalidade, localizada entre os lotes 5 e 6 da Quadra YI, Quarteirão nº 11.205 do Cadastro Municipal, no loteamento Caminhos de San Conrado, Matrícula 17.100/R.03 do 2º Cartório de Registro de Imóveis, para fins de abertura de matrícula individualizada em favor da Prefeitura Municipal de Campinas (conforme consta em documento oficial de doação de áreas públicas, aprovado e assinado no protocolado 1978/0/15744), a seguir descrita e caracterizada: com início na Rua 52 (atual Rua da Glória) e término na Rua 53 (atual Rua Jacarepaguá), confrontando, de um lado, com o Lote 5 da Quadra YI e, do outro, com o Lote 6 da mesma quadra; tem largura de 5,00m e comprimento de 37,20m, perfazendo a área de 186,00m²; sobre a Viela de Passagem de Pedestres nº 25 incide, em sua totalidade, servidão administrativa de escoamento de águas pluviais em favor da Prefeitura Municipal de Campinas, de acordo com a Lei Complementar nº 288, de 9 de setembro de 2020; conforme os elementos da Certidão Gráfica A3-0763.\nParágrafo único. Fica instituída servidão de passagem de águas pluviais na área descrita no caput deste artigo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica o Município de Campinas autorizado a alienar, mediante avaliação prévia e cumprimento às normas de licitações e contratos da Administração Pública, o imóvel Texto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 22 de outubro de 2025 descrito no art. 1º desta Lei Complementar exclusivamente aos proprietários lindeiros, nos termos da Lei Complementar nº 288, de 9 de setembro de 2020.\nParágrafo único. A aquisição obrigará o proprietário a providenciar a anexação da área adquirida ao lote respectivo e a decorrente averbação no cartório de registro de imóveis competente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O preço do imóvel descrito no art. 1º desta Lei Complementar deverá ser atualizado quando da lavratura da escritura pública, nos termos da legislação municipal.\nParágrafo único. O pagamento do bem será efetivado na forma da Lei Complementar nº 288, de 9 de setembro de 2020.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes da venda autorizada por esta Lei Complementar ficarão a cargo do comprador, que deverá providenciar o registro da aquisição no cartório de registro de imóveis.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei Complementar entra em vigor na data de sua publicação.\nCampinas, 21 de outubro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 544, de 21 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16811",
+   "short": "Lei 16811/2025",
+   "title": "Lei nº 16.811, de 14 de outubro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57243",
+   "first_law": "lei-2025-16811",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-15",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57243/lei_no_16.811-2025.pdf",
+     "sha256": "738c7ac8ecaa0211c9456f0dbd587d0f126a3a893d6a37a041f67812ea6802ae",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.811, DE 14 DE OUTUBRO DE 2025 Denomina Praça Isac Benicio Cardoso parte de uma praça pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Praça Isac Benicio Cardoso parte da Praça 1 (Quarteirão 17314, Código Cartográfico 3412.62.53.0001) do loteamento Jardim Brasil, situada entre a Avenida Brasil, a Rua Alberto Faria e a Rua Dr. Pelágio Lobo, todas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 14 de outubro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.811, de 14 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16810",
+   "short": "Lei 16810/2025",
+   "title": "Lei nº 16.810, de 14 de outubro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57242",
+   "first_law": "lei-2025-16810",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-15",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57242/lei_no_16.810-2025.pdf",
+     "sha256": "917c3a75f353f9e37cf5ea978ed987aa646cfe94b20a430f3b443bbe4a2e86f9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.810, DE 14 DE OUTUBRO DE 2025 Declara órgão de utilidade pública municipal o Centro de Referência Paica - Programa de Atenção Integral à Criança e ao Adolescente.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarado órgão de utilidade pública municipal o Centro de Referência Paica - Programa de Atenção Integral à Criança e ao Adolescente, também designado simplesmente pela sigla Paica, associação civil de direito privado, sem fins lucrativos, inscrita no Cadastro Nacional da Pessoa Jurídica - CNPJ sob o número 18.957.065/0001-95.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 14 de outubro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.810, de 14 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16809",
+   "short": "Lei 16809/2025",
+   "title": "Lei nº 16.809, de 14 de outubro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57241",
+   "first_law": "lei-2025-16809",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-15",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57241/lei_no_16.809-2025.pdf",
+     "sha256": "56adaa7c8016c2cb69d8b46e853ffa8a0c880b36f3f3bacdbf01caf72dc3bdec",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.809, DE 14 DE OUTUBRO DE 2025 Obriga as concessionárias de veículos situadas no município de Campinas a afixar em suas dependências informativo sobre os direitos da pessoa com deficiência referentes à Lei Federal nº 8.989, de 24 de fevereiro de 1995, que \"dispõe sobre a isenção do Imposto sobre Produtos Industrializados (IPI) na aquisição de automóveis para utilização no transporte autônomo de passageiros, bem como por pessoas com deficiência\".\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam as concessionárias de veículos situadas no município de Campinas obrigadas a afixar em suas dependências, em local visível e de fácil leitura, de forma clara e objetiva, informativo sobre os direitos referentes à isenção do Imposto sobre Produtos Industrializados - IPI na compra de veículos por pessoas com deficiência - PCD, sejam elas condutoras ou não, em conformidade com a Lei Federal nº 8.989, de 24 de fevereiro de 1995.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As concessionárias de veículos deverão, no informativo referido no art. 1º desta Lei, discriminar também:\nI - as deficiências previstas na legislação que dão o direito à isenção do IPI;\nII - a documentação necessária para o exercício do direito à isenção do IPI;\nIII - os órgãos públicos competentes para garantir o direito à isenção do IPI previsto na legislação.\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 15 de outubro de 2025\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Ficam as concessionárias de veículos situadas no município de Campinas obrigadas a disponibilizar um setor responsável pelo atendimento às pessoas com deficiência, a fim de agilizar o processo de compra de veículos por esse público.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Se descumprida a presente Lei, serão aplicadas ao estabelecimento infrator, através do Procon local, as penalidades capituladas nos arts. 56 e 57 da Lei Federal nº 8.078, de 11 de setembro de 1990, com apuração na forma do Capítulo V do Decreto Federal nº 2.181, de 20 de março de 1997.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Ficam revogadas as disposições em contrário.\nCampinas, 14 de outubro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.809, de 14 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16808",
+   "short": "Lei 16808/2025",
+   "title": "Lei nº 16.808, de 14 de outubro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57240",
+   "first_law": "lei-2025-16808",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-15",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57240/lei_no_16.808-2025.pdf",
+     "sha256": "8c78126955aa94bc71f939e34a916a35d29d5f2042b61d44724e23f9df90332e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.808, DE 14 DE OUTUBRO DE 2025 Denomina Rua Antonio Bezerra dos Santos uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Antonio Bezerra dos Santos a Rua 6 do loteamento Residencial Vilas do Rio, com início na Rua 13 e término na Rua 7, ambas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 14 de outubro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.808, de 14 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-00543",
+   "short": "LC 543/2025",
+   "title": "Lei Complementar nº 543, de 14 de outubro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57237",
+   "first_law": "lc-2025-00543",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-15",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57237/lei_complementar_no_543_-_2025.pdf",
+     "sha256": "e10c7c10066a5d9821ecac8478bf46a6f45cdc5598553c0b1e8e12b6b66870ef",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 543, DE 14 DE OUTUBRO DE 2025 Desafeta bens públicos municipais e autoriza o Poder Executivo a alienar, exclusivamente aos proprietários lindeiros, área de viela de passagem de pedestres, de propriedade da Municipalidade, do loteamento Arruamento D.A.E., Quarteirão nº 2.749.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica desincorporada da classe de bens de uso comum do povo e transferida para a classe de bens dominicais a área de viela de passagem de pedestres, de propriedade da Municipalidade, localizada entre os lotes 18/01-UNI e 10/01-UNI do Quarteirão nº 2.749, Quadra A, do loteamento Arruamento D.A.E., Matrícula 153.517 do 1º Oficial de Registro de Imóveis da Comarca de Campinas/SP, com as seguintes medidas, confrontações e área: 3,00m de frente pelo alinhamento da Rua 1; 56,35m do lado direito, confrontando com o Lote 01-Unificado (resultado da unificação dos lotes 1 a 9 e 19 a 30); 56,10m (27,00m + 29,10m) do lado esquerdo, confrontando com os lotes 10 e 18; 3,00m de fundo pelo alinhamento da Avenida Rosa Belloto Grande (antiga Avenida 1), encerrando a área de 168,68m².\nParágrafo único. Fica instituída servidão de viela sanitária de passagem de águas pluviais na área descrita para a viela de passagem de pedestres entre os lotes 10 e 01-Unificado, com as seguintes medidas, confrontações e área: 3,00m pelo alinhamento da Avenida Rosa Belloto Grande (antiga Avenida 1); 30,00m confrontando com o Lote 01-Unificado; 27,00m confrontando com o Lote 10; 3,00m confrontando com o Lote 18,00m; 3,00m confrontando com a própria viela de passagem de pedestres, encerrando a área de 90,00m²; tudo conforme os elementos da Certidão Gráfica A3-1867.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica o Município de Campinas autorizado a alienar, mediante avaliação prévia e cumprimento às normas de licitações e contratos da Administração Pública, o imóvel Texto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 15 de outubro de 2025 descrito no art. 1º desta Lei Complementar exclusivamente aos proprietários lindeiros, nos termos da Lei Complementar nº 288, de 9 de setembro de 2020.\nParágrafo único. A aquisição obrigará o proprietário a providenciar a anexação da área adquirida ao lote respectivo e a decorrente averbação no cartório de registro de imóveis competente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O preço do imóvel descrito no art. 1º desta Lei Complementar deverá ser atualizado quando da lavratura da escritura pública, nos termos da legislação municipal.\nParágrafo único. O pagamento do bem será efetivado na forma da Lei Complementar nº 288, de 9 de setembro de 2020.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes da venda autorizada por esta Lei Complementar ficarão a cargo do comprador, que deverá providenciar o registro da aquisição no cartório de registro de imóveis.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5 º",
+       "kind": "article",
+       "text": "Art. 5 º Esta Lei Complementar entra em vigor na data de sua publicação.\nCampinas, 14 de outubro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 543, de 14 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-00542",
+   "short": "LC 542/2025",
+   "title": "Lei Complementar nº 542, de 14 de outubro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57236",
+   "first_law": "lc-2025-00542",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-15",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57236/lei_complementar_no_542_-_2025.pdf",
+     "sha256": "b01db63db69f61bc33d0f9a773011c42f856b0b2e10767e896a1d844e29b95af",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 542, DE 14 DE OUTUBRO DE 2025 Dispõe sobre a transformação de cargos públicos de provimento efetivo de Engenheiro na Prefeitura Municipal de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam transformados 20 (vinte) cargos públicos de provimento efetivo de Engenheiro, previstos na Lei nº 12.985, de 28 de junho de 2007, em Engenheiro de Segurança do Trabalho.\n§ 1º Os requisitos e o quantitativo dos cargos de Engenheiro e de Engenheiro de Segurança do Trabalho constantes do Anexo I desta Lei Complementar passam a integrar o Anexo I-A da Lei nº 12.985, de 28 de junho de 2007.\n§ 2º A descrição das atribuições do cargo de Engenheiro de Segurança do Trabalho constante do Anexo II desta Lei Complementar passa a integrar o Anexo II-A da Lei nº 12.985, de 28 de junho de 2007.\n§ 3º Os atuais ocupantes do cargo de Engenheiro na especialidade Saúde e Segurança do Trabalho serão enquadrados no cargo de Engenheiro de Segurança do Trabalho, sem alteração da tabela de vencimentos, padrão salarial e requisitos de ingresso.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os cargos de Engenheiro de Segurança do Trabalho serão providos exclusivamente por concurso público de provas ou de provas e títulos, conforme estabelecido no art. 5º da Lei nº 12.985, de 28 de junho de 2007, e suas alterações posteriores.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os requisitos de ingresso de Engenheiro - Saúde e Segurança do Trabalho estabelecido no Edital de Concurso nº 8/2019 são aqueles constantes do respectivo certame.\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 15 de outubro de 2025\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei Complementar entra em vigor na data de sua publicação.\nCampinas, 14 de outubro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 542, de 14 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-00541",
+   "short": "LC 541/2025",
+   "title": "Lei Complementar nº 541, de 14 de outubro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57234",
+   "first_law": "lc-2025-00541",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-15",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57234/lei_complementar_no_541_-_2025.pdf",
+     "sha256": "ffe79b653f9e4a9724814b164fe874c10c07e7365d560dba07fa9cdcda11298e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 541, DE 14 DE OUTUBRO DE 2025 Autoriza o Poder Executivo a doar áreas de propriedade municipal ao Fundo de Arrendamento Residencial - FAR, representado pela Caixa Econômica Federal - CEF, para fins de construção de moradias destinadas a alienação no âmbito do Programa Minha Casa, Minha Vida - PMCMV O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta Lei Complementar dispõe sobre a desafetação de área pública da classe de bens de uso especial e sua transferência para a classe de bens dominicais e autoriza sua doação ao Fundo de Arrendamento Residencial - FAR.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica desafetada da classe de bens de uso especial e transferida para a classe de bens dominicais a área de 9.905,93m², parte integrante de imóvel municipal com área total de 96.950,00m², a seguir descrita e caracterizada: parte do Lote 1, Quadra 91, Quarteirão 4.515, da Cidade Satélite Íris, Matrícula 180.147 no 3º Cartório de Registro de Imóveis, com as seguintes medidas, confrontações e área: partindo do ponto 2 (coordenadas X=279568.18 e Y=7460619.65), segue por 76,17m até o ponto 3 (coordenadas X=279589.63 e Y=7460692.74) pelo alinhamento da Rua Heitor Lacerda Guedes (antiga Rua 163); deflete à direita e segue por 130,05m até o ponto 5 (coordenadas X=279714.42 e Y=7460656.13); deflete à direita e segue por 76,17m até o ponto 11 (coordenadas X=279692.97 e Y=7460583.04), confrontando até aqui com o remanescente do Lote 1; deflete à direita e segue por 130,05m até o ponto inicial, confrontando com o Lote 1A, encerrando a área de 9.905,93m², tudo conforme os elementos da Certidão Gráfica A1-0249.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica autorizada a doação da área descrita no art. 2º desta Lei Complementar ao FAR, representado pela Caixa Econômica Federal - CEF, responsável por sua gestão e pela operacionalização do Programa Minha Casa, Minha Vida - PMCMV, nos termos Texto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 15 de outubro de 2025 da Lei Federal nº 14.620, de 13 de julho de 2023, com vistas à construção de moradias destinadas a alienação no âmbito do referido programa.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A área descrita no art. 2º desta Lei Complementar será utilizada exclusivamente no âmbito do PMCMV e integrará o patrimônio do FAR, com o fim específico de manter a segregação patrimonial e contábil dos haveres financeiros e imobiliários, observadas as seguintes restrições:\nI - não integrará o ativo da CEF;\nII - não responderá direta ou indiretamente por qualquer obrigação da CEF;\nIII - não comporá a lista de bens e direitos da CEF, para efeito de liquidação judicial ou extrajudicial;\nIV - não poderá ser dada em garantia de débito de operação da CEF;\nV - não será passível de execução por quaisquer credores da CEF, por mais privilegiados que possam ser;\nVI - não serão constituídos quaisquer ônus reais sobre a área.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A donatária deverá utilizar a área doada para a construção de unidades residenciais destinadas à população de baixa renda, exclusivamente, sob pena de revogação da doação.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º As unidades habitacionais construídas na área objeto desta Lei Complementar ficarão isentas do recolhimento dos seguintes tributos:\nI - Imposto sobre a Transmissão de Bens Imóveis - ITBI, quando da transferência aos beneficiários finais do programa;\nII - Imposto sobre a Propriedade Predial e Territorial Urbana - IPTU, enquanto permanecerem sob a propriedade do FAR.\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 15 de outubro de 2025\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei Complementar entra em vigor na data da sua publicação.\nCampinas, 14 de outubro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 541, de 14 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16807",
+   "short": "Lei 16807/2025",
+   "title": "Lei nº 16.807, de 7 de outubro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57213",
+   "first_law": "lei-2025-16807",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-08",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57213/lei_no_16.807-2025.pdf",
+     "sha256": "7430380137aa91084fc0259ab9f5ea9a5ddcf845ee4fe73f5b0c54b901715f4e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.807, DE 7 DE OUTUBRO DE 2025 Denomina Campo de Futebol José Aparecido dos Santos - Arena Cidão Santos uma área pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Praça Antonio Mendonça Sobrinho a Praça 15 (Quarteirão 6287, Quadra 25, Código Cartográfico 3254.31.90.0491, com área de 720,00m²) do loteamento Vila Presidente Costa e Silva, situada entre a Rua dos Imarés (Rua 34) e a Rua dos Iguás (Rua 36), ambas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 07 de outubro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.807, de 7 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-00540",
+   "short": "LC 540/2025",
+   "title": "Lei Complementar nº 540, de 7 de outubro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57212",
+   "first_law": "lc-2025-00540",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-08",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57212/lei_complementar_no_540_-_2025.pdf",
+     "sha256": "b57b9de792825f426ad9161b2d7d3d3cb9be0931b4b829121477024abf446c89",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 540, DE 7 DE OUTUBRO DE 2025 Desincorpora da classe de bens de uso comum do povo, transfere para a classe de bens dominicais e autoriza o Poder Executivo a doar área de propriedade da Municipalidade à Arquidiocese de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica desincorporada da classe de bens de uso comum do povo e transferida para a classe de bens dominicais a área de terreno de propriedade do Município de Campinas objeto da matrícula 152.849 no 1º Oficial de Registro de Imóveis de Campinas, com a seguinte descrição: praça do loteamento Nova Campinas, Quarteirão 01634 do Cadastro Municipal, nesta cidade de Campinas, e 1ª Circunscrição Imobiliária, com as seguintes medidas, confrontações e área: com início no vértice A, de coordenadas X=290.498,850 e Y=7.466.021,090, segue por 73,57m até o ponto B, de coordenadas X=290.469,684 e Y=7.466.088,634, pelo alinhamento da Avenida Dr. Jesuíno Marcondes Machado; deflete à direita e segue, em curva com raio de 6,56m, por 14,74m até o ponto C, de coordenadas X=290.478,013 e Y=7.466.097,034, na concordância entre a Avenida Dr. Jesuíno Marcondes Machado e a Rua Dom Francisco de Campos Barreto; segue por 77,82m até o ponto D, de coordenadas X=290.550,850 e Y=7.466.069,635, pelo alinhamento da Rua Dom Francisco de Campos Barreto; deflete à direita e segue, em curva com raio de 43,11m, por 25,54m até o ponto E, de coordenadas X=290.568,510 e Y=7.466.051,698, na concordância da Rua Dom Francisco de Campos Barreto com a Rua Viscondessa de Campinas; segue por 6,80m até o ponto F, de coordenadas X=290.571,159 e Y=7.466.045,440, pelo alinhamento da Rua Viscondessa de Campinas; deflete à direita e segue, em curva com raio de 6,32m, por 9,73m até o ponto G, de coordenadas X=290.567,595 e Y=7.466.037,396, na concordância entre a Rua Viscondessa de Campinas e a Rua Engenheiro Carlos Stevenson; segue por 60,45m até o ponto H, de coordenadas X=290.509,962 e Y=7.466.012,548, pelo alinhamento da Rua Engenheiro Carlos Stevenson; deflete à direita e segue em linha Texto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 8 de outubro de 2025 reta por 15,28m até o ponto A, do início desta descrição, na concordância entre a Rua Engenheiro Carlos Stevenson e a Avenida Dr. Jesuíno Marcondes Machado, encerrando a área de 4.729,18m².\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica o Poder Executivo autorizado a doar à Arquidiocese de Campinas a área de terreno descrita no art. 1º desta Lei Complementar, para o fim de nela ser construída uma igreja matriz.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A referida igreja matriz deverá ser construída no prazo máximo de cinco anos.\n§ 1º Findo o prazo referido no caput e não preenchida a finalidade da doação, o imóvel descrito no art. 1º desta Lei Complementar reverterá ao patrimônio municipal, independentemente de qualquer indenização.\n§ 2º Uma vez construída a igreja, não poderá a Arquidiocese de Campinas alienar o terreno que não for ocupado com a construção, destinando-se este à formação de jardim em torno do templo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes da presente Lei Complementar ficarão a cargo da Arquidiocese de Campinas.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Ficam revogadas: I - a Lei nº 1.719, de 2 de março de 1957; I\nI - a Lei nº 2.086, de 17 de julho de 1.959; e\nIII - a Lei Complementar nº 457, de 18 de março de 2024.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei Complementar entra em vigor na data de sua publicação.\nCampinas, 07 de outubro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 540, de 7 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-00539",
+   "short": "LC 539/2025",
+   "title": "Lei Complementar nº 539, de 7 de outubro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57211",
+   "first_law": "lc-2025-00539",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-08",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57211/lei_complementar_no_539_-_2025.pdf",
+     "sha256": "5eb26564aa368db150a38b69f825d0994f045610464cfa835df6dee7902fb3d1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 539, DE 7 DE OUTUBRO DE 2025 Dispõe sobre o Programa de Regularização Fiscal de Campinas - Refis Campinas 2025, que oferece condições especiais por tempo determinado para pagamento, à vista ou parcelado, de créditos tributários e não tributários, e dá outras providências.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o Programa de Regularização Fiscal de Campinas - Refis Campinas 2025, que oferece, por tempo determinado, condições especiais para pagamento, à vista ou parcelado, de créditos tributários e não tributários constituídos, vencidos e não pagos, inscritos ou não na dívida ativa do Município, em cobrança amigável ou judicial, devidamente registrados no Sistema de Informações Municipais - SIM, nos termos desta Lei Complementar.\n§ 1º Os créditos tributários e não tributários que tenham sido parcelados por mais de uma vez nos termos de leis anteriores de concessão de benefícios ou programas de regularização fiscal poderão ser pagos à vista ou ser parcelados em até 36 (trinta e seis) parcelas, nas condições especiais previstas nesta Lei Complementar.\n§ 2º Os parcelamentos em andamento que foram efetuados por meio de leis de parcelamentos anteriores, independentemente da situação em que se encontrem, poderão ser antecipadamente rescindidos e calculados nos termos das respectivas leis para aplicação das condições especiais previstas nesta Lei Complementar, ressalvado o disposto no § 1º deste artigo.\n§ 3º Caso o agrupamento previsto no art. 10 desta Lei Complementar provoque, no mesmo acordo, o parcelamento de créditos enquadrados e não enquadrados na situação prevista no § 1º deste artigo, o parcelamento não poderá exceder a 36 (trinta e seis) parcelas.\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 8 de outubro de 2025\n§ 4º Poderão integrar o Refis Campinas 2025 os créditos tributários e não tributários constituídos antes da publicação desta Lei Complementar, ainda que seu vencimento ocorra durante a vigência do Programa Refis Campinas 2025.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Não são alcançados pelo Programa Refis Campinas 2025 os seguintes créditos:\nI - tributários:\na) relativos a lançamento por homologação em que a lei atribua, de modo expresso, a responsabilidade pelo cumprimento da obrigação tributária a terceira pessoa, ficando esta obrigada à retenção e ao pagamento integral do imposto;\nb) de lançamento parcelado com parcela vincenda após o prazo de vigência do Programa Refis Campinas 2025;\nc) de auto de infração e imposição de multa - AIIM oriundo de obrigação principal ou acessória, constituídos após a data de publicação desta Lei Complementar;\nd) de Imposto Sobre Serviços de Qualquer Natureza - ISSQN de microempreendedores individuais - MEIs, transferido da Receita Federal para o Município de Campinas;\nII - não tributários:\na) constituídos após a data da publicação desta Lei Complementar;\nb) de natureza contratual;\nc) referentes a indenizações devidas ao Município de Campinas por dano causado ao seu patrimônio;\nd) de preços públicos;\ne) de Termo de Ajustamento de Conduta - TAC.\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 8 de outubro de 2025\nParágrafo único. Não se aplica o disposto na alínea \"b\" do inciso I deste artigo quando se tratar de pagamento à vista de parcelas vencidas ou cujas parcelas vincendas tiveram o vencimento antecipado, nos termos do § 2º do art. 26 da Lei nº 11.111, de 26 de dezembro de 2001.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os créditos tributários oriundos de obrigação principal poderão ser pagos à vista ou em parcelas nas seguintes condições:\nI - à vista: desconto de 70% (setenta por cento) nas multas e nos juros moratórios;\nII - de 2 (duas) a 6 (seis) parcelas: desconto de 60% (sessenta por cento) nas multas e juros moratórios;\nIII - de 7 (sete) a 12 (doze) parcelas: desconto de 50% (cinquenta por cento) nas multas e nos juros moratórios, acrescidos de juros compensatórios de 6% (seis por cento) ao ano;\nIV - de 13 (treze) a 60 (sessenta) parcelas: desconto de 40% (quarenta por cento) nas multas e nos juros moratórios, acrescidos de juros compensatórios de 6% (seis por cento) ao ano;\nV - de 61 (sessenta e uma) a 96 (noventa e seis) parcelas: desconto de 30% (trinta por cento) nas multas e nos juros moratórios, acrescidos de juros compensatórios de 6% (seis por cento) ao ano, quando se tratar de parcelamento de valores superiores a R$ 1.000.000,00 (um milhão de reais), calculados após a aplicação dos descontos previstos nesta Lei Complementar, nos termos do disposto nos arts. 9º e 10 desta Lei Complementar.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Os créditos não tributários poderão ser pagos à vista ou em parcelas nas seguintes condições:\nI - à vista: 15% (quinze por cento) de desconto;\nII - de 2 (duas) a 6 (seis) parcelas: 13% (treze por cento) de desconto;\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 8 de outubro de 2025\nIII - de 7 (sete) a 12 (doze) parcelas: 12% (doze por cento) de desconto, acrescidos de juros compensatórios de 6% (seis por cento) ao ano;\nIV - de 13 (treze) a 60 (sessenta) parcelas: 10% (dez por cento) de desconto, acrescidos de juros compensatórios de 6% (seis por cento) ao ano;\nV - de 61 (sessenta e uma) a 96 (noventa e seis) parcelas: 8% (oito por cento) de desconto, acrescidos de juros compensatórios de 6% (seis por cento) ao ano, quando se tratar de parcelamento de valores superiores a R$ 1.000.000,00 (um milhão de reais), calculados após a aplicação dos descontos previstos nesta Lei Complementar, nos termos do disposto nos arts. 9º e 10 desta Lei Complementar.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Aplicam-se as condições estabelecidas no art. 4º desta Lei Complementar aos créditos tributários oriundos de obrigação acessória, sobre o valor da multa punitiva, da multa de mora e dos juros de mora porventura existentes.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Com a formalização do parcelamento nos termos do art. 13 desta Lei Complementar, é facultado o débito automático das parcelas em conta-corrente mantida pelo devedor em instituição credenciada pelo Município.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Os descontos previstos nos arts. 3º, 4º, 5º, 8º e 9º desta Lei Complementar serão aplicados exclusivamente para extinção do crédito pela modalidade de pagamento à vista ou parcelado e pela conversão em renda do depósito judicial.\nParágrafo único. As reduções e os descontos não serão aplicados aos créditos já extintos até a data da publicação desta Lei Complementar.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Os créditos tributários ou não tributários discutidos nos requerimentos de transação de que trata a Lei nº 12.920, de 4 de maio de 2007, que não tiveram o termo de transação assinado até a data da publicação desta Lei Complementar poderão ser pagos à vista ou em parcelas, com os descontos previstos nos arts. 3º, 4º e 5º desta Lei Complementar, quando o crédito objeto da transação for reduzido em função da decisão do pedido.\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 8 de outubro de 2025\n§ 1º O requerimento do benefício de que trata o caput deste artigo efetuado à distância, caso possibilitado nos termos do art. 25, deverá ser protocolizado dentro dos prazos previstos no art. 23 desta Lei Complementar.\n§ 2º Tratando-se de agendamento de atendimento presencial dentro dos prazos previstos no art. 23 desta Lei Complementar, a protocolização dos requerimentos de que trata este artigo poderá ser realizada na data agendada.\n§ 3º Os requerimentos de que trata este artigo serão direcionados ao procurador-geral do Município.\n§ 4º Deferido o benefício de que trata o caput deste artigo, sua aplicação se dará quando da conclusão do pedido de transação, independentemente da data em que esta ocorra.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Os créditos que se enquadram nas situações previstas abaixo poderão ser pagos com valores reduzidos, à vista ou em parcelas:\nI - Imposto sobre a Propriedade Predial e Territorial Urbana - IPTU e taxas imobiliárias, quando no processo judicial houver laudo técnico de avaliação do imóvel, elaborado por um perito nomeado pelo juízo e por este homologado, que importe redução de seu valor venal, calculado em Unidades Fiscais de Campinas - UFICs;\nII - ISSQN por responsabilidade tributária ou solidária incidente sobre serviços de construção civil, para lançamentos ocorridos até o dia 21 de outubro de 2008;\nIII - ISSQN com regime de pagamento por estimativa, para lançamentos ocorridos até 31 de dezembro de 2005.\n§ 1º Na hipótese do inciso I do caput deste artigo, o valor principal do crédito será recalculado, considerando-se como valor venal:\nI - o valor apontado no laudo judicial, quando a redução de seu valor venal, apurada no laudo, for de até 40% (quarenta por cento);\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 8 de outubro de 2025\nII - o valor venal do lançamento original reduzido a 60% (sessenta por cento), quando a redução de seu valor venal, apurada no laudo, for superior a 40% (quarenta por cento).\n§ 2º Na hipótese do inciso II do caput deste artigo:\nI - haverá redução de 50% (cinquenta por cento) do valor principal original lançado, desde que não tenha sido contemplado com outra dedução legal;\nII - para os casos que já tenham sido contemplados com dedução legal inferior a 50% (cinquenta por cento), a redução do valor principal original lançado será o resultado da diferença, em pontos percentuais, entre o percentual da dedução originalmente concedida e o limite máximo de 50% (cinquenta por cento).\n§ 3º Na hipótese do inciso III do caput deste artigo, o valor principal atualizado dos créditos tributários decorrentes de ISSQN sobre regime de pagamento por estimativa será reduzido a até 40% (quarenta por cento) do valor estimado atualizado, em função de declaração pelo contribuinte contendo o valor dos serviços prestados e o valor do ISSQN devido no mês declarado.\n§ 4º Se o valor do crédito reduzido após a aplicação do disposto neste artigo for menor do que o valor das quitações parciais do crédito ou de suas parcelas até a data da publicação desta Lei Complementar, o crédito fica extinto, não dando lugar, em nenhuma hipótese, à repetição de indébito.\n§ 5º A extinção de que trata o § 4º deste artigo poderá ser efetuada de ofício ou a pedido do interessado.\n§ 6º Não se aplicam as reduções de que trata o caput deste artigo ao crédito que já tenha sido parcelado nos termos das leis anteriores de concessão de benefícios ou programas de regularização fiscal e que tenha tido o referido parcelamento rescindido.\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 8 de outubro de 2025\n§ 7º Nos casos previstos nos incisos I, II e III do caput deste artigo, aplicam-se os descontos previstos no art. 3º desta Lei Complementar, após as reduções previstas nos §§ 1º, 2º e 3º deste artigo.\n§ 8º Os cálculos de que tratam os §§ 1º, 2º e 3º deste artigo considerarão os valores originais dos lançamentos.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Poderão ser agrupados para pagamento à vista ou em um mesmo parcelamento os créditos que se encontrem cumulativamente nas seguintes situações:\nI - relativos a um mesmo tributo ou lançados conjuntamente;\nII - no mesmo estágio de cobrança, ou seja, dívida corrente, dívida ativa amigável ou dívida ativa judicial;\nIII - vinculados ao mesmo código cartográfico, ou à mesma inscrição mobiliária ou ao mesmo código do devedor, quando for o caso.\n§ 1º A critério da Administração municipal, os créditos agrupados em parcelamentos anteriores poderão ser reagrupados com outros créditos.\n§ 2º Os créditos a que se referem os arts. 8º, 9º e 16 desta Lei Complementar não poderão ser agrupados com outros créditos para fins de pagamento à vista ou de parcelamento.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. O valor do crédito a ser pago à vista ou em parcelas, nos termos desta Lei Complementar, será obtido pela somatória do valor principal do crédito atualizado monetariamente, da multa, dos juros de mora e dos demais acréscimos legais, na data de vencimento da primeira parcela ou da guia para o pagamento à vista, já abatidas eventuais quitações parciais do crédito ou de suas parcelas.\n§ 1º Os valores dos créditos de que trata o caput deste artigo serão calculados nos termos da legislação de regência de cada tipo de crédito, aplicando-se em seguida as deduções e os descontos previstos nesta Lei Complementar.\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 8 de outubro de 2025\n§ 2º A conversão em renda de depósitos judiciais em função da desistência dos processos correspondentes, nos termos do inciso II do art. 14 desta Lei Complementar, será utilizada para a quitação total ou parcial da guia de pagamento à vista ou das parcelas do parcelamento, que será efetuada após a aplicação das condições especiais previstas nesta Lei Complementar.\n§ 3º Para a quitação prevista no § 2º deste artigo, será considerado o valor do depósito em UFICs na data em que este tenha sido levantado pela Municipalidade.\n§ 4º No caso de depósito judicial, eventual valor apurado em favor do interessado resultante do procedimento de conversão previsto no § 2º deste artigo será depositado na conta de origem.\n§ 5º Incidirão acréscimos legais e atualização monetária, nos termos das leis de regência, até a data de emissão da guia para pagamento à vista ou até a data de vencimento da primeira parcela nos casos de formalização do parcelamento dos débitos, inclusive para os casos de prorrogação e de rotina especial de contingência, definidos nos §§ 1º e 3º do art. 23 desta Lei Complementar, caso ocorram.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. A adesão ao Programa Refis Campinas 2025 se dará exclusivamente pela internet, nos canais de autoatendimento remoto disponibilizados para esse fim, salvo nas situações previstas em normas regulamentadoras.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. O parcelamento efetuado nos termos desta Lei Complementar será formalizado mediante assinatura do termo de parcelamento pelo devedor, por representante legal ou por pessoa natural que, em termo próprio e de forma voluntária, se declare responsável solidária pelo pagamento do crédito objeto do parcelamento.\n§ 1º A assinatura de que trata o caput deste artigo poderá ser realizada eletronicamente, em ferramenta ou sistema web disponibilizados pela Administração municipal, ou de próprio punho, diretamente no termo de parcelamento impresso.\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 8 de outubro de 2025\n§ 2º A critério da Administração municipal, poderá ser exigido o credenciamento de pessoa natural ou de pessoa jurídica para formalização do parcelamento de que trata esta Lei Complementar, nos termos de normas regulamentadoras.\n§ 3º A critério da Administração municipal, obedecendo-se os prazos do art. 23, poderá ser permitida, para o mesmo crédito, nova formalização de parcelamento ou emissão de guia à vista, nos termos desta Lei Complementar, exceto para os casos previstos no art. 9º, que serão permitidos por uma única vez, durante a vigência desta Lei Complementar.\n§ 4º Fica dispensada a assinatura de que trata o caput deste artigo para emissão de guia à vista com os descontos previstos nesta Lei Complementar.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. O pagamento à vista ou a formalização do parcelamento nos termos desta Lei Complementar implicam:\nI - confissão irrevogável e irretratável dos débitos;\nII - renúncia a qualquer defesa administrativa ou ação judicial, bem como desistência das já interpostas em que não tenha ocorrido o trânsito em julgado na data de publicação desta Lei Complementar, independentemente do estágio em que se encontre o processo;\nIII - aceitação plena e irretratável de todas as condições estabelecidas nesta Lei Complementar.\n§ 1º A desistência das defesas administrativas ou judiciais de que trata o inciso II do caput deste artigo implica a aceitação do crédito tributário conforme originalmente exigido no lançamento, acrescido de atualização monetária e encargos moratórios nos termos da legislação de regência desde o vencimento original, independentemente de decisões proferidas no curso do processo administrativo ou judicial ou da existência de recurso de ofício proposto pela autoridade de primeira instância administrativa, caso em que restará prejudicada a sua análise.\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 8 de outubro de 2025\n§ 2º A formalização do parcelamento nos termos desta Lei Complementar implica a interrupção da prescrição\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. O pagamento à vista ou a formalização do parcelamento nos termos desta Lei Complementar não acarretam:\nI - homologação, pela Administração municipal, dos valores declarados pelo sujeito passivo;\nII - renúncia ao direito de apurar a exatidão dos créditos tributários e não tributários nem afastam a exigência de eventuais diferenças;\nIII - declaração de propriedade ou outra relação com o fato gerador;\nIV - novação prevista no inciso I do art. 360 da Lei Federal nº 10.406, de 10 de janeiro de 2002 - Código Civil;\nV - dispensa do cumprimento das obrigações acessórias ou de outras obrigações legais ou contratuais;\nVI - qualquer direito à restituição ou à compensação de importância já paga ou compensada.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. Deverá ser protocolizado pedido específico, para fins de pagamento à vista ou de parcelamento, dentro dos prazos previstos no art. 23 desta Lei Complementar, quando se tratar de:\nI - desistência do pedido formulado, referente à totalidade do crédito ou à parte cujo pagamento se deseja efetuar, cujo crédito esteja com a exigibilidade suspensa;\nII - trânsito em julgado de processos administrativos ou judiciais cujo crédito ainda não tenha sido ajustado no SIM;\nIII - crédito tributário ou não tributário discutido em processo judicial em que a Municipalidade conste no polo passivo da ação;\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 8 de outubro de 2025\nIV - depósito judicial nos casos previstos no § 2º do art. 11 desta Lei Complementar;\nV - impossibilidade de efetuar o cálculo do valor do crédito previsto no art. 11 desta Lei Complementar;\nVI - pedido de parcelamento realizado por pessoa natural que, em termo próprio e de forma voluntária, se declare responsável solidária pelo pagamento do crédito objeto do parcelamento;\nVII - pedido de que trata o inciso I do art. 9º desta Lei Complementar.\n§ 1º Nos casos previstos no inciso I deste artigo, a guia para o pagamento à vista ou o parcelamento, nos termos dos arts. 3º, 4º e 5º desta Lei Complementar, serão disponibilizados quando a suspensão da exigibilidade do crédito for retirada do SIM, independentemente da data em que isso ocorra.\n§ 2º A desistência prevista no inciso I do caput deste artigo implicará renúncia a todas as instâncias administrativas, retornando a totalidade do crédito ao valor exigido originalmente no lançamento, ou a parte cujo pagamento se deseja efetuar ao seu valor original, acrescido de atualização monetária e encargos moratórios nos termos da legislação de regência desde o vencimento original, mesmo na hipótese de já existir decisão anterior não transitada em julgado na esfera administrativa, inclusive para os casos em que houver recurso de ofício interposto pela autoridade de primeira instância administrativa, caso em que restará prejudicada a sua análise, respeitando-se os §§ 10 e 11 deste artigo.\n§ 3º Nos casos previstos no inciso II do caput deste artigo, cópia da decisão correspondente deverá ser juntada ao protocolo de que trata o caput deste artigo, e a guia para o pagamento à vista ou o parcelamento, nos termos dos arts. 3º, 4º e 5º desta Lei Complementar, serão disponibilizados quando o valor do crédito for ajustado no SIM, independentemente da data em que isso ocorra.\n§ 4º Nos casos previstos no inciso III do caput deste artigo, cópia do protocolo de desistência da ação judicial, que deverá conter expressa renúncia ao direito em que se funda a ação e cláusula de assunção exclusiva da responsabilidade pelo sujeito Texto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 8 de outubro de 2025 passivo relativamente ao pagamento das custas processuais, emolumentos e honorários advocatícios, deverá ser juntada ao protocolo de que trata o caput deste artigo, e a guia para o pagamento à vista ou o parcelamento, nos termos dos arts. 3º, 4º e 5º desta Lei Complementar, serão disponibilizados após a verificação da regularidade da documentação apresentada, independentemente da data em que esta ocorra.\n§ 5º O procedimento previsto no § 4º deste artigo deverá ser aplicado aos processos coletivos, relativos à tutela de interesses difusos coletivos stricto sensu e à tutela de direitos individuais homogêneos.\n§ 6º Nos casos previstos no inciso IV do caput deste artigo, cópias dos depósitos efetuados deverão ser juntadas ao protocolo de que trata o caput deste artigo, e a guia para o pagamento à vista ou o parcelamento, nos termos dos arts. 3º, 4º e 5º desta Lei Complementar, serão disponibilizados após a conversão dos depósitos em renda.\n§ 7º Nos casos previstos no inciso V do caput deste artigo, o comprovante da impossibilidade de efetuar o cálculo deverá ser juntado ao protocolo de que trata o caput deste artigo, e a guia para o pagamento à vista ou o parcelamento, nos termos dos arts. 3º, 4º e 5º desta Lei Complementar, serão disponibilizados após o saneamento da situação que gerou a impossibilidade de efetuar o cálculo.\n§ 8º Nos casos previstos no inciso VI do caput deste artigo, deverá ser protocolizado pedido de parcelamento no Setor de Atendimento do Porta Aberta dentro do prazo previsto no art. 23 desta Lei Complementar, utilizando-se formulário específico a ser disponibilizado pela Administração municipal, observado o disposto no art. 25 desta Lei Complementar, conforme determinado no decreto regulamentador.\n§ 9º Nos casos previstos no inciso VII do caput deste artigo, cópia do laudo de que trata o inciso I do art. 9º desta Lei Complementar, em qualquer caso, bem como cópia do protocolo de desistência da ação judicial, quando se tratar de ação em que a Municipalidade conste no polo passivo, que deverá conter expressa renúncia ao direito em que a ação se funda e cláusula de assunção exclusiva da responsabilidade pelo sujeito passivo relativamente ao pagamento das custas processuais, Texto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 8 de outubro de 2025 emolumentos e honorários advocatícios, deverão ser juntadas para a protocolização de que trata o caput deste artigo, e a guia para o pagamento à vista ou o parcelamento, nos termos dos arts. 3º, 4º e 5º desta Lei Complementar, serão disponibilizados após a verificação da regularidade da documentação apresentada, independentemente da data em que esta ocorra.\n§ 10. Para a emissão da guia de pagamento à vista ou para a formalização do parcelamento, nos termos dos §§ 1º a 7º e § 9º deste artigo, o devedor será convocado a comparecer a um posto de atendimento, por meio de publicação no Diário Oficial do Município, nos prazos previstos no art. 23 ou em até vinte dias úteis da data da convocação, garantindo-se o direito às condições especiais previstas nesta Lei Complementar até a data mencionada na convocação.\n§ 11. O não comparecimento do devedor no prazo determinado no § 10 deste artigo acarretará a perda do direito às condições especiais previstas nesta Lei Complementar e o arquivamento do respectivo protocolo.\n§ 12. Os pedidos de que trata este artigo deverão estar instruídos com a documentação comprobatória de legitimidade, qualificação e representatividade nos termos da Instrução Normativa SMF nº 5, de 7 de dezembro de 2017, sob pena de o pedido não ser conhecido, o que acarretará a perda do direito às condições especiais previstas nesta Lei Complementar e o arquivamento do respectivo protocolo.\n§ 13. Caso seja instituída a obrigatoriedade de credenciamento de pessoa natural ou de pessoa jurídica para formalização de parcelamento ou emissão de guia à vista, nos termos dos §§ 2º e 4º do art. 13 desta Lei Complementar, esse credenciamento deverá ocorrer até o momento da operacionalização dos procedimentos de que trata o § 10 deste artigo, acarretando a perda do direito às condições especiais previstas nesta Lei Complementar caso não realizado, nos termos de normas regulamentadoras.\n§ 14. Caso o cumprimento da decisão de processos administrativos ou judiciais de que trata o inciso II do caput deste artigo seja realizado por meio de reemissão do lançamento tributário sem a incidência de juros e multa, o pedido para fins de pagamento à vista ou de parcelamento será arquivado por perda do objeto.\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 8 de outubro de 2025\n§ 15. Ocorrendo, para o mesmo crédito, mais de uma das situações previstas nos incisos de I a VI do caput deste artigo, deverá ser protocolizado apenas um requerimento.\n§ 16. Caso seja protocolizado pedido específico em desacordo com este artigo, o pedido não será conhecido, acarretando a perda do direito às condições especiais previstas nesta Lei Complementar e o arquivamento do respectivo protocolo, salvo se houver recurso, que será endereçado ao procurador-geral do Município, quando se tratar de créditos em dívida ativa ou objeto de ação judicial, e ao secretário municipal de Finanças, nos demais casos.\n§ 17. O pedido específico de que trata o caput deste artigo deverá ser realizado por meio do formulário Requerimento DCCA/SMF, nos moldes da Instrução Normativa nº 1/2011-DCCA-SMF, de 8 de junho de 2011.\n§ 18. A renúncia das instâncias administrativas e a desistência das defesas porventura já apresentadas, de que tratam o inciso I do caput e o § 2º deste artigo, são definitivas, ainda que não seja efetuado o pagamento da guia à vista ou da primeira parcela do acordo de parcelamento no âmbito do Refis Campinas 2025.\n§ 19. Tratando-se de agendamento de atendimento presencial dentro dos prazos previstos no art. 23 desta Lei Complementar, a protocolização dos requerimentos de que trata este artigo poderá ser realizada na data agendada.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. As parcelas serão fixadas em UFICs e deverão ser pagas até as datas estipuladas, no valor correspondente à conversão em moeda corrente no dia do pagamento.\n§ 1º O valor de cada parcela não poderá ser inferior ao equivalente a 10 (dez) UFICs quando se tratar de pessoa natural e a 20 (vinte) UFICs quando se tratar de pessoa jurídica.\n§ 2º As parcelas serão mensais, sucessivas, de igual valor e calculadas pelo método da Tabela Price, com os juros compensatórios previstos nos arts. 3º, 4º e 5º desta Lei Complementar, quando aplicáveis.\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 8 de outubro de 2025\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. A data de vencimento da guia de pagamento à vista ou da primeira parcela será fixada até a data-limite correspondente ao último dia útil do mês da emissão da guia ou da formalização do parcelamento, ou, para os casos previstos no art. 8º, no art. 16 e no § 2º do art. 23 desta Lei Complementar, no prazo máximo de cinco dias úteis da emissão da guia de pagamento à vista ou da formalização do parcelamento.\n§ 1º As demais parcelas do parcelamento vencerão sempre no mesmo dia nos meses subsequentes ou no próximo dia útil.\n§ 2º Para a aplicação do disposto no caput deste artigo, não será permitida a fixação de data no mês subsequente que, em virtude das características do crédito, impossibilite o seu cálculo, nos termos do art. 11 desta Lei Complementar.\n§ 3º O atraso no pagamento de qualquer parcela acarretará acréscimo moratório de 0,0323% (trezentos e vinte e três décimos de milésimo percentuais) ao dia, sem prejuízo das demais penalidades.\n§ 4º No caso de antecipação do pagamento de parcelas, haverá dedução proporcional dos encargos financeiros, calculada pelo mesmo método com que estes foram imputados.\n§ 5º A data-limite de vencimento estabelecida no caput deste artigo poderá superar a data de vigência do Programa Refis Campinas 2025, observadas as disposições dos\n§§ 1º a 3º do art. 23 desta Lei Complementar.\n§ 6º Havendo prorrogação do Programa Refis Campinas 2025, nova data-limite de vencimento da guia para pagamento à vista ou da primeira parcela poderá ser estabelecida por decreto.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19. A celebração do parcelamento e a suspensão da exigibilidade do crédito tributário ocorrerão após o processamento do pagamento da primeira parcela devidamente registrada no SIM da Prefeitura Municipal de Campinas.\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 8 de outubro de 2025\nParágrafo único. Celebrado o parcelamento, o crédito permanecerá com a exigibilidade suspensa, desde que não haja parcelas vencidas e não pagas integralmente.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20. Quando se tratar de crédito em execução fiscal ou discutido em processo judicial em que a Municipalidade conste no polo passivo da ação, sobre o valor do crédito calculado nos termos do art. 11 desta Lei Complementar, pago à vista ou em parcelas, haverá a incidência de custas processuais, emolumentos e honorários advocatícios.\n§ 1º O valor dos honorários advocatícios será de 10% (dez por cento) sobre o valor do crédito calculado nos termos do art. 11 desta Lei Complementar e deverá ser pago na mesma quantidade de parcelas do crédito objeto do pagamento à vista ou do parcelamento.\n§ 2º No caso de parcelamento de créditos, os honorários advocatícios incidirão sobre o valor total de cada parcela do parcelamento no momento do pagamento.\n§ 3º Os valores das custas processuais e dos emolumentos não serão parcelados e deverão ser recolhidos simultaneamente com a primeira parcela ou com o pagamento à vista.\n§ 4º Na existência de mais de uma ação judicial sobre o mesmo crédito, os honorários advocatícios incidirão apenas uma vez, calculados na forma do § 1º deste artigo.\n§ 5º Os processos de execução fiscal de que trata o caput deste artigo somente serão extintos após a confirmação do pagamento total do crédito, das custas processuais, dos emolumentos e dos honorários advocatícios.\n§ 6º Atendidas as condições previstas no § 5º deste artigo, o devedor deverá enviar os comprovantes de pagamento das custas processuais por meio da plataforma Requerimentos Campinas, disponível em requerimentos.campinas.sp.gov.br/externo/login, ou, alternativamente, diretamente ao Setor de Atendimento do Porta Aberta, mediante agendamento prévio.\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 8 de outubro de 2025\n§ 7º Quanto à emissão dos honorários advocatícios e emolumentos no mesmo documento de arrecadação referente ao crédito tributário ou não tributário objeto do pagamento à vista ou do parcelamento, aplica-se, no que couber, o disposto no Decreto nº 22.604, de 17 de janeiro de 2023.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21. O parcelamento de débito será rescindido de pleno direito, independentemente de notificação prévia ao devedor, nas seguintes hipóteses:\nI - inadimplemento de 3 (três) parcelas, consecutivas ou não;\nII - inadimplemento de 1 (uma) parcela por mais de cento e vinte dias da data do vencimento;\nIII - quando, após sessenta dias do vencimento da última parcela, ainda houver parcelas inadimplidas;\nIV - inobservância de quaisquer das exigências estabelecidas nesta Lei Complementar e nas normas regulamentadoras;\nV - mediante pedido formal do devedor. § 1º Para efeitos deste artigo, a parcela não quitada integralmente será considerada inadimplida, ainda que tenha sido efetuado pagamento parcial.\n§ 2º No caso de pagamento após o vencimento, considera-se quitação integral de parcela de que trata o § 1º deste artigo o pagamento do principal mais os acréscimos legais devidos, nos termos da legislação aplicável.\n§ 3º Eventual pagamento de parcela em duplicidade poderá ser aproveitado para quitação ou redução de parcela subsequente ou antecedente do mesmo parcelamento.\n§ 4º O aproveitamento de que trata o § 3º deste artigo poderá acarretar a não ocorrência das hipóteses previstas neste artigo, desde que o pagamento em duplicidade tenha ocorrido até a eventual rescisão do parcelamento.\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 8 de outubro de 2025\n§ 5º A obtenção de guias de parcelas vencidas ou vincendas por meio dos canais específicos disponibilizados pela administração tributária, para fins de pagamento em tempo hábil, é de responsabilidade do devedor, sendo que eventual indisponibilidade técnica ou operacional do atendimento eletrônico ou presencial para emissão de guias na data-limite de pagamento não afasta as hipóteses de rescisão previstas nos incisos I a III do caput deste artigo.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "Art. 22. A rescisão do parcelamento acarretará a perda parcial dos benefícios concedidos por esta Lei Complementar, aproveitando-se os descontos concedidos proporcionalmente às parcelas pagas, a imediata exigibilidade dos créditos e o prosseguimento dos procedimentos de cobrança, sendo apurados:\nI - o valor residual, aproveitando-se proporcionalmente os valores pagos até a data da rescisão do parcelamento e o respectivo desconto concedido relativo às parcelas pagas, para abatimento dos créditos que o compuseram, nos casos em que os créditos objeto do parcelamento foram parcelados pela primeira vez ou eram valores residuais anteriormente apurados;\nII - o saldo devedor, que será cobrado de forma consolidada, nos casos em que o crédito objeto do parcelamento já era saldo devedor apurado em função de rescisão de parcelamento anterior.\n§ 1º Sobre o valor residual previsto no inciso I do caput deste artigo, relativo a cada um dos créditos que compuseram o parcelamento, haverá a incidência de atualização monetária, multa, juros de mora e demais acréscimos legais, nos termos da legislação aplicável a cada crédito, desde o seu vencimento original.\n§ 2º Sobre o saldo devedor previsto no inciso II do caput deste artigo, haverá a incidência de atualização monetária e juros moratórios de 0,0323% (trezentos e vinte e três décimos de milésimo percentuais) ao dia desde sua apuração.\n§ 3º Eventual valor pago em duplicidade ou a mais que o devido até a data de rescisão do parcelamento poderá ser aproveitado, de ofício, no momento da apuração do valor residual ou do saldo devedor pelo agente público que realizar a operação, devidamente registrados no SIM da Prefeitura Municipal de Campinas, Texto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 8 de outubro de 2025 desde que não ultrapasse os valores dos créditos parcelados, ressalvado o disposto no § 4º do art. 21 desta Lei Complementar.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "Art. 23. O pagamento à vista ou o parcelamento poderão ser efetuados, nos termos desta Lei Complementar, atendendo aos seguintes prazos:\nI - pagamento à vista: com guia emitida no prazo de sessenta dias contados da data a ser definida no decreto regulamentador;\nII - parcelamento: formalizado no prazo de sessenta dias contados da data a ser definida no decreto regulamentador.\n§ 1º Os prazos de que tratam os incisos I e II deste artigo serão contínuos, excluindo--se da sua contagem o dia do início e incluindo-se o do vencimento, e poderão ser prorrogados também por decreto.\n§ 2º Nos casos previstos nos arts. 8º e 16 desta Lei Complementar, as datas finais do prazo de que trata o caput deste artigo serão as neles definidas.\n§ 3º Normas regulamentadoras poderão definir rotina especial de contingência de forma a garantir o direito à adesão ao Refis Campinas 2025.\n§ 4º A formalização do parcelamento e a emissão de guia à vista, por meio dos canais eletrônicos específicos disponibilizados pela administração tributária, dentro do prazo estabelecido nos incisos I e II do caput deste artigo são de responsabilidade do devedor, sendo que eventual indisponibilidade técnica na data-limite não prorroga os prazos previstos neste artigo.\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "Art. 24. Para aplicação dos dispositivos desta Lei Complementar, consideram-se leis anteriores de concessão de benefícios ou programas de regularização fiscal:\nI - lei que autoriza a transação tributária por adesão - TTA: Lei nº 13.449, de 23 de outubro de 2008;\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 8 de outubro de 2025\nII - Programa de Estímulo à Regularização Fiscal - Perf 2009: Lei nº 13.636, de 16 de julho de 2009;\nIII - Programa de Regularização Fiscal - PRF 2011: Lei nº 14.102, de 26 de julho de 2011;\nIV - Programa de Regularização Fiscal - Refis Campinas 2014: Lei nº 14.866, de 29 de agosto de 2014;\nV - Programa de Incentivos à Transação e Conciliação Judicial referente a Débitos Tributários e não Tributários - Conjud Campinas 2015: Lei nº 15.041, de 16 de julho de 2015;\nVI - Programa de Regularização Fiscal - Refis Campinas 2017: Lei nº 15.461, de 11 de julho de 2017;\nVII - Programa de Regularização Fiscal - Refis Campinas 2019: Lei nº 15.783, de 11 de julho de 2019;\nVIII - Programa de Regularização Fiscal - Refis Campinas 2021: Lei nº 16.109, de 13 de setembro de 2021;\nIX - Programa de Regularização Fiscal - Refis Campinas 2023: Lei nº 16.474, de 8 de novembro de 2023.\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "Art. 25. A critério da Administração municipal, o recebimento de pedidos específicos a serem protocolizados de que tratam os arts. 8º e 16 desta Lei Complementar poderá ser realizado à distância, por meio de e-mail ou outra ferramenta disponibilizada na internet, nos termos de normas regulamentadoras.\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "Art. 26. Os casos omissos, quando se tratar de créditos em dívida ativa ou de ação judicial, serão decididos pelo procurador-geral do Município e, nos demais casos, pelo secretário municipal de Finanças, podendo a decisão ser formalizada, para todos os fins, por meio de despacho autorizativo ou denegatório da autoridade competente de que trata este artigo.\nTexto somente para consulta. Não substitui o publicado no Diário Oficial do Município de Campinas em 8 de outubro de 2025\n"
+      },
+      "art-0027": {
+       "label": "Art. 27",
+       "kind": "article",
+       "text": "Art. 27. Normas regulamentadoras poderão dispor sobre esta Lei Complementar.\n"
+      },
+      "art-0028": {
+       "label": "Art. 28",
+       "kind": "article",
+       "text": "Art. 28. Esta Lei Complementar entra em vigor na data de sua publicação.\nCampinas, 07 de outubro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 539, de 7 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-16806",
+   "short": "Lei 16806/2025",
+   "title": "Lei nº 16.806, de 2 de outubro de 2025",
+   "url": "https://sapl.campinas.sp.leg.br/norma/57190",
+   "first_law": "lei-2025-16806",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-03",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57190/lei_no_16.806-2025.pdf",
+     "sha256": "f563dd45c630a2001453082c2d154b27f5cd042a4d33bd29ff44692573a000b2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.806, DE 2 DE OUTUBRO DE 2025 Denomina Campo de Futebol José Aparecido dos Santos - Arena Cidão Santos uma área pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Campo de Futebol José Aparecido dos Santos - Arena Cidão Santos a área sob o código cartográfico 3453.31.61.0357, localizada no loteamento Nova Bandeirante Residencial, próxima à Praça Leontina Marques Segantini.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 02 de outubro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.806, de 2 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}

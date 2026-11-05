@@ -1,0 +1,378 @@
+{
+ "country": {
+  "code": "BR-SP-CAMPINAS",
+  "name": "Campinas",
+  "slug": "brazil-campinas-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Campinas (SAPL)",
+   "email": "sapl@campinas.sp.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Campinas, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.campinas.sp.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Campinas, SAPL: municipal law records and PDFs",
+   "url": "https://sapl.campinas.sp.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-05",
+   "licence": "Texts: Câmara Municipal de Campinas, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.campinas.sp.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "3 as-enacted acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2024-16680": {
+   "label": "Lei nº 16.680, de 23 de dezembro de 2024",
+   "title": "DISPÕE SOBRE A CRIAÇÃO DE CANAL DE ATENDIMENTO TELEFÔNICO EM TODAS AS EMPRESAS PRESTADORAS DE SERVIÇOS POR APLICATIVO NO ÂMBITO DO MUNICÍPIO DE CAMPINAS E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2024-12-23",
+   "published": "2024-12-24",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55917",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2024-00509": {
+   "label": "Lei Complementar nº 509, de 20 de dezembro de 2024",
+   "title": "DISPÕE SOBRE A UTILIZAÇÃO DO SOLO PÚBLICO MUNICIPAL PARA UTILIZAÇÃO DE EQUIPAMENTOS DE COMÉRCIOS EM INSTALAÇÕES NÃO REMOVÍVEIS E REMOVÍVEIS, SOB RESPONSABILIDADE DA SETEC - SERVIÇOS TÉCNICOS GERAIS, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2024-12-20",
+   "published": "2024-12-23",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55900",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2024-00507": {
+   "label": "Lei Complementar nº 507, de 18 de dezembro de 2024",
+   "title": "ACRESCE DISPOSITIVO À LEI COMPLEMENTAR Nº 10, DE 30 DE JUNHO DE 2004, QUE \"CRIA E ORGANIZA O INSTITUTO DE PREVIDÊNCIA SOCIAL DO MUNICÍPIO DE CAMPINAS - CAMPREV E DÁ OUTRAS PROVIDÊNCIAS\" E DESINCORPORA ÁREAS DE PROPRIEDADE DO MUNICÍPIO DA CLASSE DE BENS PÚBLICOS DE USO COMUM DO POVO E DE USO ESPECIAL, TRANSFERE PARA A CLASSE DE BENS DOMINICAIS, AUTORIZA A TRANSFERÊNCIA DELAS AO FUNDO DE INVESTIMENTO IMOBILIÁRIO DO INSTITUTO DE PREVIDÊNCIA DO MUNICÍPIO DE CAMPINAS - CAMPREV, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2024-12-18",
+   "published": "2024-12-19",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55876",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2024-16680",
+   "short": "Lei 16680/2024",
+   "title": "Lei nº 16.680, de 23 de dezembro de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55917",
+   "first_law": "lei-2024-16680",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-24",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55917/lei_no_16.680-2024.pdf",
+     "sha256": "3a10c527c6c00774701a2b52ffe9ce888a3e6233b4b5fa9ebd61b55f222b0de9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.680, DE 23 DE DEZEMBRO DE 2024 Dispõe sobre a criação de canal de atendimento telefônico em todas as empresas prestadoras de serviços por aplicativo no âmbito do município de Campinas e dá outras providências.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º As empresas prestadoras de serviços por aplicativo que atuam no município de Campinas deverão instituir canal de atendimento telefônico ao cliente.\n§ 1º O canal de atendimento telefônico ao cliente deverá ser disponibilizado em local visível e de fácil acesso pelos usuários dentro do aplicativo.\n§ 2º O atendimento telefônico deverá estar disponível vinte e quatro horas por dia, em todos os dias da semana.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As empresas referidas no art. 1º terão cento e vinte dias contados a partir da promulgação desta Lei para realizar as devidas adequações.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O descumprimento do disposto no caput do art. 1º desta Lei implicará as seguintes sanções:\nI - notificação da empresa para regularização e implantação do canal de atendimento telefônico no prazo de trinta dias;\nII - multa de 100 (cem) Unidades Fiscais de Campinas - UFICs caso a empresa não regularize a situação no prazo previsto no inciso I deste artigo, cumulada de multa diária de 15 (quinze) UFICs, a contar do término do prazo previsto no inciso I deste artigo, enquanto a situação não for regularizada.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes da aplicação desta Lei correrão por conta de dotações orçamentárias próprias.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Ficam revogadas as disposições em contrário.\nCampinas, 23 de dezembro de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.680, de 23 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2024-00509",
+   "short": "LC 509/2024",
+   "title": "Lei Complementar nº 509, de 20 de dezembro de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55900",
+   "first_law": "lc-2024-00509",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-23",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55900/lei_complementar_no_509_-_2024.pdf",
+     "sha256": "9337b48aca0a4d2314e790a6f78e45ade4d74dc5c36c460fe3cf7e176301f658",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 509, DE 20 DE DEZEMBRO DE 2024 Dispõe sobre a utilização do solo público municipal para utilização de equipamentos de comércios em instalações não removíveis e removíveis, sob responsabilidade da Setec - Serviços Técnicos Gerais e dá outras providências.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DISPOSIÇÕES PRELIMINARES\nArt. 1º Esta Lei Complementar disciplina o uso do solo público municipal por terceiros no município de Campinas, em conformidade com o disposto no art. 127 da Lei Orgânica do Município, para instalação de equipamentos de comércios removíveis e não removíveis em solo público, de competência da Setec - Serviços Técnicos Gerais.\nParágrafo único. Consideram-se solo público, para os fins desta Lei Complementar, os seguintes bens municipais:\nI - calçadas e passeios;\nII - praças e parques municipais;\nIII - áreas institucionais e congêneres.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para os fins desta Lei Complementar, entendem-se por instalações de equipamentos comerciais em solo público as seguintes categorias:\nI - permissionários sem ponto fixo;\nII - permissionários com ponto fixo;\nIII - equipamentos removíveis;\nIV - equipamentos não removíveis;\nV - feiras livres e noturnas;\nVI - autorizações de eventos isolados (especial).\nParágrafo único. Não estão incluídos na regulamentação desta Lei Complementar os engenhos publicitários instalados em solo público.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Considera-se comércio em solo público aquele exercido em instalações removíveis e não removíveis nas seguintes categorias:\nI - equipamentos não removíveis:\na) instalação em alvenaria ou em materiais similares, em ponto fixo, para comercialização de produtos e prestação de serviços de diversas naturezas;\nb) instalação em alvenaria ou em materiais similares, em ponto fixo, para exercer atividades não comerciais;\nII - equipamentos removíveis:\na) banca de jornais, nos termos da Lei nº 7.665, de 16 de novembro de 1993;\nb) quiosques;\nc) trailers;\nd) food trucks;\ne) tabuleiros;\nf) ambulantes;\ng) mesas e cadeiras.\n§ 1º Os equipamentos não removíveis somente serão autorizados mediante concessão, observado o disposto no inciso I do art. 4o desta Lei Complementar.\n§ 2º Na categoria \"ambulantes\" estão incluídos veículos motorizados, carrinhos manuais, cestas, sacolas, malas e qualquer outro meio de venda ao consumidor ou usuário final que não se enquadre nas demais alíneas do inciso II deste artigo.\n§ 3º Os equipamentos removíveis que foram total ou parcialmente instalados e edificados em alvenaria, desde que anteriores à publicação desta Lei Complementar, serão preservados e permanecerão no estado em que se encontram.\n§ 4º É facultativa a instalação de cobertura nos equipamentos removíveis, observando-se que:\nI - o permissionário deverá solicitar, por meio de requerimento, a autorização para a instalação de cobertura à Setec;\nII - a autorização para a instalação de cobertura limitada à área original do equipamento não acarretará ônus para o permissionário;\nIII - em caso de requerimento de autorização para a instalação de cobertura que exceda a área original do equipamento, o excedente deverá ser cobrado pelo metro quadrado do equipamento.\n§ 5º Os permissionários que possuírem área coberta estarão isentos do pagamento do preço público para a colocação de mesas e cadeiras, desde que estas sejam instaladas no limite da área do equipamento ou da cobertura.\n§ 6º Fica permitida a colocação temporária de mesas e cadeiras no passeio público, observando-se que:\nI - o interessado deverá requerer a respectiva permissão à Setec, informando em seu pedido a quantidade e a metragem da área que pretende, limitando-se às dimensões da calçada;\nII - a permissão de que trata este parágrafo será concedida a título precário, mediante pagamento do preço público estabelecido por metro quadrado utilizado da calçada.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Para os fins desta Lei Complementar, entende-se por:\nI - concessão de uso de solo público: o contrato administrativo, gratuito ou oneroso, em regra precedido de licitação, que assegura ao particular a utilização privativa do solo público para atividade empresarial ou qualquer outra atividade que envolva a contraprestação pecuniária de bens ou serviços, por sua conta e risco e por prazo determinado;\nII - permissão de uso do solo público: o ato administrativo discricionário, unilateral e precário, outorgado de forma gratuita ou onerosa, que assegura à pessoa física ou à pessoa jurídica de direito privado a utilização privativa do solo público para as atividades de interesse público elencadas no inciso II do caput do art. 3º desta Lei Complementar;\nIII - autorização de uso do solo público: o ato administrativo discricionário e unilateral, outorgado de forma gratuita ou onerosa, que assegura à pessoa física ou à pessoa jurídica de direito privado a utilização específica do solo público, para atividade de interesse público ou de interesse privado, nos termos dos arts. 2º e 3º desta Lei Complementar; e\nIV - cessão de uso de solo público: o ato administrativo discricionário e unilateral, outorgado de forma gratuita, que assegura a ente público a utilização específica do solo público, para atividade de interesse público, em caráter transitório e episódico.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Fica delegado à Setec administrar e fiscalizar o uso do solo público no município de Campinas, nos termos da Lei nº 4.369, de 11 de fevereiro de 1974, bem como celebrar contratos de concessão e, mediante atos administrativos, realizar permissão e autorização a terceiros do uso do solo público, especialmente para as hipóteses previstas nesta Lei Complementar.\n§ 1º Poderá a Setec conceder, permitir ou autorizar o exercício de qualquer atividade em instalação removível e não removível, desde que sejam observados cumulativamente os seguintes requisitos:\nI - estar em conformidade com a lei que dispõe sobre o parcelamento, ocupação e uso do solo público no município de Campinas;\nII - não prejudicar o livre trânsito de veículos ou de pedestres;\nIII - não afetar os interesses do comércio já estabelecido;\nIV - não colidir com as condições urbanísticas e paisagísticas do Município e disposições especiais.\n§ 2º As concessões de uso do solo público serão realizadas após manifestação e não oposição dos seguintes órgãos:\nI - Secretaria Municipal de Justiça;\nII - Secretaria Municipal de Serviços Públicos;\nIII - Secretaria Municipal de Urbanismo;\nIV - Sociedade de Abastecimento de Água e Saneamento S/A - Sanasa; e\nV - Empresa Municipal de Desenvolvimento de Campinas S/A - Emdec.\n§ 3º As permissões de uso do solo público serão deferidas por ato administrativo do presidente da Setec, após manifestação das diretorias, conforme o caso, independentemente de licitação, bem como a manifestação e não oposição dos seguintes órgãos:\nI - Secretaria Municipal de Serviços Públicos;\nII - Secretaria Municipal de Urbanismo;\nIII - Sanasa; e\nIV - Emdec.\n§ 4º As autorizações de uso do solo público serão deferidas por ato administrativo do presidente da Setec e poderão ser submetidas à análise dos demais órgãos do Município em razão da sua característica.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "## CAPÍTULO II CONCESSÃO DE USO DO SOLO PÚBLICO\nArt. 6º A concessão de uso do solo público, em regra, dependerá de prévia licitação, devendo ser concretizada por contrato administrativo.\n§ 1º Somente se admitirão concessões por meio de inexigibilidade ou dispensa de licitação em casos de comprovada ausência de interessados, devidamente certificada pela autoridade competente.\n§ 2º Fica proibida a concessão de uso de solo público em favor de partido político ou entidade que tenha por objetivo promover convicção religiosa, filosófica ou política.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º São cláusulas essenciais à concessão de uso do solo público as relativas:\nI - ao objeto, à área e ao prazo da concessão;\nII - ao modo, forma e condições de prestação do serviço;\nIII - aos critérios, indicadores, fórmulas e parâmetros definidores da qualidade do serviço;\nIV - ao preço do serviço e aos critérios e procedimentos para o reajuste e a revisão das tarifas;\nV - aos direitos, garantias e obrigações da Setec e da concessionária, inclusive os relacionados às previsíveis necessidades de futura alteração e expansão do serviço e consequente modernização, aperfeiçoamento e ampliação dos equipamentos e instalações;\nVI - aos direitos e deveres dos usuários para obtenção e utilização do serviço;\nVII - à forma de fiscalização das instalações, dos equipamentos e dos métodos e práticas das atividades desenvolvidas no bem cujo uso foi concedido, bem como à indicação dos órgãos competentes para exercê-la;\nVIII - às penalidades contratuais e administrativas a que se sujeita a concessionária e sua forma de aplicação;\nIX - aos casos de extinção da concessão;\nX - aos bens reversíveis;\nXI - aos critérios para o cálculo e a forma de pagamento das indenizações devidas à concessionária, quando for o caso;\nXII - à obrigatoriedade, forma e periodicidade da prestação de contas da concessionária à Setec;\nXIII - às condições de prorrogação do contrato;\nXIV - à exigência da publicação de demonstrações financeiras periódicas pela concessionária;\nXV - ao foro de solução das divergências contratuais, ficando definido o local da sede da Setec;\nXVI - aos cronogramas físico-financeiros de execução de obras vinculadas à concessão;\nXVII - à exigência da garantia do fiel cumprimento, pela concessionária, das obras relativas às obras vinculadas à concessão.\nParágrafo único. A critério da Setec, o contrato poderá estabelecer uma reserva de uso gratuito do bem concedido em seu favor, observado o equilíbrio econômico-financeiro.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Incumbe à concessionária explorar a atividade no bem concedido, cabendo-lhe responder por todos os prejuízos causados à Setec, aos usuários e a terceiros, sem que a fiscalização exercida pelo órgão competente exclua ou atenue essa responsabilidade.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Não será permitida a transferência total ou parcial da concessão de uso de solo público sem a observância do devido processo licitatório e de outro processo administrativo de natureza concorrencial que assegure o princípio da isonomia, nos termos desta Lei Complementar, e, no que couber, à concessão, nos termos da Lei Federal nº 8.987, de 13 de fevereiro de 1995.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Incumbe à Setec:\nI - regulamentar e fiscalizar permanentemente as atividades desenvolvidas no solo público concedido;\nII - intervir na concessão de uso de solo público para a preservação do interesse público ou para a defesa da juridicidade;\nIII - extinguir a concessão de uso de solo público nos casos previstos nesta Lei Complementar e na forma prevista no contrato;\nIV - homologar reajustes e proceder a revisão de preços;\nV - cumprir e fazer cumprir as disposições legais e regulamentares pertinentes às atividades desenvolvidas no bem concedido;\nVI - zelar pela boa qualidade do serviço, receber, apurar e solucionar queixas e reclamações dos usuários, que serão cientificados, em até trinta dias, das providências tomadas.\nParágrafo único. No exercício da fiscalização dos contratos previstos nesta Lei Complementar, a Setec terá acesso aos dados relativos à administração, à contabilidade e aos recursos técnicos, econômicos e financeiros da concessionária.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. A intervenção na concessão de uso de solo público deverá ser feita mediante decreto motivado, que conterá a designação do interventor, o prazo da intervenção e os objetivos e limites da medida.\n§ 1º A intervenção poderá ser deflagrada de ofício ou por provocação de qualquer interessado.\n§ 2º Decretada a intervenção, o contrato ficará suspenso pelo prazo de até cento e vinte dias, prorrogável por igual período, interstício durante o qual a Administração Pública deverá apurar a existência da quebra da juridicidade ou o inadimplemento do concessionário.\n§ 3º Devem ser asseguradas ao concessionário as garantias do devido processo legal.\n§ 4º Cessada a intervenção sem a extinção da concessão de uso de solo público, a vigência do contrato deverá ser restaurada.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Incumbe ao concessionário:\nI - prestar serviço adequado;\nII - manter em dia o inventário e o registro do solo público vinculados à concessão;\nIII - prestar contas da gestão do serviço à Setec;\nIV - cumprir e fazer cumprir as normas pertinentes ao solo concedido;\nV - permitir aos encarregados da fiscalização livre acesso, em qualquer época, às obras, aos equipamentos e às instalações integrantes do serviço;\nVI - disponibilizar em favor da Setec os dados relativos à administração, à contabilidade e aos recursos técnicos, econômicos e financeiros da concessionária;\nVII - zelar pela integridade do solo concedido;\nVIII - captar, aplicar e gerir os recursos financeiros necessários à prestação do serviço no solo concedido.\nParágrafo único. As contratações, inclusive de mão de obra, feitas pela concessionária serão regidas pelas disposições de direito privado e pela legislação trabalhista, não se estabelecendo qualquer relação entre os terceiros contratados pela concessionária e a Setec.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. A duração da concessão de uso de solo público poderá ser de até quinze anos, prorrogável por igual período, até o limite de trinta anos.\n§ 1º A vigência do prazo contratual poderá ser prorrogada observando-se as disposições desta Lei Complementar.\n§ 2º O pedido de renovação deverá ser protocolado até cento e oitenta dias antes do término do contrato, sob pena de rescisão.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. Extingue-se a concessão de uso de solo público por:\nI - decurso do prazo contratual;\nII - rescisão, numa das seguintes modalidades:\na) rescisão unilateral, por razões de interesse público ou por inadimplemento do concessionário;\nb) rescisão bilateral, mediante acordo entre a Setec e o concessionário;\nc) rescisão judicial, por iniciativa do concessionário, em face de inadimplemento da Administração Pública ou por motivo de força maior;\nIII - invalidação.\n§ 1º Extinta a concessão de uso de solo público, o bem concedido deve ser imediatamente devolvido à Setec, sem que o concessionário tenha direito a qualquer tipo de indenização ou direito de retenção.\n§ 2º A rescisão ou invalidação da concessão de uso de solo público observará as normas gerais de licitação e contratação.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "## CAPÍTULO III PERMISSÃO DE USO DO SOLO PÚBLICO\nArt. 15. A permissão de uso do solo público será formalizada mediante ato administrativo da autoridade competente, que deverá estabelecer o seguinte:\nI - a identificação jurídica do permissionário;\nII - a obrigatoriedade da comprovação de regularidade fiscal e de qualificação técnico-profissional, se for o caso, para a exploração da atividade permitida;\nIII - a identificação do solo permitido, bem como a descrição das atividades permitidas;\nIV - a especificação dos deveres e responsabilidades do permissionário;\nV - a especificação das prerrogativas da Setec.\n§ 1º As permissões serão sempre concedidas a título precário, podendo a Setec, mediante motivação, extinguir, a qualquer tempo, a permissão concedida.\n§ 2º É proibida a permissão de uso do solo público em favor de partido político ou entidade que tenha por objetivo institucional promover convicção religiosa, filosófica ou política.\n§ 3º Padece de vício insanável a permissão de uso de solo público que:\nI - estabeleça prazo de vigência ou qualquer outro preceito que vise a, direta ou indiretamente, assegurar os benefícios do equilíbrio econômico-financeiro;\nII - preveja direito a indenização em favor do permissionário pela extinção da permissão de uso do solo público por iniciativa da Setec.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. O processo administrativo de outorga de permissão de uso do solo público observará o disposto nesta Lei Complementar.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. A Setec poderá proceder à transferência total ou parcial da permissão de uso do solo público, observado o interesse público e mediante o pagamento de preço público estabelecido em norma regulamentar.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. A permissão de uso do solo público poderá ser extinta mediante:\nI - revogação, por razões de conveniência e oportunidade;\nII - invalidação, por razões de juridicidade;\nIII - cassação, pela prática de ilícito, por parte do permissionário, que tenha pertinência direta ou indireta com o bem permitido;\nIV - extinção ou morte do permissionário, observadas as disposições dos §§ 1º, 2º e 3º deste artigo;\nV - inadimplência no pagamento dos preços públicos fixados pelo Município de Campinas.\n§ 1º Quando do falecimento do permissionário, o comércio poderá ser explorado pelo cônjuge ou pelos herdeiros do falecido, independentemente de transferência, devendo ser providenciada a devida anotação no cadastro da Setec no prazo de sessenta dias.\n§ 2º Caso não tenham interesse na exploração da atividade, o cônjuge ou os herdeiros do falecido poderão transferir a permissão a terceiros, obedecidas as disposições legais.\n§ 3º No caso de anotação ao cônjuge ou herdeiros e transferência a terceiros dos equipamentos removíveis que foram total ou parcialmente instalados e edificados em alvenaria, desde que anteriores à publicação desta Lei Complementar, serão preservados permanecerão no estado em que se encontram, e será mantida a respectiva permissão de uso do solo público.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "## CAPÍTULO IV AUTORIZAÇÃO DE USO DO SOLO PÚBLICO\nArt. 19. A autorização de uso do solo público será formalizada mediante ato administrativo, que deverá estabelecer:\nI - a identificação jurídica do autorizativo;\nII - a obrigatoriedade da comprovação de regularidade fiscal e de qualificação técnico-profissional para a exploração da atividade autorizada, se for o caso;\nIII - a identificação do solo autorizado, bem como a descrição das atividades permitidas;\nIV - a especificação dos deveres e responsabilidades do autorizado;\nV - a especificação das prerrogativas da Administração Pública.\n§ 1o As autorizações serão sempre concedidas a título precário, podendo a Setec, mediante motivação, extinguir, a qualquer tempo, a autorização.\n§ 2º Padece de vício insanável a autorização de uso do solo público que:\nI - estabeleça preceito que vise a, direta ou indiretamente, assegurar os benefícios do equilíbrio econômico-financeiro;\nII - preveja direito a indenização em favor do autorizado pela extinção da autorização de uso de bem público por iniciativa da Administração Pública municipal.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20. O processo administrativo de outorga de autorização de uso do solo público observará as disposições desta Lei Complementar.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21. Somente com autorização da Setec será admitida a transferência total ou parcial da autorização de uso do solo público, mediante o pagamento de preço público estabelecido em norma regulamentar.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "Art. 22. A autorização de uso do solo público poderá ser extinta mediante:\nI - revogação, por razões de conveniência e oportunidade;\nII - invalidação, por razões de juridicidade;\nIII - cassação, pela prática de ilícito, por parte do autorizado, que tenha pertinência direta ou indireta com o bem autorizado;\nIV - extinção ou morte do autorizativo;\nV - inadimplência no pagamento dos preços públicos fixados pelo Município de Campinas.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "## CAPÍTULO V DA FIXAÇÃO DO PREÇO PÚBLICO\nArt. 23. Os preços públicos pela utilização do uso do solo público serão fixados por e ato do chefe do Poder Executivo e serão devidos em decorrência da exploração de atividades em solo público.\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "Art. 24. Os preços públicos vigorarão pelo prazo de um ano, de janeiro a dezembro de cada exercício fiscal, e poderão ser revistos para recompor a correção monetária ou valor de mercado do bem.\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "Art. 25. Os concessionários e permissionários pagarão mensalmente o preço público devido, bem como outras despesas previstas em norma regulamentar, recolhendo mensalmente à Setec até o dia dez, ou o dia útil subsequente, de cada mês.\nParágrafo único. A mora no pagamento dos preços públicos implicará a correção monetária dos valores devidos, sem prejuízo de multa, no importe de 2% (dois por cento), e de juros de mora, de 12% (doze por cento) ao ano.\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "Art. 26. A inadimplência por três meses consecutivos e cinco alternados em cada exercício acarretará a extinção da permissão, garantindo-se o contraditório e a ampla defesa, bem como a inscrição em dívida ativa dos valores devidos.\nParágrafo único. A Setec poderá lacrar o equipamento instalado em solo público quando verificar, em seus registros contábeis, a mora de preços públicos e quando incidir a hipótese prevista no caput deste artigo.\n"
+      },
+      "art-0027": {
+       "label": "Art. 27",
+       "kind": "article",
+       "text": "Art. 27. Os valores arrecadados a título de outorga de concessão de área pública, bem como nas permissões em parques do Município, serão revertidos 8,5% (oito e meio por cento) ao Fundo Único de Fomento aos Parques Municipais, referente aos parques, praças e bosques administrados pela Secretaria Municipal de Serviços Públicos.\n"
+      },
+      "art-0028": {
+       "label": "Art. 28",
+       "kind": "article",
+       "text": "## CAPÍTULO VI DA UTILIZAÇÃO CLANDESTINA DO SOLO PÚBLICO\nArt. 28. Considera-se utilização clandestina do solo público toda e qualquer ocupação com fins comerciais, exploração de qualquer tipo de publicidade e utilização para eventos associativos e religiosos sem a devida autorização da Setec e de outros órgãos públicos municipais.\nParágrafo único. As alterações de pontos, mercadorias e horários regularmente autorizados pela Setec serão consideradas como comércio clandestino e se sujeitarão às penalidades desta Lei Complementar.\n"
+      },
+      "art-0029": {
+       "label": "Art. 29",
+       "kind": "article",
+       "text": "Art. 29. A utilização clandestina do solo público acarretará a apreensão das mercadorias comercializadas, a lacração e/ou apreensão do equipamento, a cessação imediata do evento ou a remoção da publicidade, com a aplicação de multa de 20% (vinte por cento) do valor de mercado da mercadoria, produto ou equipamento.\n§ 1º O valor de mercado da mercadoria ou produto apreendido poderá ser obtido mediante a média dos valores pesquisados junto aos comércios locais, de, pelo menos, dois estabelecimentos, ou mediante pesquisa em sítios eletrônicos.\n§ 2º Na reincidência, será aplicada multa de 50% (cinquenta por cento) do valor de mercado do produto.\n§ 3º Os custos com a apreensão e armazenamento das mercadorias e/ou equipamentos apreendidos serão reembolsados à Setec pelos infratores.\n§ 4º A cobrança das multas previstas neste capítulo não impede que a Setec cobre do infrator o preço público pela utilização do solo público de forma clandestina.\n"
+      },
+      "art-0030": {
+       "label": "Art. 30",
+       "kind": "article",
+       "text": "Art. 30. O interessado terá o prazo de quinze dias úteis para recuperar a mercadoria apreendida e/ou equipamento apreendido, sendo obrigatória a apresentação do auto de apreensão, e, na hipótese de mercadorias perecíveis, o prazo será de quatro horas, improrrogáveis, após a sua retenção.\n"
+      },
+      "art-0031": {
+       "label": "Art. 31",
+       "kind": "article",
+       "text": "Art. 31. Quanto às mercadorias e/ou equipamentos não reclamados, cabe à Setec a venda destes, para ressarcimento das despesas com o ato administrativo, e as perecíveis que ficarem impróprias para o consumo humano serão descartadas de forma adequada.\n"
+      },
+      "art-0032": {
+       "label": "Art. 32",
+       "kind": "article",
+       "text": "Art. 32. Os equipamentos utilizados na ocupação clandestina do solo público serão removidos e apreendidos pela Setec, e os interessados terão o mesmo prazo estabelecido no art. 30 desta Lei Complementar para a sua devolução, sendo fixadas as mesmas penalidades previstas no art. 29 desta Lei Complementar.\n"
+      },
+      "art-0033": {
+       "label": "Art. 33",
+       "kind": "article",
+       "text": "## CAPÍTULO VII DISPOSIÇÕES GERAIS E TRANSITÓRIAS\nArt. 33. As pessoas físicas e as pessoas jurídicas que estejam no uso de solo público deverão devolver, no prazo de seis meses, a área explorada ao Município, caso o ato ou contrato que tenha admitido a utilização privativa:\nI - tenha sido realizado sem o devido processo licitatório, nos casos em que este se impõe;\nII - não esteja mais em vigor; ou\nIII - tenha sido realizado sem prazo determinado, exceto quando se tratar de permissão ou autorização a título precário.\n§ 1º O beneficiário do ato ou contrato de que trata o caput deste artigo não tem direito à indenização pela retomada imediata do bem pela Setec, nem por benfeitorias de qualquer natureza realizadas no bem.\n§ 2º O órgão gestor do solo público de que trata o caput deste artigo deverá tomar as providências necessárias para a retomada imediata do bem, dentro do prazo de seis meses, contado da entrada em vigor desta Lei Complementar.\n§ 3º A Procuradoria Jurídica da Setec e a Procuradoria-Geral do Município, a depender da hipótese, deverão atuar na concretização da providência.\n"
+      },
+      "art-0034": {
+       "label": "Art. 34",
+       "kind": "article",
+       "text": "Art. 34. Os atos e contratos administrativos com prazo determinado que tenham viabilizado a utilização privativa do solo público sem a observância aos princípios da isonomia e da licitação ficam extintos no prazo de um ano, contado da data da entrada em vigor desta Lei Complementar, salvo decisão motivada em processo administrativo e comprovados o impacto socioeconômico e o interesse público.\n"
+      },
+      "art-0035": {
+       "label": "Art. 35",
+       "kind": "article",
+       "text": "Art. 35. Ficam revogadas as disposições em contrário, em especial a Lei nº 5.173, de 4 de dezembro de 1981.\n"
+      },
+      "art-0036": {
+       "label": "Art. 36",
+       "kind": "article",
+       "text": "Art. 36. Esta Lei Complementar entra em vigor na data de sua publicação.\nCampinas, 20 de dezembro de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 509, de 20 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2024-00507",
+   "short": "LC 507/2024",
+   "title": "Lei Complementar nº 507, de 18 de dezembro de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55876",
+   "first_law": "lc-2024-00507",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-19",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55876/lei_complementar_no_507_-_19-12-2024.pdf",
+     "sha256": "8064f8eb1cfdfdd81da871a2a8a78c196197c6382cca5991bcea0b08170bd568",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 507, DE 18 DE DEZEMBRO DE 2024 Acresce dispositivo à Lei Complementar nº 10, de 30 de junho de 2004, que \"cria e organiza o Instituto de Previdência Social do Município de Campinas - CAMPREV e dá outras providências\", desincorpora áreas de propriedade do Município da classe de bens públicos de uso comum do povo e de uso especial, transfere-as para a classe de bens dominicais, autoriza a transferência destas ao Fundo de Investimento Imobiliário do Instituto de Previdência do Município de Campinas - CAMPREV e dá outras providências.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica acrescido o art. 144-D à Lei Complementar nº 10, de 30 de junho de 2004, que passa a vigorar com a seguinte redação:\nArt. 1º Fica acrescido o art. 144-D à Lei Complementar nº 10, de 30 de junho de 2004, que passa a vigorar com a seguinte redação:\n\"Art. 144-D. Poderá o Poder Executivo proceder à transferência mencionada no\n§ 4º do art. 144-A desta Lei Complementar diretamente ao Fundo de Investimento Imobiliário constituído pelo CAMPREV, cedendo a totalidade das cotas ao referido instituto de previdência social.\n§ 1º Fica o CAMPREV autorizado a monetizar os ativos da forma que seja mais eficiente do ponto de vista da geração de recursos, podendo ser orientado por gestor especializado contratado para esta finalidade, de acordo com as normas específicas de gestão de fundos de investimento imobiliário.\n§ 2º Os recursos da alienação ou de quaisquer outras modalidades de monetização desses ativos imobiliários serão destinados ao Fundo Previdenciário administrado pelo CAMPREV, em total consonância com a inteligência do art. 44 da Lei Complementar Federal nº 101, de 4 de maio de 2000 - Lei de Responsabilidade Fiscal.\n§ 3º Aplicam-se as disposições deste artigo aos imóveis constantes do Anexo II desta Lei Complementar cuja formalização da transferência de titularidade não tenha sido registrada nas respectivas matrículas imobiliárias até a data de instituição do Fundo de Investimento Imobiliário do CAMPREV.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Ficam desafetados da classe de bens públicos de uso comum do povo e da classe de bens de uso especial e transferidos para a classe de bens dominicais os imóveis descritos no Anexo Único desta Lei Complementar.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Nos termos do parágrafo único do art. 144 combinado com o caput e o § 4º do art. 144-A da Lei Complementar nº 10, de 30 de junho de 2004, fica o Poder Executivo autorizado a proceder à transferência das áreas públicas previstas no art. 2º desta Lei Complementar ao Fundo de Investimento Imobiliário instituído pelo CAMPREV, com fulcro no art. 249 da Constituição Federal e no art. 6º da Lei Federal nº 9.717, de 27 de novembro de 1998.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Fica o CAMPREV obrigado a:\nI - arcar com todas as despesas, diretas e indiretas, decorrentes da transferência dos imóveis arrolados no Anexo Único desta Lei Complementar, entre elas as despesas de ordem tributária e aquelas relativas à lavratura de escritura pública e seu registro no cartório de registro de imóveis competente, providenciando, inclusive, caso necessário, a retificação do registro imobiliário e a abertura de matrícula individualizada;\nII - observar todas as normas previdenciárias, legais e regulamentares, assim como todas as normas contábeis e de responsabilidade fiscal relativas à capitalização de recursos para fins de manutenção do equilíbrio atuarial do regime previdenciário, com a finalidade de que a utilização dos ativos transferidos integre o conjunto de ações que buscam atender ao plano organizado no âmbito da Administração Pública Municipal, visando à constituição de reserva para adimplemento dos compromissos previdenciários de seu Regime Próprio de Previdência Social.\nParágrafo único. Todos os dados constantes no Anexo Único desta Lei Complementar servem de base para a elaboração da escritura pública de transferência, a ser lavrada em momento oportuno, assim como para as providências de registro perante o cartório de registro de imóveis competente.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei Complementar entra em vigor na data de sua publicação.\nANEXO ÚNICO - RELAÇÃO DE IMÓVEIS 1. SEI EMDEC.2021.00002883-25 - Código cartográfico 3244.21.57.0635 Parte do equipamento público comunitário - EPC 1, Quarteirão 9633, com as seguintes medidas, confrontações e área: Partindo pelo ponto A (coordenadas X=292753,9 e Y=7475879,2) segue por 126,11m até o ponto B (coordenadas X=292878,7 e Y=7475853,1), deflete à direita por 20,62m em curva de raio de 30,00m até o ponto C (coordenadas X=292895,8 e Y=7475842,3), pelo alinhamento da Estrada Municipal de Tanquinho (CAM 22); deflete à direita por 5,29m até o ponto D (coordenadas X=292890,7 e Y=7475841,0), deflete à direita por 16,71m em curva de raio de 25,00m até o ponto E (coordenadas X=292876,4 e Y=7475849,4), segue por 13,94m até o ponto F (coordenadas X=292862,8 Y=7475852,0), deflete à esquerda por 7,67m até o ponto G (coordenadas X=292861,0 e Y=7475844,5), deflete à esquerda por 27,23m até o ponto H (coordenadas X=292868,0 Y=7475818,2), deflete à direita por 6,00m até o ponto I (coordenadas X=292863,8 Y=7475817,4), deflete à esquerda por 29,12m até o ponto J (coordenadas X=292869,3 e Y=7475788,8), deflete à direita por 60,21m até o ponto K (coordenadas X=292810,6 e Y=7475775,1), deflete à esquerda por 6,00m até o ponto L (coordenadas X=292812,5 e Y=7475769,4), deflete à direita por 20,00m até o ponto M (coordenadas X=292812,5 e Y=7475749,4), deflete à direita por 60,00m até o ponto N (coordenadas X=292754,3 e Y=7475734,9), deflete à direita por 20,00m até o ponto O (coordenadas X=292754,1 e Y=7475754,9), segue por 13,27m até o ponto P (coordenadas X=292754,2 e Y=7475768,2), tudo confrontando com o Remanescente do EPC 1; segue por 111,02m até o ponto A (coordenadas X=292753,9 e Y=7475879,2), confrontando com a Área destacada do EPC 1 a ser utilizada pela Secretaria Municipal de Saúde, atingindo o ponto inicial, fechando o perímetro e encerrando a área de 11.963,93m²;\n2. SEI EMDEC.2021.00002887-59 - Código Cartográfico 3362.63.12.0001 Área Institucional 1 - equipamento público comunitário - EPC do loteamento Alphaville Dom Pedro 2, na cidade de Campinas, 1ª Circunscrição Imobiliária, com início no ponto em que a Rua Guilherme Baréa confronta com o Sistema de Lazer 1; segue pelo alinhamento da Rua Guilherme Baréa em curva à direita com raio de 392,50m por 26,44m; segue em linha reta por 86,14m; segue em curva à esquerda com raio de 97,50m por 27,47m; segue na confluência da Rua Guilherme Baréa com a Rua Jarbas Camara Mattos em curva à direita com raio de 9,00m por 13,14m; segue pelo alinhamento da Rua Jarbas Camara Mattos em curva à direita com raio de 258,00 por 8,16m; segue em curva à esquerda com raio de 13,50m por 14,81m; segue em curva à direita com raio de 9,00m por 10,56m; segue em curva à direita com raio de 271,00m por 20,38m; segue em curva à direita com raio de 9,00m por 16,40m; segue pelo alinhamento da Rua José Peressinoto em curva à esquerda com raio de 611,00m por 150,34m; segue em curva à direita com raio de 29,00m por 8,10m; segue em linha reta por 6,05m; deflete à direita e segue confrontando com o Sistema de Lazer 1 por 65,92m, até o ponto de início desta descrição, encerrando a área de 9.743,13m², bem esse que é objeto da Matrícula 149.907 do 1º CRI;\n3. SEI EMDEC.2021.00002888-30 - Código cartográfico 3264.14.21.0617 Área institucional com 7.140,64m², destacada do Lote 20-A do Quarteirão 30.014 do Cadastro Municipal, resultante da subdivisão da primitiva Gleba 20A (antigo Remanescente 1), que, por sua vez, é originária da subdivisão da Gleba 20A, integrando terras do Quinhão I, da Gleba II da Fazenda São Quirino, objeto da Matrícula 95.725, na cidade de Campinas e 1ª Circunscrição Imobiliária, com as seguintes medidas e confrontações: 93,18m confrontando com a Rua Engenheiro José Francisco Bento Homem de Mello; 74,66m confrontando com o Lote 20A-1 e com parte do Lote 20A2; 78,95m deflete à direita 88,87m onde confronta com o remanescente do Lote 20-A, bem esse que é objeto da Matrícula 122.611 do 1º CRI;\n4. SEI EMDEC.2021.00002889-11 - Código cartográfico 3261.34.68.0001 Equipamento público comunitário - EPC, Quarteirão 10.315, do loteamento Residencial Parque dos Resedás, com as seguintes medidas, confrontações e área: partindo do ponto A, ponto comum da área do EPC, do Sistema de Lazer 1 e do Quarteirão 10.315, segue por 26,45m, confrontando com o Sistema de Lazer 1; deflete à direita por 34,24m em curva de raio de 51,10m, pelo alinhamento da Rua do Tiziu (antiga Rua 01); deflete à direita por 42,75m em curva de raio de 51,10m, segue por 3,77m, pelo alinhamento da Avenida Parque dos Resedás; deflete à direita por 67,79m, confrontando com a Gleba 33, Quarteirão 30.013, atingindo o ponto inicial, fechando o perímetro e encerrando a área de 1.648,07m²;\n5. SEI EMDEC.2021.00002895-69 - Código Cartográfico 3452.53.21.0001 Área Institucional 04 - integrante de equipamento público comunitário - EPC, localizada no loteamento denominado Residencial Swiss Park, na cidade de Campinas, assim descrita e caracterizada: medindo 104,03m, mais 81,16m, mais 32,29m, mais 3,05m, mais 15,76m, mais 25,93m, todas medidas pelo alinhamento da Estrada Velha Campinas - Indaiatuba (SP-73); de um lado, mede 236,63m confrontando com a faixa de servidão da Petrobras; de outro lado, mede 123,47m, confrontando com o terreno do espólio de Valentim Manoel Postal, encerrando a área de 15.025,78m², bem esse que é objeto da Matrícula 215.813 do 3º CRI;\n6. SEI EMDEC.2021.00004124-33 - Código Cartográfico 3244.31.26.0518 Área Institucional 01 - equipamento público comunitário - EPC, Quarteirão 7995, do loteamento Parque dos Alecrins, que apresenta as seguintes medidas, confrontações e área: partindo do ponto A (coordenadas X=293760,7 e Y=7475674,5), segue por 116,47m até o ponto B (coordenadas X=293831,9 e Y=7475767,0); deflete à direita por 15,73m em curva de raio de 9,00m até o ponto C (coordenadas X=293845,7 e Y=7475767,6); segue por 48,55m até o ponto D (coordenadas X=293873,5 e Y=7475736,8), pelo alinhamento da Rua Sidnei Alves Russo (antiga Rua 03); deflete à direita por 12,37m em curva de raio de 9,00m até o ponto E (coordenadas X=293874,3 e Y=7475725,7), na concordância da Rua Sidnei Alves Russo (antiga Rua 03) com a Rua Lucio Peigo (antiga Rua 06); segue por 41,27m até o ponto F (coordenadas X=293847,2 e Y=7475686,0), pelo alinhamento da Rua Lucio Peigo (antiga Rua 06); deflete à direita por 55,47m até o ponto G (coordenadas X=293804,5 e Y=7475662,7), confrontando com o Lote 11 da Quadra O do Parque dos Pomares; deflete à direita por 45,22m até o ponto A (coordenadas X=293760,7 e Y=7475674,5), confrontando com os lotes 12 e 10 da Quadra O do Parque dos Pomares, atingindo o ponto inicial, fechando o perímetro e encerrando a área de 6.612,80m²;\n7. SEI EMDEC.2021.00004125-14 - Código cartográfico 3244.31.98.4069 Área Institucional 2 - equipamento público comunitário - EPC, Quarteirão 8009, do loteamento Parque dos Alecrins, que apresenta as seguintes medidas, confrontações e área: partindo do ponto A (coordenadas X=294182,3 e Y=7475819,1), segue por 10,28m até o ponto B (coordenadas X=294188,3 e Y=7475813,3), deflete à esquerda por 20,88m até o ponto C (coordenadas X=294212,5 e Y=7475813,8), pelo alinhamento da Rua Antônio Ramos (antiga Rua 27) e confrontando parcialmente com o Sistema de Lazer 14; deflete à direita por 85,00m até o ponto D (coordenadas X=294216,9 e Y=7475730,0), confrontando com os lotes 02 a 08 da Quadra U do loteamento Parque dos Alecrins; deflete à direita por 95,09m até o ponto E (coordenadas X=294184,0 e Y=7475640,8), confrontando com os lotes 09 e 12 da Quadra U do loteamento Parque dos Alecrins, com a Rua Ida Braum Steinberg (antiga Rua 18) e com o Lote 04 da Quadra Y do loteamento Parque dos Alecrins; deflete à direita por 40,29m até o ponto F (coordenadas X=294143,8 e Y=7475638,7), confrontando com os lotes 05, 06 e 07 da Quadra Y do loteamento Parque dos Alecrins; deflete à direita por 184,50m até o ponto A (coordenadas X=294182,3 e Y=7475819,1), confrontando com o loteamento Parque dos Pomares, atingindo o ponto inicial, fechando o perímetro e encerrando a área de 7.778,85m²;\n8. SEI EMDEC.2021.00004126-03 - Código Cartográfico 4152.13.63.0641 Área Institucional 1 do loteamento Residencial Entre Verdes, localizado no distrito de Sousas, neste município, Comarca de Campinas - SP, 4ª Circunscrição Imobiliária, com a seguinte descrição: de formato irregular, com frente para a Rua 3, para a Avenida 1 (lado B), caracterizada pelas seguintes medidas e confrontações: inicia-se no ponto situado no alinhamento predial da Rua 3 junto à linha divisória do Sistema de Lazer 48; deste ponto, com frente para a Rua 3, segue nos seguintes segmentos: 5,08m, daí segue por 53,83m em curva à direita de raio de 304,00m (AC 10°08'45\"), daí segue por 182,67m , daí segue por 422,25m em curva à direita de raio de 400,00m (AC 60°29'00\"); daí para a Avenida 1 (lado B) segue nos seguintes segmentos: 11,95m em curva à esquerda de raio de 35,50m (AC 19°17\"03\"); daí segue por 69,86m em curva à direita de raio de 60,00m (AC 66°42'42\"); daí segue por 310,93m em curva à direita de raio de 375,00m (AC 47°30'22\"); daí segue por mais 100,70m , atingindo o marco 37-7; daí deflete à direita, confrontando com a estrada que liga Campinas a Pedreira, com o azimute de 251°01'28\" e a distância de 78,52m, até o marco 37-8; desse marco segue com o azimute de 248°07'32\" e a distância de 46,92m até o marco 37-9; desse marco segue com o azimute de 240°03'53\" e a distância de 41,37m até o marco 42D; desse marco deflete à esquerda e, atravessando a estrada, segue com o azimute de 193°42'51\" e a distância 29,83m até o marco 42C-1, na divisa da propriedade denominada Sítio Jaberave, de propriedade de Brasilinvest - Empreendimentos e Participações S/A, de Matrícula 103.850 do 2º CRI e Incra 623.024.003.648-8;\ndesse marco segue com o azimute de 193°42'51\" e a distância de 165,76m até o marco 42-C; desse marco segue com o azimute de 130°09'06\" e a distância de 520,00m até o marco 42-B; daí, pelo mesmo alinhamento, confrontando com o Sistema de Lazer 48, segue por 6,47m e atinge o ponto de início dessa descrição, encerrando a área de 96.058,79m², bem esse que é objeto da Matrícula 26.453 do 4º CRI;\n9. SEI EMDEC.2021.00004129-48 - Código Cartográfico 3264.24.94.0001 Área Institucional 1 - equipamento público comunitário - EPC do loteamento Residencial Jatibela, na cidade de Campinas e 1ª Circunscrição Imobiliária, com início no ponto A, na divisa com o loteamento Residencial Vista Campinas, medindo 109,64m pelo alinhamento da Rua Regina Aparecida Cita Marques (antiga Rua 6), deflete à direita por 13,29m em curva de raio de 12,00m na concordância com a Rua Monsenhor Valdemiro Caran (antiga Rua 3 circular);\ndeflete à esquerda por 8,19m em curva de raio de 35,00m pelo alinhamento da Rua Monsenhor Valdemiro Caran; deflete à direita por 13,72m em curva de raio de 12,00m na concordância com a Rua Padre Pedro João Tomazini (antiga Rua 7); segue por 8,05m; deflete à direita por 94,19m em curva de raio de 485,00m; deflete à direita por 5,63m pelo alinhamento da Rua Padre Pedro João Tomazini; deflete à direita por 53,87m, confrontando com o Sistema de Lazer 2 do Residencial Vista Campinas; segue por 14,03m, confrontando com a Rua 7 do Residencial Vista Campinas; segue por 43,51m, confrontando com a Rua 10 do Residencial Vista Campinas; segue por 22,35m, confrontando com o Lote 1 da Quadra F do loteamento Residencial Vista Campinas; segue por 4,55m, confrontando com o Sistema de Lazer 6 do loteamento Residencial Vista Campinas até o ponto de início desta descrição, encerrando a área de 8.361,12m², bem esse que é objeto da Matrícula 149.910 do 1º CRI;\n10. SEI EMDEC.2021.00004133-24 - Código cartográfico 3421.54.17.0165 Sistema de Recreio - Praça 1 do Jardim Planalto, que apresenta as seguintes medidas, confrontações e área: partindo do ponto A (coordenadas X=290006,3 e Y=7466922,8), segue por 20,35m até o ponto B (coordenadas X=290010,8 e Y=7466942,7), segue por 4,00m até o ponto C (coordenadas X=290011,6 e Y=7466946,6), deflete à direita por 97,62m até o ponto D (coordenadas X=290049,6 e Y=7467036,6), deflete à direita por 6,15m até o ponto E (coordenadas X=290052,5 e Y=7467042,0), deflete à direita por 70,50m até o ponto F (coordenadas X=290093,0 e Y=7467099,7), tudo pelo alinhamento da Avenida José de Souza Campos; deflete à direita por 5,34m em curva de raio 3,60m até o ponto G (coordenadas X=290097,8 e Y=7467100,4), na concordância da Avenida José de Souza Campos com a Rua Dr. José Ferreira de Camargo (antiga Rua 24); segue por 32,43m até o ponto H (coordenadas X=290123,4 e Y=7467080,5), deflete à direita por 61,81m até o ponto I (coordenadas X=290167,6 e Y=7467037,2), pelo alinhamento da Rua Dr. José Ferreira de Camargo (antiga Rua 24); deflete à direita por 9,21m em curva de raio de 18,00m até o ponto J (coordenadas X=290172,2 e Y=7467029,3), deflete à direita por 21,91m em curva de raio de 55,00m até o ponto K (coordenadas X=290173,3 e Y=7467007,6), deflete à direita por 11,60m em curva de raio de 42,00m até o ponto L (coordenadas X=290169,2 e Y=7466996,8), na concordância da Rua Dr. José Ferreira de Camargo (antiga Rua 24) com a Rua Nuporanga (antiga Rua 02); segue por 30,82m até o ponto M (coordenadas X=290152,5 e Y=7466970,9), deflete à direita por 13,80m em curva de raio de 40,00m até o ponto N (coordenadas X=290142,9 e Y=7466961,1), deflete à direita por 7,75m em curva de raio de 15,00m até o ponto O (coordenadas X=290135,6 e Y=7466958,6), segue por 17,40m até o ponto P (coordenadas X=290118,2 e Y=7466959,0), deflete à esquerda por 7,86m em curva de raio de 20,00m até o ponto Q (coordenadas X=290110,7 e Y=7466957,1), deflete à esquerda por 58,30m em curva de raio de 87,00m, até o ponto R (coordenadas X=290069,2 e Y=7466917,6), tudo pelo alinhamento da Rua Nuporanga (antiga Rua 02); deflete à direita por 30,48m até o ponto S (coordenadas X=290040,5 e Y=7466927,9), confrontando com o Lote 20 da Quadra B; deflete à direita por 2,60m até o ponto T (coordenadas X=290041,5 e Y=7466930,4), deflete à esquerda por 19,78m até o ponto U (coordenadas X=290023,1 e Y=7466937,8), deflete à esquerda por 22,46m até o ponto A (coordenadas X=290006,3 e Y=7466922,8), confrontando nos seguimentos até os pontos T, U e A com o Lote 9 da Quadra B, atingindo o ponto inicial, fechando o perímetro e encerrando a área de 16.782,91m²;\n11. SEI EMDEC.2021.00002885-97 - Código Cartográfico 3262.54.15.2262 Área Institucional - equipamento público comunitário - EPC, Quarteirão 16891, do loteamento Alphaville Dom Pedro 3, que apresenta as seguintes medidas, confrontações e área: partindo do ponto A (coordenadas X=293337,2 e Y=7471589,8), segue por 85,14m até o ponto B (coordenadas X=293366,8 e Y=7471669,5); deflete à direita por 164,37m até o ponto C (coordenadas X=293514,9 e Y=7471598,3), confrontando com o Sistema de Lazer 4; deflete à direita por 8,38m em curva de raio de 23,50m até o ponto D (coordenadas X=293510,9 e Y=7471591,0); deflete à direita por 7,76m em curva de raio de 9,50m até o ponto E (coordenadas X=293505,9 e Y=7471585,4); deflete à esquerda por 17,58m em curva de raio de 57,00m até o ponto F (coordenadas X=293491,3 e Y=7471575,7); segue por 17,26m até o ponto G (coordenadas X=293478,5 e Y=7471564,0), pelo alinhamento da Rua 01; deflete à direita por 37,19m até o ponto H (coordenadas X=293441,8 e Y=7471569,5); deflete à direita por 53,13m até o ponto I (coordenadas X=293389,6 e Y=7471579,3);\ndeflete à esquerda por 20,61m até o ponto J (coordenadas X=293369,3 e Y=7471582,9); deflete à direita por 32,83m até o ponto A (coordenadas X=293337,2 e Y=7471589,8) confrontando com a Área Institucional (equipamento público comunitário - EPC), Quarteirão 10826, do loteamento Alphaville Dom Pedro, atingindo o ponto inicial, fechando o perímetro e encerrando a área de 10.029,41m²;\n12. SEI EMDEC.2021.00002890-54 - Código Cartográfico 3261.32.97.1409 Área Institucional 1 - equipamento público comunitário - EPC, Quarteirão 16105, do loteamento Residencial Vila dos Plátanos, que apresenta as seguintes medidas, confrontações e área: partindo do ponto A, ponto comum entre essa área, o Sistema de Lazer 02 e a Rua Roberto Abdalla, segue por 4,00m, confrontando com o Sistema de Lazer 02; segue por 11,26m, confrontando com o Lote 37;\nsegue por 28,20m, confrontando com o Lote 36, segue por 20,54, confrontando com o Lote 35; deflete à direita por 25,57m, deflete à esquerda por 16,00m, deflete à esquerda por 28,37m, deflete à direita por 15,54m, deflete à direita por 6,02m, deflete à direita por 31,94m, deflete à direita por 13,41m, tudo confrontando com o Sistema de Lazer 03; segue por 76,49m, pelo alinhamento da Rua Roberto Abdalla (antiga Rua 01), atingindo o ponto inicial, fechando o perímetro e encerrando a área de 3.972,64m²;\n13. SEI EMDEC.2021.00002891-35 - Código cartográfico 3262.21.05.0001 Área Institucional 01 - equipamento público comunitário - EPC, Quarteirão 16082, do loteamento Mont Blanc Residence, que apresenta as seguintes medidas, confrontações e área: partindo do ponto A, ponto comum entre essa Área Institucional 1, a Área Verde 1 do loteamento Mont Blanc Residence e a Rua 17 do loteamento Residencial Arborais, segue por 72,87m, deflete à esquerda por 2,41m, pelo alinhamento da Rua 17 do loteamento Residencial Arborais;\ndeflete à direita por 18,13m, pelo alinhamento da Avenida Dr. Roberto Cerqueira de Oliveira Rosa (antiga Avenida 03) do loteamento Residencial Arborais; deflete à direita por 96,62m em curva de raio de 224,00m, pelo alinhamento da Rua José Roberto Folegatti (antiga Rua 16) do loteamento Mont Blanc Residence; deflete à direita por 45,50m, confrontando com o Sistema de Lazer 2 do loteamento Mont Blanc Residence; deflete à direita por 5,73m, deflete à esquerda por 3,40m, deflete à esquerda por 14,04m, deflete à direita por 12,63m, deflete à direita por 19,55m, deflete à direita por 6,42m, deflete à esquerda por 7,18m, deflete à esquerda por 5,01m, deflete à esquerda por 8,50m, deflete à esquerda por 15,95m, deflete à esquerda por 9,25m, deflete à esquerda por 7,06m, deflete à esquerda por 6,59m, deflete à esquerda por 7,74m, deflete à direita por 30,68m, deflete à direita por 7,23m, deflete à direita por 3,00m, deflete à direita por 33,15m, tudo confrontando com a Área Verde 1 do loteamento Mont Blanc Residence, atingindo o ponto inicial, fechando o perímetro e encerrando a área de 9.501,45m²;\n14. SEI EMDEC.2021.00002892-16 - Código Cartográfico 3262.21.05.1554 Área Institucional 02, Quarteirão 16082, do Loteamento Mont Blanc Residence, que apresenta as seguintes medidas, confrontações e área: partindo do ponto A (coordenadas X=292842,3 e Y=7472954,0), segue por 103,89m até o ponto B (coordenadas X=292933,6 e Y=7473003,7), confrontando com a Área Verde 1;\ndeflete à direita por 75,18m até o ponto C (coordenadas X=292969,5 e Y=7472937,7); deflete à direita por 20,84m em curva de raio de 9,00m até o ponto D (coordenadas X=292959,4 e Y=7472924,6), pelo alinhamento da Rua Escritora Zélia Gattai (antiga Rua 14); deflete à direita por 120,73m até o ponto A, confrontando com a Gleba 54, Quarteirão 30014, atingindo o ponto inicial, fechando o perímetro e encerrando a área de 4.880,72m²;\n15. SEI EMDEC.2021.00004130-81 - Código Cartográfico 4313.12.07.0434 Equipamento público comunitário - EPC do Quarteirão 137, queapresenta as seguintes medidas, confrontações e área: partindo do ponto A (coordenadas X=295359,51 e Y=7466428,85), segue em reta por 44,77m até o ponto B, confrontando com o Lote 1G; do ponto B (coordenadas X=295403,49 e Y=7466420,46) deflete à direita por 22,69m em arco de raio de 67,00m até o ponto C, no alinhamento da Rua do Cardeal (antiga Rua 3); do ponto C (coordenadas X=295422,96 e Y=7466432,28), segue por 12,82m em arco de raio de 66,00m até o ponto D, no alinhamento da Rua do Cardeal (antiga Rua 3); do ponto D (coordenadas X=295434,86 e Y=7466438,51), deflete à direita em reta por 74,93m até o ponto E, confrontando a Praça José Vicente Patrocínio de Almeida (Área Verde - Sistema de Lazer 5); do ponto E (coordenadas X=295450,86 e Y=7466511,71), deflete à direita em reta por 54,81m até o ponto F, confrontando com o Equipamento Público Urbano 2; do ponto F (coordenadas X=295401,83 e Y=7466536,21), deflete à direita por 14,42m em arco de raio de 65,00m até o ponto G, no alinhamento da Rua da Gralha-Azul (antiga Rua 2); do ponto G (coordenadas X=295390,01 e Y=7466527,81) segue em reta por 15,14m até o ponto H, no alinhamento da Rua da Gralha-Azul (antiga Rua 2); do ponto H (coordenadas X=295377,15 e Y=7466520,08), deflete à direita em reta por 92,92m até o ponto A, atingindo o ponto inicial, fechando o perímetro e encerrando a área de 7.280,79m².\nCampinas, 18 de dezembro de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 507, de 18 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}

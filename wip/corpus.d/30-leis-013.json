@@ -1,0 +1,1481 @@
+{
+ "country": {
+  "code": "BR-SP-CAMPINAS",
+  "name": "Campinas",
+  "slug": "brazil-campinas-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Campinas (SAPL)",
+   "email": "sapl@campinas.sp.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Campinas, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.campinas.sp.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Campinas, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.campinas.sp.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Campinas, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.campinas.sp.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "30 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2024-16535": {
+   "label": "Lei nº 16.535, de 28 de março de 2024",
+   "title": "ALTERA DISPOSITIVO DA LEI Nº 15.449, DE 28 DE JUNHO DE 2017 - ESTATUTO DE PROTEÇÃO, DEFESA E CONTROLE DAS POPULAÇÕES DE ANIMAIS DOMÉSTICOS DO MUNICÍPIO DE CAMPINAS, PARA AUTORIZAR A IMPLANTAÇÃO DE ÁREAS PÚBLICAS DESTINADAS À SOCIALIZAÇÃO ANIMAL.",
+   "kind": "law",
+   "enacted": "2024-03-28",
+   "published": null,
+   "url": "https://sapl.campinas.sp.leg.br/norma/54563",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16534": {
+   "label": "Lei nº 16.534, de 28 de março de 2024",
+   "title": "ACRESCENTA INCISO V E PARÁGRAFO ÚNICO AO ART. 2º DA LEI Nº 13.543, DE 23 DE MARÇO DE 2009, QUE \"DISPÕE SOBRE OS CRITÉRIOS PARA DENOMINAÇÃO DE VIAS, PRÓPRIOS E LOGRADOUROS PÚBLICOS DO MUNICÍPIO DE CAMPINAS E DÁ OUTRAS PROVIDÊNCIAS\".",
+   "kind": "law",
+   "enacted": "2024-03-28",
+   "published": "2024-04-01",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54562",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16532": {
+   "label": "Lei nº 16.532, de 22 de março de 2024",
+   "title": "DENOMINA ELEVADO PROFESSORA VERCI GANDOLFI GRECO UM VIADUTO DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2024-03-22",
+   "published": "2024-03-25",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54540",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16531": {
+   "label": "Lei nº 16.531, de 22 de março de 2024",
+   "title": "DENOMINA RUA DOMINGOS RÍMOLI JÚNIOR UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2024-03-22",
+   "published": "2024-03-25",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54539",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16530": {
+   "label": "Lei nº 16.530, de 22 de março de 2024",
+   "title": "DENOMINA CENTRO DE SAÚDE CLAUDIA ODETE MARIA MARSAL CINTRA UM CENTRO DE SAÚDE DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2024-03-22",
+   "published": "2024-03-25",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54538",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16529": {
+   "label": "Lei nº 16.529, de 21 de março de 2024",
+   "title": "ALTERA A LEI Nº 10.255, DE 27 DE SETEMBRO DE 1999, QUE DENOMINA PRAÇAS PÚBLICAS, PARA REDENOMINAR COMO PRAÇA RODOLFO CESQUIN UMA PRAÇA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2024-03-21",
+   "published": "2024-03-22",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54531",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16528": {
+   "label": "Lei nº 16.528, de 19 de março de 2024",
+   "title": "DENOMINA RUA MARIO DUCATI UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2024-03-19",
+   "published": "2024-03-20",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54520",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16527": {
+   "label": "Lei nº 16.527, de 19 de março de 2024",
+   "title": "DENOMINA AVENIDA DR. MAURICIO PAES LEME HENRY UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2024-03-19",
+   "published": "2024-03-20",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54519",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2024-00458": {
+   "label": "Lei Complementar nº 458, de 19 de março de 2024",
+   "title": "ALTERA O ART. 2º DA LEI Nº 11.223, DE 14 DE MAIO DE 2002, QUE \"DESINCORPORA DA CLASSE DE BENS DE USO COMUM DO POVO AS ÁREAS PÚBLICAS QUE ESPECIFICA, TRANSFERE PARA A DE BENS DOMINICAIS, AUTORIZA O MUNICÍPIO DE CAMPINAS A DOAR IMÓVEL PARA O GOVERNO DO ESTADO DE SÃO PAULO, VISANDO A CONSTRUÇÃO DO CENTRO DE INTEGRAÇÃO DA CIDADANIA - CIC\".",
+   "kind": "law",
+   "enacted": "2024-03-19",
+   "published": "2024-03-20",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54517",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16526": {
+   "label": "Lei nº 16.526, de 8 de março de 2024",
+   "title": "INSTITUI O DIA 16 DE MARÇO COMO O DIA MUNICIPAL DE CONSCIENTIZAÇÃO SOBRE A EMERGÊNCIA CLIMÁTICA.",
+   "kind": "law",
+   "enacted": "2024-03-08",
+   "published": "2024-03-11",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54462",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16525": {
+   "label": "Lei nº 16.525, de 8 de março de 2024",
+   "title": "DENOMINA PRAÇA SABINO ALVES DE SOUZA UMA PRAÇA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2024-03-08",
+   "published": "2024-03-11",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54461",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16524": {
+   "label": "Lei nº 16.524, de 8 de março de 2024",
+   "title": "INSTITUI O DIA MUNICIPAL DO BARBEIRO, A SER COMEMORADO ANUALMENTE NO DIA 18 DE JANEIRO.",
+   "kind": "law",
+   "enacted": "2024-03-08",
+   "published": "2024-03-11",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54460",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16523": {
+   "label": "Lei nº 16.523, de 8 de março de 2024",
+   "title": "DENOMINA AVENIDA HIPÓLITO DE CASTRO JUNIOR UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2024-03-08",
+   "published": "2024-03-11",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54459",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16521": {
+   "label": "Lei nº 16.521, de 5 de março de 2024",
+   "title": "DECLARA \"CIDADES IRMÃS\" AS CIDADES DE MBANDJOCK - CAMARÕES E CAMPINAS - BRASIL.",
+   "kind": "law",
+   "enacted": "2024-03-05",
+   "published": "2024-03-06",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54444",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16520": {
+   "label": "Lei nº 16.520, de 5 de março de 2024",
+   "title": "DENOMINA PRAÇA ALAN BOSCO RAMALHO UMA PRAÇA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2024-03-05",
+   "published": "2024-03-06",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54443",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16519": {
+   "label": "Lei nº 16.519, de 5 de março de 2024",
+   "title": "DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL O NÚCLEO IGUALDADE SOCIAL - PREVENÇÃO E APOIO A PESSOAS COM CÂNCER.",
+   "kind": "law",
+   "enacted": "2024-03-05",
+   "published": "2024-03-06",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54442",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2024-00450": {
+   "label": "Lei Complementar nº 450, de 27 de fevereiro de 2024",
+   "title": "DISPÕE SOBRE A CRIAÇÃO DE CARGOS PÚBLICOS DE PROVIMENTO EFETIVO DE AUDITOR DE CONTROLE INTERNO NA PREFEITURA MUNICIPAL DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2024-02-27",
+   "published": "2024-02-28",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54411",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2024-00449": {
+   "label": "Lei Complementar nº 449, de 27 de fevereiro de 2024",
+   "title": "DISPÕE SOBRE A CRIAÇÃO DE CARGOS PÚBLICOS DE PROVIMENTO EFETIVO DE AGENTE ADMINISTRATIVO NA PREFEITURA MUNICIPAL DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2024-02-27",
+   "published": "2024-02-28",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54410",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-16518": {
+   "label": "Lei nº 16.518, de 28 de dezembro de 2023",
+   "title": "DENOMINA RUA VANESSA SMITH TOGNOLO UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2023-12-28",
+   "published": "2023-12-29",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54272",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-16517": {
+   "label": "Lei nº 16.517, de 28 de dezembro de 2023",
+   "title": "DENOMINA PRAÇA JUREMA APARECIDA MOURA VACCARELLI UMA PRAÇA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2023-12-28",
+   "published": "2023-12-29",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54271",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-16516": {
+   "label": "Lei nº 16.516, de 28 de dezembro de 2023",
+   "title": "DENOMINA RUA PROFESSOR LUIZ ANTONIO DANIEL VIAS PÚBLICAS DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2023-12-28",
+   "published": "2023-12-29",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54260",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-16515": {
+   "label": "Lei nº 16.515, de 28 de dezembro de 2023",
+   "title": "DENOMINA PRAÇA GENOR BITTAR UMA PRAÇA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2023-12-28",
+   "published": "2023-12-29",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54259",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-16514": {
+   "label": "Lei nº 16.514, de 28 de dezembro de 2023",
+   "title": "DENOMINA PRAÇA RUBENS LEME UMA PRAÇA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2023-12-28",
+   "published": "2023-12-29",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54258",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-16513": {
+   "label": "Lei nº 16.513, de 28 de dezembro de 2023",
+   "title": "DENOMINA RUA CLEONICE MARIA BRAGA SAIA UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2023-12-28",
+   "published": "2023-12-29",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54256",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-16512": {
+   "label": "Lei nº 16.512, de 28 de dezembro de 2023",
+   "title": "DENOMINA PRAÇA PAULO ROBERTO AMORIM UMA PRAÇA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2023-12-28",
+   "published": "2023-12-29",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54257",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-16511": {
+   "label": "Lei nº 16.511, de 28 de dezembro de 2023",
+   "title": "DENOMINA PRAÇA HERCULANO DOMICIANO NETO UMA PRAÇA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2023-12-28",
+   "published": "2023-12-29",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54254",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-16510": {
+   "label": "Lei nº 16.510, de 28 de dezembro de 2023",
+   "title": "DENOMINA RUA AVELINO NAVI UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2023-12-28",
+   "published": "2023-12-29",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54253",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-16508": {
+   "label": "Lei nº 16.508, de 28 de dezembro de 2023",
+   "title": "DENOMINA PRAÇA MARIA ANTÔNIA APARECIDA DA SILVA UM SISTEMA DE LAZER DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2023-12-28",
+   "published": "2023-12-29",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54219",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-16507": {
+   "label": "Lei nº 16.507, de 28 de dezembro de 2023",
+   "title": "ALTERA O ART. 1º DA LEI Nº 16.415, DE 22 DE JUNHO DE 2023, QUE \"DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL A ASSOCIAÇÃO DE PROTEÇÃO ANIMAL DE CAMPINAS OPERACÃO RESGATE\".",
+   "kind": "law",
+   "enacted": "2023-12-28",
+   "published": "2023-12-29",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54218",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2023-00444": {
+   "label": "Lei Complementar nº 444, de 28 de dezembro de 2023",
+   "title": "DISPÕE SOBRE A CRIAÇÃO E A EXTINÇÃO DE CARGOS DA AUTARQUIA PÚBLICA MUNICIPAL REDE MUNICIPAL DR. MÁRIO GATTI DE URGÊNCIA, EMERGÊNCIA E HOSPITALAR, E SOBRE A REMUNERAÇÃO DE ALGUNS DE SEUS CARGOS.",
+   "kind": "law",
+   "enacted": "2023-12-28",
+   "published": "2023-12-29",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55628",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2024-16535",
+   "short": "Lei 16535/2024",
+   "title": "Lei nº 16.535, de 28 de março de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54563",
+   "first_law": "lei-2024-16535",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-28",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/54563/lei__no_16.535_-_28-03-2024.pdf",
+     "sha256": "ac40ce084cc0c8ac3728918686216110a7f3daa06f53aa949e1df2dd1c74e767",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.535, DE 28 DE MARÇO DE 2024 Altera dispositivo da Lei nº 15.449, de 28 de junho de 2017 - Estatuto de Proteção, Defesa e Controle das Populações de Animais Domésticos do Município de Campinas, para autorizar a implantação de áreas públicas destinadas à socialização animal.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica alterado o § 3º do art. 24 da Lei nº 15.449, de 28 de junho de 2017, que passa a vigorar com a seguinte redação:\n\"Art. 24...............................................\n.............................................................\n§ 3º Fica autorizada pelo Poder Público Municipal a implantação, em todas as praças e parques públicos do município de Campinas, de áreas específicas destinadas à socialização animal, que terão:\n.............................................................\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os recursos para a execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei será regulamentada pelo Poder Público no prazo de noventa dias contados a partir da publicação desta Lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 28 de março de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.535, de 28 de março de 2024; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16534",
+   "short": "Lei 16534/2024",
+   "title": "Lei nº 16.534, de 28 de março de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54562",
+   "first_law": "lei-2024-16534",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-04-01",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/54562/lei__no_16.534_-_28-03-2024.pdf",
+     "sha256": "d74017dca81fb62d3c964cc120ed21342abab06af7735e12fb7902d251f3d029",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.534, DE 28 DE MARÇO DE 2024 Acrescenta inciso V e parágrafo único ao art. 2º da Lei nº 13.543, de 23 de março de 2009, que \"dispõe sobre os critérios para denominação de vias, próprios e logradouros públicos do município de Campinas e dá outras providências\".\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam acrescentados inciso V e parágrafo único ao art. 2º da Lei nº 13.543, de 23 de março de 2009, que passa a vigorar com a seguinte redação:\n\"Art. 2º...................................\n...............................................\nV - que a pessoa homenageada não tenha sido condenada por ter praticado:\na) violência doméstica ou familiar contra a mulher, em qualquer de suas formas, nos termos previstos na Lei Federal nº 11.340, de 7 de agosto de 2006 - Lei Maria da Penha;\nb) feminicídio, previsto no inciso VI do § 2º do art. 121 do Decreto-Lei Federal nº 2.848, de 7 de dezembro de 1940 - Código Penal.\nParágrafo único. Considera-se condenação por crime previsto no inciso V deste artigo a decisão judicial transitada em julgado.\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 28 de março de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.534, de 28 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16532",
+   "short": "Lei 16532/2024",
+   "title": "Lei nº 16.532, de 22 de março de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54540",
+   "first_law": "lei-2024-16532",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-25",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/54540/lei__no_16.532_-_22-03-2024.pdf",
+     "sha256": "f137248644d0846dbeceb4fb7318c6969d1f3052b40fa094fe41373f4a8db950",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.532, DE 22 DE MARÇO DE 2024 Denomina Elevado Professora Verci Gandolfi Greco um viaduto do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado Elevado Professora Verci Gandolfi Greco o viaduto da Avenida Transamazônica que liga o Jardim Garcia ao Jardim Pauliceia, passando sobre a Avenida John Boyd Dunlop.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 22 de março de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.532, de 22 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16531",
+   "short": "Lei 16531/2024",
+   "title": "Lei nº 16.531, de 22 de março de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54539",
+   "first_law": "lei-2024-16531",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-25",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/54539/lei__no_16.531_-_22-03-2024.pdf",
+     "sha256": "d37b140b684aa146847708add1bb6077c7385e2517f7ade0f926020e6b208b53",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.531, DE 22 DE MARÇO DE 2024 Denomina Rua Domingos Rímoli Júnior uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Domingos Rímoli Júnior a Rua 11 do loteamento Alphaville Dom Pedro Zero, com início na Rua 08 e término no balão de retorno entre as quadras O e P e o Sistema de Lazer 08.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 22 de março de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.531, de 22 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16530",
+   "short": "Lei 16530/2024",
+   "title": "Lei nº 16.530, de 22 de março de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54538",
+   "first_law": "lei-2024-16530",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-25",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/54538/lei__no_16.530_-_22-03-2024.pdf",
+     "sha256": "ea9256298d58b8130fdf1e720348e4dd48fac8f3364b1a139fa772345a7c1758",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.530, DE 22 DE MARÇO DE 2024 Denomina Centro de Saúde Claudia Odete Maria Marsal Cintra um centro de saúde do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado Centro de Saúde Claudia Odete Maria Marsal Cintra o centro de saúde do loteamento Vila Rica, situado na Rua Manganês, nº 126.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 22 de março de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.530, de 22 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16529",
+   "short": "Lei 16529/2024",
+   "title": "Lei nº 16.529, de 21 de março de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54531",
+   "first_law": "lei-2024-16529",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-22",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/54531/lei_no_16.529-2024.pdf",
+     "sha256": "600b1340b4d4b2ebff7b1124c60dfb683d2a26b5ffec1585672559d517f3bda7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.529, DE 21 DE MARÇO DE 2024 Altera a Lei nº 10.255, de 27 de setembro de 1999, que denomina praças públicas, para redenominar como Praça Rodolfo Cesquin uma praça pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Altere-se a ementa da Lei nº 10.255, de 27 de setembro de 1999, que passa a ter a seguinte redação:\n\"Denomina Praça Rodolfo Cesquin uma praça pública do município de Campinas.\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Altere-se o art. 1º da Lei nº 10.255, de 1999, que passa a ter a seguinte redação:\n\"Art. 1º Fica denominada Praça Rodolfo Cesquin a Praça 3 (Quarteirão 578, Código Cartográfico 3234.13.23.0001) do Jardim Independência, no distrito de Barão Geraldo, situada entre a Rua Marechal Castelo Branco, a Rua Nereu Ramos e a Rua Angela Signori Grigol.\" (NR)\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 21 de março de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.529, de 21 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16528",
+   "short": "Lei 16528/2024",
+   "title": "Lei nº 16.528, de 19 de março de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54520",
+   "first_law": "lei-2024-16528",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-20",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/54520/lei_no_16.528-2024.pdf",
+     "sha256": "9a6988b7f3752512211c7cef77091131c36a1f256d7fab42616627af684ae117",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.528, DE 19 DE MARÇO DE 2024 Denomina Rua Mario Ducati uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Mario Ducati a Rua 01 do loteamento Vila Aeroporto - 1ª Gleba, com início na divisa do loteamento e término no encontro com a Rua 03 do mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 19 de março de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.528, de 19 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16527",
+   "short": "Lei 16527/2024",
+   "title": "Lei nº 16.527, de 19 de março de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54519",
+   "first_law": "lei-2024-16527",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-20",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/54519/lei_no_16.527-2024.pdf",
+     "sha256": "7d2a7a02f04a252dbf6dd5c230de5f116b706dab38d1f65495e749342636d748",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.527, DE 19 DE MARÇO DE 2024 Denomina Avenida Dr. Mauricio Paes Leme Henry uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Avenida Dr. Mauricio Paes Leme Henry a Avenida 03 do loteamento Ville Sainte Anne, com início na Rua 26 (rua circular) e término na Avenida 02, ambas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 19 de março de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.527, de 19 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2024-00458",
+   "short": "LC 458/2024",
+   "title": "Lei Complementar nº 458, de 19 de março de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54517",
+   "first_law": "lc-2024-00458",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-20",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/54517/lei_complementar_no_458-_20_-03-2024.pdf",
+     "sha256": "8e8e4d4a113b27e41651eef181ad850cafb3bd8dacb5316679f2f9e78db94eaf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 458, DE 19 DE MARÇO DE 2024 Altera o art. 2º da Lei nº 11.223, de 14 de maio de 2002, que desincorpora da classe de bens de uso comum do povo as áreas públicas que especifica, as transfere para a de bens dominicais e autoriza o Município de Campinas a doar imóvel para o Governo do Estado de São Paulo, visando à construção do Centro de Integração da Cidadania -\nCIC.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica alterado o art. 2º da Lei nº 11.223, de 14 de maio de 2002, que passa a vigorar com a seguinte redação:\n\"Art. 2º Fica o Município autorizado a doar ao Governo do Estado de São Paulo a Parte II, resultado da unificação da Parte II oriunda do desmembramento do EPC 1, da Praça 01 - Sistema de Lazer e do remanescente da Rua 08 do loteamento denominado Núcleo Residencial Vida Nova, em Campinas-SP, com a seguinte descrição: medindo 98,71m de frente, pelo alinhamento da Rua Odette Teresinha Santucci Octaviano; do lado direito, 37,26m, confrontando com a Parte III; do lado esquerdo, 60,40m, pelo alinhamento da Rua Dona Otília Ahnert Pieri; 13,10m em curva de concordância entre as ruas Odette Teresinha Santucci Octaviano e Dona Otília Ahnert Pieri; 15,18m em curva de concordância entre as ruas Plínio de Moraes e Dona Otília Ahnert Pieri; e, de fundo, 49,61m, defletindo à esquerda e seguindo em linha reta por 40,57m, confrontando com a Parte I, e defletindo à direita e seguindo em linha reta por 56,95m, pelo alinhamento da Rua Plínio de Moraes, encerrando a área de 6.422,40m².\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Ficam revogadas as disposições em contrário.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei Complementar entra em vigor na data de sua publicação.\nCampinas, 19 de março de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 458, de 19 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16526",
+   "short": "Lei 16526/2024",
+   "title": "Lei nº 16.526, de 8 de março de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54462",
+   "first_law": "lei-2024-16526",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-11",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/54462/lei__no_16.526_-_08-03-2024.pdf",
+     "sha256": "f6e244c4c12fdf1089cbc8bab9180d3d4df77b8e3f730cdd6b3f406d76e2f93d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.526, DE 8 DE MARÇO DE 2024 Institui o dia 16 de março como o Dia Municipal de Conscientização sobre a Emergência Climática.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o dia 16 de março como o Dia Municipal de Conscientização sobre a Emergência Climática no município de Campinas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Entre as atividades realizadas por ocasião do Dia Municipal de Conscientização sobre a Emergência Climática, ficam incluídas campanhas de incentivo à sustentabilidade e de conscientização sobre sua importância, campanhas de lixo zero e campanhas de plantio coletivo e em locais públicos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Ficam revogadas as disposições em contrário.\nCampinas, 08 de março de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.526, de 8 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16525",
+   "short": "Lei 16525/2024",
+   "title": "Lei nº 16.525, de 8 de março de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54461",
+   "first_law": "lei-2024-16525",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-11",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/54461/lei__no_16.525_-_08-03-2024.pdf",
+     "sha256": "3a175bea58a42a1d6b389a0f19b98f24cdf0a74b2e71fd3ec94e94a909208774",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.525, DE 8 DE MARÇO DE 2024 Denomina Praça Sabino Alves de Souza uma praça pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Praça Sabino Alves de Souza a Praça 02 (Quarteirão 06667, Código Cartográfico 3341.6255.0040, com área de 19.717,00m²) do loteamento Jardim Rossim, situada entre a Rua Antonio Carlos Merlo (Rua 22) e divisas do loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 08 de março de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.525, de 8 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16524",
+   "short": "Lei 16524/2024",
+   "title": "Lei nº 16.524, de 8 de março de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54460",
+   "first_law": "lei-2024-16524",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-11",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/54460/lei__no_16.524_-_08-03-2024.pdf",
+     "sha256": "36f0733c4577bf7e6b645948fdd4eab1d377d9ec12dff5c63687a3b3719df8c4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.524, DE 8 DE MARÇO DE 2024 Institui o Dia Municipal do Barbeiro, a ser comemorado anualmente no dia 18 de janeiro.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído no calendário oficial do município de Campinas o Dia Municipal do Barbeiro, a ser comemorado anualmente no dia 18 de janeiro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As despesas com a execução desta Lei correrão por conta de verbas próprias do orçamento.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 08 de março de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.524, de 8 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16523",
+   "short": "Lei 16523/2024",
+   "title": "Lei nº 16.523, de 8 de março de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54459",
+   "first_law": "lei-2024-16523",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-11",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/54459/lei__no_16.523_-_08-03-2024.pdf",
+     "sha256": "6a7ffcb9160909e9a8f10fa5e02f077f57f6cc7a67b67b7205b6b11eac4f3070",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.523, DE 8 DE MARÇO DE 2024 Denomina Avenida Hipólito de Castro Junior uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Avenida Hipólito de Castro Junior a Avenida 05 do loteamento Residencial Arborais, com início e término na Avenida Valderes Fiolo Pupo de Campos Ferreira (Av. 01), no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 08 de março de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.523, de 8 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16521",
+   "short": "Lei 16521/2024",
+   "title": "Lei nº 16.521, de 5 de março de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54444",
+   "first_law": "lei-2024-16521",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-06",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/54444/lei_no_16.521-2024.pdf",
+     "sha256": "850007d52f56a2ecf0f66e16505b75bda6070583a9587f6fdc6e50e41542cfaa",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.521, DE 5 DE MARÇO DE 2024 Declara Cidades Irmãs as cidades de Mbandjock - Camarões e Campinas - Brasil.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica oficialmente reconhecido o título de Cidades Irmãs atribuído a Mbandjock - Camarões e Campinas - Brasil, visando a estabelecer maior intercâmbio e aproximação no âmbito das relações econômicas, tecnologia, inovação, saúde e educação.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Reconhecido oficialmente o título pelo Município de Mbandjock - Camarões, o Município de Campinas promoverá, por meio de seus órgãos competentes, as medidas previstas no art. 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas com a execução da presente Lei correrão por conta das dotações orçamentárias existentes.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Ficam revogadas as disposições em contrário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 05 de março de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.521, de 5 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16520",
+   "short": "Lei 16520/2024",
+   "title": "Lei nº 16.520, de 5 de março de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54443",
+   "first_law": "lei-2024-16520",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-06",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/54443/lei_no_16.520-2024.pdf",
+     "sha256": "bf599b222567031d94c3fbaf1bf935e0be186f520cb79434d81cab776a355edf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.520, DE 5 DE MARÇO DE 2024 Denomina Praça Alan Bosco Ramalho uma praça pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Praça Alan Bosco Ramalho a Praça 07 (Quarteirão 8915, Código Cartográfico 5213.5255.0001, com área de 1.860,00m²) do loteamento Jardim Marisa, situada entre a Rua Edenilson Martins (Rua 24), a Rua Pastor José Wedson Mauricio Costa (Rua 15) e a divisa do loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 05 de março de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.520, de 5 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16519",
+   "short": "Lei 16519/2024",
+   "title": "Lei nº 16.519, de 5 de março de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54442",
+   "first_law": "lei-2024-16519",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-06",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/54442/lei_no_16.519-2024.pdf",
+     "sha256": "07be1dff81918010d3d149c4e059124c6a508dd3151f405f5d12f5206c651e4f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.519, DE 5 DE MARÇO DE 2024 Declara órgão de utilidade pública municipal o Núcleo Igualdade Social - Prevenção e Apoio a Pessoas com Câncer.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarado órgão de utilidade pública municipal o Núcleo Igualdade Social - Prevenção e Apoio a Pessoas com Câncer, localizado no município de Campinas-SP e inscrito no Cadastro Nacional da Pessoa Jurídica - CNPJ sob o número 31.739.607/0001-11.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 05 de março de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.519, de 5 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2024-00450",
+   "short": "LC 450/2024",
+   "title": "Lei Complementar nº 450, de 27 de fevereiro de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54411",
+   "first_law": "lc-2024-00450",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-02-28",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/54411/lei_complementar_no_450_-_27_-02-2024.pdf",
+     "sha256": "fb648846f118d044a9ff7f066162df9217bafc357b7528487f9dc4bc0bf36d74",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 450, DE 27 DE FEVEREIRO DE 2024 Dispõe sobre a criação de cargos públicos de provimento efetivo de Auditor de Controle Interno na Prefeitura Municipal de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam criados 5 (cinco) cargos públicos de provimento efetivo de Auditor de Controle Interno, que passam a integrar o Grupo G do Quadro Geral de Cargos da Lei nº 12.985, de 28 de junho de 2007, que \"dispõe sobre o Plano de Cargos, Carreiras e Vencimentos dos Servidores do Município de Campinas e dá outras providências\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os cargos a que se refere o art. 1º desta Lei Complementar serão providos exclusivamente por concurso público de provas ou de provas e títulos, conforme estabelecido no art. 5º da Lei nº 12.985, de 2007, e em suas alterações posteriores.\nParágrafo único. Os requisitos de ingresso e a descrição das atribuições dos cargos criados por esta Lei Complementar constam do Anexo I-A e do Anexo II-A da Lei nº 12.985, de 2007, e de suas alterações posteriores.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas com a execução desta Lei Complementar correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei Complementar entra em vigor na data de sua publicação.\nCampinas, 27 de fevereiro de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 450, de 27 de fevereiro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2024-00449",
+   "short": "LC 449/2024",
+   "title": "Lei Complementar nº 449, de 27 de fevereiro de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54410",
+   "first_law": "lc-2024-00449",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-02-28",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/54410/lei_complementar_no_449-_27_-02-2024.pdf",
+     "sha256": "3cf5692d4433fc41fd348ff9162b7fa60b07312acd16a3b37057d93359e7c5e7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 449, DE 27 DE FEVEREIRO DE 2024 Dispõe sobre a criação de cargos públicos de provimento efetivo de Agente Administrativo na Prefeitura Municipal de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam criados 420 (quatrocentos e vinte) cargos públicos de provimento efetivo de Agente Administrativo, que passam a integrar o Grupo D do Quadro Geral de Cargos da Lei nº 12.985, de 28 de junho de 2007, que \"dispõe sobre o Plano de Cargos, Carreiras e Vencimentos dos Servidores do Município de Campinas e dá outras providências\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os cargos a que se refere o art. 1º desta Lei Complementar serão providos exclusivamente por concurso público de provas ou de provas e títulos, conforme estabelecido no art. 5º da Lei nº 12.985, de 2007, e em suas alterações posteriores.\nParágrafo único. Os requisitos de ingresso e a descrição das atribuições dos cargos criados por esta Lei Complementar constam do Anexo I-A e do Anexo II-A da Lei nº 12.985, de 2007, e de suas alterações posteriores.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas com a execução desta Lei Complementar correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei Complementar entra em vigor na data de sua publicação.\nCampinas, 27 de fevereiro de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 449, de 27 de fevereiro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-16518",
+   "short": "Lei 16518/2023",
+   "title": "Lei nº 16.518, de 28 de dezembro de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54272",
+   "first_law": "lei-2023-16518",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-29",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/54272/lei_no_16.518-2023.pdf",
+     "sha256": "f5208587ea58e8a7cba909c958daa7538495b8a9221b0cf43ae84745115cf0ae",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.518, DE 28 DE DEZEMBRO DE 2023 Denomina Rua Vanessa Smith Tognolo uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Vanessa Smith Tognolo a Rua 05 do loteamento Jardim Nova Abolição, com início na Rua Agostinho da Silva Monteiro (Rua 11 do Jardim Esmeraldina) e término na Rua 04 do loteamento Jardim Nova Abolição.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 28 de dezembro de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.518, de 28 de dezembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-16517",
+   "short": "Lei 16517/2023",
+   "title": "Lei nº 16.517, de 28 de dezembro de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54271",
+   "first_law": "lei-2023-16517",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-29",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/54271/lei_no_16.517-2023.pdf",
+     "sha256": "648a08144ecca21fd7cefb718b1f9be43159dd9cc62af5aaf57cca00f6119a0a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.517, DE 28 DE DEZEMBRO DE 2023 Denomina Praça Jurema Aparecida Moura Vaccarelli uma praça do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Praça Jurema Aparecida Moura Vaccarelli a Praça 03 do loteamento Jardim Nilópolis (Código Cartográfico 3261.6399.0001, Quarteirão 16022), situada entre a Rua Comandante Ataliba Euclydes Vieira, a Rua Adolfo Segallio e a Rua Tertuliano Monteiro de Carvalho e Silva.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 28 de dezembro de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.517, de 28 de dezembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-16516",
+   "short": "Lei 16516/2023",
+   "title": "Lei nº 16.516, de 28 de dezembro de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54260",
+   "first_law": "lei-2023-16516",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-29",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/54260/lei_no_16.516-2023.pdf",
+     "sha256": "db1e19e70d7a1518c62e1429931a660d10b7c70fc33699c3425165c6b6d9eb57",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.516, DE 28 DEZEMBRO DE 2023 Denomina Rua Professor Luiz Antonio Daniel vias públicas do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam denominados Rua Professor Luiz Antonio Daniel o Caminho 16 do loteamento Chácaras Santa Margarida e a Rua 04 do loteamento Ecovila Santa Margarida, ambos no mesmo segmento, no distrito de Barão Geraldo, com início na divisa do loteamento Chácaras Santa Margarida e término na Rua 01 do loteamento Ecovila Santa Margarida.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 28 de dezembro de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.516, de 28 de dezembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-16515",
+   "short": "Lei 16515/2023",
+   "title": "Lei nº 16.515, de 28 de dezembro de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54259",
+   "first_law": "lei-2023-16515",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-29",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/54259/lei_no_16.515-2023.pdf",
+     "sha256": "9eb0710211f08e66b23ceb234cbde4b49f452aae051343f4d6985a299c4697e4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.515, DE 28 DE DEZEMBRO DE 2023 Denomina Praça Genor Bittar uma praça pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Praça Genor Bittar a Praça M (Quarteirão 03103, Código Cartográfico 3443.1123.0101) do loteamento Parque da Figueira, situada entre a Rua Coronel Job de Figueiredo, a Avenida Joaquim Payolla e lotes das quadras 24 e 24A do loteamento Parque da Figueira.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 28 de dezembro de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.515, de 28 de dezembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-16514",
+   "short": "Lei 16514/2023",
+   "title": "Lei nº 16.514, de 28 de dezembro de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54258",
+   "first_law": "lei-2023-16514",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-29",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/54258/lei_no_16.514-2023.pdf",
+     "sha256": "87075f4fa4652d52faf2c0560f9b2d681b2909af77b63f41c444b8898206a696",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.514, DE 28 DE DEZEMBRO DE 2023 Denomina Praça Rubens Leme uma praça pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Praça Rubens Leme a Praça 01 (Quarteirão 0050, Código Cartográfico 4311.6237.0565, com área de 2.520,00m²) do loteamento Jardim Rosana, no distrito de Sousas, situada entre a Rua Dr. Paulo Mozart Passos Pereira (Rua 04), no mesmo loteamento, e a divisa com os loteamentos Santa Ana do Atibaia e Residencial Arboreto Jequitibás.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 28 de dezembro de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.514, de 28 de dezembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-16513",
+   "short": "Lei 16513/2023",
+   "title": "Lei nº 16.513, de 28 de dezembro de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54256",
+   "first_law": "lei-2023-16513",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-29",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/54256/lei_no_16.513-2023.pdf",
+     "sha256": "715ed2019b75f99818da7b94612e8296e18d7972107229e09994115926307401",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.513, DE 28 DE DEZEMBRO DE 2023.\nDenomina Rua Cleonice Maria Braga Saia uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Cleonice Maria Braga Saia a Rua 03 do loteamento Terras do Friburgo, com início na Rua 06 e término na Rua 20, ambas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 28 de dezembro de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.513, de 28 de dezembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-16512",
+   "short": "Lei 16512/2023",
+   "title": "Lei nº 16.512, de 28 de dezembro de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54257",
+   "first_law": "lei-2023-16512",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-29",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/54257/lei_no_16.512-2023.pdf",
+     "sha256": "ba0ad7561b68626955ba83c23d833fc4e8c32b3642a26e4de3e9092c3e7cb64b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.512, DE 28 DE DEZEMBRO DE 2023 Denomina Praça Paulo Roberto Amorim uma praça pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Praça Paulo Roberto Amorim a Praça 07 (Quarteirão 16679, Código Cartográfico 3413.5311.0001) do loteamento Jardim Londres, situada entre a Avenida Ibirapuera e a Avenida Aldo Berton, ambas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 28 de dezembro de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.512, de 28 de dezembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-16511",
+   "short": "Lei 16511/2023",
+   "title": "Lei nº 16.511, de 28 de dezembro de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54254",
+   "first_law": "lei-2023-16511",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-29",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/54254/lei_no_16.511-2023.pdf",
+     "sha256": "d07450de9ddb300a4ff73ea64cb62b3f65762cb8719b20c2f59ed236e310f16b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.511, DE 28 DE DEZEMBRO DE 2023 Denomina Praça Herculano Domiciano Neto uma praça pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Praça Herculano Domiciano Neto a Praça K do loteamento Parque da Figueira (Código Cartográfico 3443.1398.0001, Quarteirão 16747), situada entre a Rua Santa Cruz das Palmeiras, os dois lados da Avenida Joaquim Payolla e o encontro desta com a Praça Justino Ferreira da Silva, no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 28 de dezembro de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.511, de 28 de dezembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-16510",
+   "short": "Lei 16510/2023",
+   "title": "Lei nº 16.510, de 28 de dezembro de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54253",
+   "first_law": "lei-2023-16510",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-29",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/54253/lei_no_16.510-2023.pdf",
+     "sha256": "39f7bb085340ce2b56b35d0b7fb5a969f7abaad3ce0a19890e1be450eb9589a3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.510, DE 28 DE DEZEMBRO DE 2023 Denomina Rua Avelino Navi uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Avelino Navi a Rua 08 do loteamento Terras do Friburgo, com início na Rua 04 e término na Rua 06, ambas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 28 de dezembro de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.510, de 28 de dezembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-16508",
+   "short": "Lei 16508/2023",
+   "title": "Lei nº 16.508, de 28 de dezembro de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54219",
+   "first_law": "lei-2023-16508",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-29",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/54219/54219_texto_integral.pdf",
+     "sha256": "587557d076a5a32822629822a86ab1a3de7e7e537218492b8e8494c24e179303",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.508, DE 28 DE DEZEMBRO DE 2023 Denomina Praça Maria Antônia Aparecida da Silva um sistema de lazer do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado Praça Maria Antônia Aparecida da Silva o Sistema de Lazer 04 do loteamento Núcleo Residencial Bairro da Vitória, situado entre a Rua João José de Oliveira (Caminho 07) e a Rua 12 de Abril (Caminho 12), ambas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 28 de dezembro de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.508, de 28 de dezembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-16507",
+   "short": "Lei 16507/2023",
+   "title": "Lei nº 16.507, de 28 de dezembro de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/54218",
+   "first_law": "lei-2023-16507",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-29",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/54218/54218_texto_integral.pdf",
+     "sha256": "be2048d92fbe5d10304d6c1e0a5c985e26d56f6af3b2d812cb0f798062df4c25",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.507, DE 28 DE DEZEMBRO DE 2023 Altera o art. 1º da Lei nº 16.415, de 22 de junho de 2023, que \"Declara órgão de utilidade pública municipal a Associação de Proteção Animal de Campinas Operacão Resgate\".\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica alterado o art. 1º da Lei nº 16.415, de 22 de junho de 2023, que passa a vigorar com a seguinte redação:\n\"Art. 1º Fica declarada órgão de utilidade pública municipal, no âmbito do município de Campinas, a Associação de Proteção Animal de Campinas Operacão Resgate, inscrita no Cadastro Nacional da Pessoa Jurídica - CNPJ sob o número 26.397.089/0001-65, com endereço na Rua Dona Ana Gonzaga, nº 337, bairro Taquaral, em Campinas-SP, CEP 13076-140.\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 28 de dezembro de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.507, de 28 de dezembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2023-00444",
+   "short": "LC 444/2023",
+   "title": "Lei Complementar nº 444, de 28 de dezembro de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55628",
+   "first_law": "lc-2023-00444",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-29",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/55628/lei_complementar_no_444-_28_-12-2023.pdf",
+     "sha256": "7f91fa0c1f46b586f6376dc185876886c7bc225ffdec6b7368dc499a74791260",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 444, DE 28 DE DEZEMBRO DE 2023 Dispõe sobre a criação e a extinção de cargos da autarquia pública municipal Rede Municipal Dr. Mário Gatti de Urgência, Emergência e Hospitalar e sobre a remuneração de alguns de seus cargos.\nAO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta Lei Complementar dispõe sobre a criação e a extinção de cargos da autarquia pública municipal Rede Municipal Dr. Mário Gatti de Urgência, Emergência e Hospitalar e sobre a remuneração de alguns de seus cargos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Ficam extintas 4 (quatro) funções em comissão de livre provimento e exoneração da Rede Municipal Dr. Mário Gatti de Urgência, Emergência e Hospitalar do Município de Campinas, criadas pela Lei Complementar nº 308, de 14 de setembro de 2021, a seguir especificadas:\nI - 3 (três) funções de Pregoeiro;\nII - 1 (uma) função de Presidente de Comissão de Licitações.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Ficam criados 4 (quatro) cargos em comissão na Rede Municipal Dr.\nMário Gatti de Urgência, Emergência e Hospitalar do Município de Campinas, de livre provimento e exoneração pelo diretor-presidente da autarquia, para exercício de funções de chefia ou assessoramento, conforme requisitos, descritivo das atribuições e remuneração constantes dos Anexos II e IV desta Lei Complementar, a seguir especificados:\nI - 1 (um) cargo em comissão de Chefe de Planejamento;\nII - 1 (um) cargo em comissão de Chefe Operacional;\nIII - 1 (um) cargo em comissão de Coordenador de Assuntos Econômicos;\nIV - 1 (um) cargo em comissão de Coordenador Financeiro.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Ficam criadas 16 (dezesseis) funções de confiança, de livre nomeação e exoneração pelo diretor-presidente da autarquia, para exercício de funções de chefia ou assessoramento, de provimento exclusivo por servidores titulares de cargos efetivos, a seguir especificadas:\nI - 15 (quinze) funções de Agente de Contratação, sendo:\na) 5 (cinco) funções de Agente de Contratação Nível I;\nb) 3 (três) funções de Agente de Contratação Nível II;\nc) 3 (três) funções de Agente de Contratação Nível III;\nd) 4 (quatro) funções de Agente de Contratação Nível IV (Pregoeiro/Presidente de Comissão de Licitações);\nII - 1 (uma) função de Gerente de Contratos Nível I.\n§ 1º A remuneração pelo exercício das funções de confiança de Agente de Contratação e Gerente de Contratos será correspondente ao valor de gratificação fixado no Anexo III desta Lei Complementar, podendo aquela remuneração ser substituída pelo adicional de função correspondente ao percentual especificado na tabela sempre que esse adicional for superior à diferença entre a remuneração pela função e o salário-base do servidor.\n§ 2º A jornada semanal de trabalho dos ocupantes das funções de confiança indicadas neste artigo é de 36 (trinta e seis) horas.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Fica transformado em subsídio o vencimento atribuído ao cargo de Diretor-Presidente da Rede Municipal Dr. Mário Gatti de Urgência, Emergência e Hospitalar.\nParágrafo único. Fica estabelecido o subsídio em razão do exercício do cargo de Diretor-Presidente da Rede Municipal Dr. Mário Gatti de Urgência, Emergência e Hospitalar no valor de R$ 23.246,08.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Fica equiparado o exercício do cargo de Diretor-Presidente da Rede Municipal Dr. Mário Gatti de Urgência, Emergência e Hospitalar ao exercício do cargo de Secretário Municipal, vedada a fixação do subsídio do cargo de Diretor-Presidente dessa autarquia em valor superior ao fixado para o cargo de Secretário Municipal.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Os valores das remunerações das tabelas constantes dos Anexos II e III da presente Lei Complementar serão reajustados no mesmo percentual estabelecido por ocasião de concessão de reajuste aos padrões salariais e demais verbas remuneratórias dos servidores públicos municipais e empregados municipais, em razão de dissídio coletivo cuja data-base se dará a partir do ano de 2023, exceto para o cargo de Diretor-Presidente da Rede Municipal Dr. Mário Gatti de Urgência, Emergência e Hospitalar.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Fica a Rede Municipal Dr. Mário Gatti de Urgência, Emergência e Hospitalar autorizada a pagar aos servidores pertencentes a seu quadro de servidores em comissão o adicional por tempo de serviço e sexta-parte, na forma estabelecida pela Lei Orgânica Municipal e pelo Estatuto dos Funcionários Públicos do Município de Campinas.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Fica alterado o art. 3º da Lei Complementar nº 308, de 2021, que passa a vigorar com a seguinte redação:\n\"Art. 3º ......................................................\n...................................................................\n§ 7º A remuneração pelo exercício dos cargos em comissão será fixada da seguinte forma:\nI - Chefe de Gabinete, observado o disposto no § 8º deste artigo, corresponde ao valor e à forma, fixados em lei complementar própria, para os cargos de Chefe de Planejamento e Chefe Operacional;\nII - Coordenador corresponde ao valor e à forma, fixados em lei complementar própria, para os cargos de Coordenador de Assuntos Econômicos e Coordenador Financeiro.\n§ 8º Em caso de nomeação de servidor titular de cargo efetivo para exercício de cargo em comissão de Chefe de Gabinete, será atribuído o correspondente a 90% (noventa por cento) do salário-base do servidor nomeado como adicional de função, sempre que seja de, no máximo, 25% (vinte e cinco por cento) a diferença entre esse salário e o salário fixado nesta Lei Complementar.\n§ 9º Em caso de nomeação de servidor titular de cargo efetivo para exercício de cargo em comissão de Chefe de Planejamento, Chefe Operacional ou Coordenador, será atribuído o correspondente a 60% (sessenta por cento) do salário-base do servidor nomeado como adicional de função, sempre que seja de, no máximo, 25% (vinte e cinco por cento) a diferença entre esse salário e o salário fixado nesta Lei Complementar.\" (NR)\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Ficam acrescidas às tabelas dos Anexos IV e V da Lei Complementar nº 308, de 2021, as atribuições constantes dos Anexos IV e V desta Lei Complementar.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. As despesas decorrentes da aplicação desta Lei Complementar correrão por conta de dotações consignadas no orçamento vigente, suplementadas se necessário.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Esta Lei Complementar entra em vigor na data de sua publicação.\nCampinas, 28 de dezembro de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 444, de 28 de dezembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}

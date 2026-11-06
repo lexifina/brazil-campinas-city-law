@@ -1,0 +1,1442 @@
+{
+ "country": {
+  "code": "BR-SP-CAMPINAS",
+  "name": "Campinas",
+  "slug": "brazil-campinas-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Campinas (SAPL)",
+   "email": "sapl@campinas.sp.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Campinas, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.campinas.sp.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Campinas, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.campinas.sp.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Campinas, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.campinas.sp.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "29 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2022-16283": {
+   "label": "Lei nº 16.283, de 14 de julho de 2022",
+   "title": "DENOMINA RUA RICARDO DE CAMARGO UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2022-07-14",
+   "published": "2022-07-15",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51955",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16282": {
+   "label": "Lei nº 16.282, de 14 de julho de 2022",
+   "title": "DENOMINA AVENIDA PROF. DR. JOÃO POTÉRIO FILHO UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2022-07-14",
+   "published": "2022-07-15",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51954",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16280": {
+   "label": "Lei nº 16.280, de 6 de julho de 2022",
+   "title": "REVOGA A LEI Nº 13.902, DE 14 DE SETEMBRO DE 2010, QUE \"DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL O INSTITUTO ARNEA - ATITUDE, RESPEITO À NATUREZA E EDUCAÇÃO AMBIENTAL\".",
+   "kind": "law",
+   "enacted": "2022-07-06",
+   "published": "2022-07-07",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51908",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16279": {
+   "label": "Lei nº 16.279, de 6 de julho de 2022",
+   "title": "REVOGA A LEI Nº 5.408, DE 23 DE MARÇO DE 1984, QUE \"OBRIGA AOS ESCRITÓRIOS IMOBILIÁRIOS A EXPOR, EM LOCAL VISÍVEL, TEXTO DE LEI FEDERAL\".",
+   "kind": "law",
+   "enacted": "2022-07-06",
+   "published": "2022-07-07",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51907",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16277": {
+   "label": "Lei nº 16.277, de 4 de julho de 2022",
+   "title": "DISPÕE SOBRE A OBRIGATORIEDADE DE O PODER EXECUTIVO DE CAMPINAS DIVULGAR, EM SÍTIO ELETRÔNICO, INFORMAÇÕES SOBRE OS VALORES QUE RECEBE DO GOVERNO ESTADUAL A TÍTULO DE REPARTIÇÃO DO RECOLHIMENTO DO IMPOSTO SOBRE A PROPRIEDADE DE VEÍCULOS AUTOMOTORES - IPVA.",
+   "kind": "law",
+   "enacted": "2022-07-04",
+   "published": "2022-07-05",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51896",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16276": {
+   "label": "Lei nº 16.276, de 29 de junho de 2022",
+   "title": "DENOMINA PRAÇA ANTONIO GOMES NOGUEIRA NETO UM SISTEMA DE LAZER DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2022-06-29",
+   "published": "2022-06-30",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51875",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16275": {
+   "label": "Lei nº 16.275, de 29 de junho de 2022",
+   "title": "ACRESCENTA DISPOSITIVO NA LEI Nº 12.364 DE 20 DE SETEMBRO DE 2005 QUE \"DISPÕE SOBRE A UTILIZAÇÃO PELOS ESTABELECIMENTOS COMERCIAIS DE SELO OU LACRE INVIOLÁVEL NAS EMBALAGENS DOS ALIMENTOS PARA O PRONTO CONSUMO ENTREGUES EM DOMICÍLIO, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2022-06-29",
+   "published": "2022-06-30",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51874",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2022-00359": {
+   "label": "Lei Complementar nº 359, de 27 de junho de 2022",
+   "title": "DISPÕE SOBRE A CRIAÇÃO DE 40 (QUARENTA) CARGOS PÚBLICOS DE PROVIMENTO EFETIVO DE VICE-DIRETOR.",
+   "kind": "law",
+   "enacted": "2022-06-27",
+   "published": "2022-06-28",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51853",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16273": {
+   "label": "Lei nº 16.273, de 14 de junho de 2022",
+   "title": "DISPÕE SOBRE A OBRIGATORIEDADE DE CONDOMÍNIOS E PRÉDIOS RESIDENCIAIS E COMERCIAIS DO MUNICÍPIO DE CAMPINAS MANTEREM DISPOSITIVOS PRÓPRIOS PARA APLICAÇÃO DE ÁLCOOL EM GEL ANTISSÉPTICO E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2022-06-14",
+   "published": "2022-06-15",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51807",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16272": {
+   "label": "Lei nº 16.272, de 8 de junho de 2022",
+   "title": "DISPÕE SOBRE A PRIORIDADE A PESSOAS COM ACROMATOSE (ALBINISMO) NA MARCAÇÃO DE CONSULTAS DERMATOLÓGICAS NO ÂMBITO MUNICIPAL.",
+   "kind": "law",
+   "enacted": "2022-06-08",
+   "published": "2022-06-09",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51780",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16271": {
+   "label": "Lei nº 16.271, de 7 de junho de 2022",
+   "title": "DISPÕE SOBRE A INSTALAÇÃO DE CÂMERAS DE SEGURANÇA E MONITORAMENTO NAS UNIDADES BÁSICAS DE SAÚDE E UNIDADES DE PRONTO ATENDIMENTO.",
+   "kind": "law",
+   "enacted": "2022-06-07",
+   "published": "2022-06-08",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51770",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16269": {
+   "label": "Lei nº 16.269, de 6 de junho de 2022",
+   "title": "DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL O INSTITUTO EFRATA.",
+   "kind": "law",
+   "enacted": "2022-06-06",
+   "published": "2022-06-07",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51766",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16267": {
+   "label": "Lei nº 16.267, de 27 de maio de 2022",
+   "title": "ALTERA A LEI Nº 15.963, DE 8 DE SETEMBRO DE 2020, QUE ESTABELECE NORMAS GERAIS SOBRE O PROCEDIMENTO ADMINISTRATIVO NO ÂMBITO DA ADMINISTRAÇÃO DIRETA E INDIRETA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2022-05-27",
+   "published": "2022-05-30",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51747",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16266": {
+   "label": "Lei nº 16.266, de 27 de maio de 2022",
+   "title": "INSTITUI O PROGRAMA MENTE LIMPA, DE PROMOÇÃO DA SAÚDE MENTAL E ATENÇÃO AOS PROBLEMAS PSICOLÓGICOS DECORRENTES DA PANDEMIA DE COVID-19.",
+   "kind": "law",
+   "enacted": "2022-05-27",
+   "published": "2022-05-30",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51746",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16263": {
+   "label": "Lei nº 16.263, de 27 de maio de 2022",
+   "title": "DENOMINA PRAÇA JOSÉ ROBERTO BOMBATI UMA PRAÇA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2022-05-27",
+   "published": "2022-05-30",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51743",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16262": {
+   "label": "Lei nº 16.262, de 26 de maio de 2022",
+   "title": "RECONHECE, NO ÂMBITO DO MUNICÍPIO DE CAMPINAS, A VISÃO MONOCULAR COMO DEFICIÊNCIA VISUAL.",
+   "kind": "law",
+   "enacted": "2022-05-26",
+   "published": "2022-05-27",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51732",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16261": {
+   "label": "Lei nº 16.261, de 18 de maio de 2022",
+   "title": "DECLARA \"CIDADES IRMÃS\" AS CIDADES DE FEIRA DE SANTANA-BA E CAMPINAS-SP.",
+   "kind": "law",
+   "enacted": "2022-05-18",
+   "published": "2022-05-19",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51707",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2022-00354": {
+   "label": "Lei Complementar nº 354, de 18 de maio de 2022",
+   "title": "REVOGA OS ARTS. 21 E 22 DA LEI Nº 11.571, DE 17 DE JUNHO DE 2003, QUE DISCIPLINA O PLANTIO, REPLANTIO, A PODA, A SUPRESSÃO E O USO ADEQUADO E PLANEJADO DA ARBORIZAÇÃO URBANA E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2022-05-18",
+   "published": "2022-05-19",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51704",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16258": {
+   "label": "Lei nº 16.258, de 12 de maio de 2022",
+   "title": "DENOMINA PRAÇA JOSÉ CÉLIO DE FREITAS UMA PRAÇA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2022-05-12",
+   "published": "2022-05-13",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51692",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16257": {
+   "label": "Lei nº 16.257, de 12 de maio de 2022",
+   "title": "DENOMINA PRAÇA ISMAEL PEREIRA DA SILVA UMA PRAÇA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2022-05-12",
+   "published": "2022-05-13",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51691",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16256": {
+   "label": "Lei nº 16.256, de 12 de maio de 2022",
+   "title": "DENOMINA PRAÇA ANTONIO VARGAS FERNANDES UMA PRAÇA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2022-05-12",
+   "published": "2022-05-13",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51690",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16255": {
+   "label": "Lei nº 16.255, de 12 de maio de 2022",
+   "title": "DENOMINA RUA DR. JOSÉ LUIZ FERREIRA UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2022-05-12",
+   "published": "2022-05-13",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51689",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16254": {
+   "label": "Lei nº 16.254, de 12 de maio de 2022",
+   "title": "INSTITUI O PROGRAMA ADOTE UM AVÔ OU UMA AVÓ.",
+   "kind": "law",
+   "enacted": "2022-05-12",
+   "published": "2022-05-13",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51688",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16253": {
+   "label": "Lei nº 16.253, de 12 de maio de 2022",
+   "title": "INSTITUI E INCLUI NO CALENDÁRIO OFICIAL DE EVENTOS DO MUNICÍPIO DE CAMPINAS A SEMANA DA CRIATIVIDADE E INOVAÇÃO DE CAMPINAS E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2022-05-12",
+   "published": "2022-05-13",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51687",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2022-00353": {
+   "label": "Lei Complementar nº 353, de 12 de maio de 2022",
+   "title": "ALTERA O ART. 3º DA LEI COMPLEMENTAR Nº 40, DE 1º DE OUTUBRO DE 2013, QUE \"AUTORIZA A DOAÇÃO DE TERRENO MUNICIPAL À UNIÃO PARA FINS DE INSTALAÇÃO DA SEDE DO DEPARTAMENTO DE POLÍCIA FEDERAL EM CAMPINAS\".",
+   "kind": "law",
+   "enacted": "2022-05-12",
+   "published": "2022-05-13",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51686",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16252": {
+   "label": "Lei nº 16.252, de 5 de maio de 2022",
+   "title": "DENOMINA RUA NILTON SÉRGIO ALVES GATTO UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2022-05-05",
+   "published": "2022-05-06",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51658",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16251": {
+   "label": "Lei nº 16.251, de 5 de maio de 2022",
+   "title": "DENOMINA RUA GERALDO GONÇALVES TEIXEIRA FILHO UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2022-05-05",
+   "published": "2022-05-06",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51657",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16250": {
+   "label": "Lei nº 16.250, de 5 de maio de 2022",
+   "title": "RECONHECE O CENTRO POPULAR DE COMPRAS - CAMELÓDROMO COMO DE INTERESSE CULTURAL, SOCIAL E TURÍSTICO PARA O MUNICÍPIO DE CAMPINAS, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2022-05-05",
+   "published": "2022-05-06",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51656",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16247": {
+   "label": "Lei nº 16.247, de 29 de abril de 2022",
+   "title": "DENOMINA RUA JORNALISTA JOSÉ ROBERTO MARTINS PEREIRA UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2022-04-29",
+   "published": "2022-05-02",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51641",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2022-16283",
+   "short": "Lei 16283/2022",
+   "title": "Lei nº 16.283, de 14 de julho de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51955",
+   "first_law": "lei-2022-16283",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-07-15",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/51955/51955_texto_integral.pdf",
+     "sha256": "49af685c08f84be16950556008c5259e251aa68c3e9854b93701fd8a185f07bb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.283, DE 14 DE JULHO DE 2022 Denomina Rua Ricardo de Camargo uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Ricardo de Camargo a rua marginal à estrada estadual para Itu localizada no loteamento Jardim São Domingos, com início na divisa do loteamento junto à Rua Antonio Santa Rosa (Rua 23) e término na outra divisa do loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 14 de julho de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.283, de 14 de julho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16282",
+   "short": "Lei 16282/2022",
+   "title": "Lei nº 16.282, de 14 de julho de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51954",
+   "first_law": "lei-2022-16282",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-07-15",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/51954/51954_texto_integral.pdf",
+     "sha256": "808324194437386cae0eddea33cccd319c9c2d802590453efcd101481d295dcf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.282, DE 14 DE JULHO DE 2022 Denomina Avenida Prof. Dr. João Potério Filho uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Avenida Prof. Dr. João Potério Filho a Avenida 04 (trechos 1 e 2) do loteamento Residencial Arborais, com início e término nas divisas do loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 14 de julho de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.282, de 14 de julho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16280",
+   "short": "Lei 16280/2022",
+   "title": "Lei nº 16.280, de 6 de julho de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51908",
+   "first_law": "lei-2022-16280",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-07-07",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/51908/51908_texto_integral.pdf",
+     "sha256": "f78b8168812b3245f1a6de9e1d285cc545c9364c531055a5fd1be2336e3639ca",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.280, DE 6 DE JULHO DE 2022 Revoga a Lei nº 13.902, de 14 de setembro de 2010, que \"declara órgão de utilidade pública municipal o Instituto Arnea - Atitude, Respeito à Natureza e Educação Ambiental\".\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica revogada a Lei nº 13.902, de 14 de setembro de 2010.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 06 de julho de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.280, de 6 de julho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16279",
+   "short": "Lei 16279/2022",
+   "title": "Lei nº 16.279, de 6 de julho de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51907",
+   "first_law": "lei-2022-16279",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-07-07",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/51907/51907_texto_integral.pdf",
+     "sha256": "3862742d06a0a49e3be9e902ed57b2864850b6224823e43e00748bca608d0119",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.279, DE 6 DE JULHO DE 2022 Revoga a Lei nº 5.408, de 23 de março de 1984, que \"obriga aos escritórios imobiliários a expor, em local visível, texto de lei federal\".\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica revogada a Lei nº 5.408, de 23 de março de 1984.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 06 de julho de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.279, de 6 de julho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16277",
+   "short": "Lei 16277/2022",
+   "title": "Lei nº 16.277, de 4 de julho de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51896",
+   "first_law": "lei-2022-16277",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-07-05",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/51896/51896_texto_integral.pdf",
+     "sha256": "fdecd4b69240d5b0df400cc958dffc19cefc796de221d7bbc590ed5b8fe2bb1f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.277, DE 4 DE JULHO DE 2022 Dispõe sobre a obrigatoriedade de o Poder Executivo de Campinas divulgar, em sítio eletrônico, informações sobre os valores que recebe do Governo Estadual a título de repartição do recolhimento do Imposto sobre a Propriedade de Veículos Automotores - IPVA.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Poder Executivo municipal de Campinas fica obrigado a divulgar anualmente, em seu sítio eletrônico, por meio do Portal da Transparência, as seguintes informações referentes ao recebimento de valores do Governo Estadual a título de repartição do recolhimento do Imposto sobre a Propriedade de Veículos Automotores - IPVA: I - os valores recebidos; II - a data do repasse.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os trâmites previstos nesta Lei terão como base: I - o inciso IV do art. 167 da Constituição Federal, que estabelece a não vinculação da receita de impostos; II - o art. 1º da Lei Federal nº 12.527, de 18 de novembro de 2011, que dispõe acerca dos procedimentos a serem observados, inclusive pelo Município, com o objetivo de garantir o acesso a informações previsto no inciso XXXIII do art. 5º, no inciso II do § 3º do art. 37 e no § 2º do art. 216 da Constituição Federal.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas oriundas da execução desta Lei correrão por conta de dotações orçamentárias próprias.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei será regulamentada pelo Executivo naquilo que couber.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 04 de julho de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.277, de 4 de julho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16276",
+   "short": "Lei 16276/2022",
+   "title": "Lei nº 16.276, de 29 de junho de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51875",
+   "first_law": "lei-2022-16276",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-06-30",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/51875/51875_texto_integral.pdf",
+     "sha256": "82b240ba53ed453aaba813a88bb7b2a1ffa2596d8d2463a5627b1dcd66a11a21",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.276, DE 29 DE JUNHO DE 2022 Denomina Praça Antonio Gomes Nogueira Neto um sistema de lazer do município de Campinas.\nA O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado Praça Antonio Gomes Nogueira Neto o Sistema de Lazer 02 (Quarteirão 17550 do Cadastro Municipal, Código Cartográfico 3342.5271.0586, com área de 9.516,24m2) do loteamento Residencial Bela Aliança, localizado entre a Rua 17, a Rua 20, a Rua 21, a Área Verde 1 e a divisa do loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 29 de junho de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.276, de 29 de junho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16275",
+   "short": "Lei 16275/2022",
+   "title": "Lei nº 16.275, de 29 de junho de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51874",
+   "first_law": "lei-2022-16275",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-06-30",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/51874/51874_texto_integral.pdf",
+     "sha256": "b15a952d459e5ba4a708f6ef2016a720cf2c4968b4613ff2fe0567e58853bb14",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.275, DE 29 DE JUNHO DE 2022 Acrescenta dispositivo à Lei nº 12.364, de 20 de setembro de 2005, \"que dispõe sobre a utilização pelos estabelecimentos comerciais de selo ou lacre inviolável nas embalagens dos alimentos para pronto consumo entregues em domicílio, e dá outras providências\".\nA O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Acrescente-se o art. 3º-A à Lei nº 12.364, de 20 de setembro de 2005, com a seguinte redação:\n\"Art. 3º-A O não cumprimento desta Lei acarretará ao infrator as sanções previstas no art. 56 da Lei Federal nº 8.078, de 11 de setembro de 1990 - Código de Defesa do Consumidor, aplicáveis na forma de seus arts. 57 a 60.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 29 de junho de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.275, de 29 de junho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2022-00359",
+   "short": "LC 359/2022",
+   "title": "Lei Complementar nº 359, de 27 de junho de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51853",
+   "first_law": "lc-2022-00359",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-06-28",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/51853/51853_texto_integral.pdf",
+     "sha256": "0ae4a5a70f68f71113d1d33b28d7b5b5718f77543163cfa289ae20e87c2f3d50",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 359, DE 27 DE JUNHO DE 2022 Dispõe sobre a criação de 40 (quarenta) cargos públicos de provimento efetivo de Vice-Diretor.\nA O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam criados 40 (quarenta) cargos públicos de provimento efetivo de Vice- -Diretor, que passam a integrar o Grupo de Especialistas do Quadro do Magistério da Lei nº 12.987, de 28 de junho de 2007.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os cargos a que se refere o art. 1º desta Lei Complementar serão providos exclusivamente por concurso público de provas e títulos, conforme estabelecido no art. 4º da Lei nº 12.987, de 2007, e suas alterações posteriores.\nParágrafo único. Os requisitos de ingresso e a descrição das atribuições dos cargos criados por esta Lei Complementar constam do Anexo I-A e do Anexo II da Lei nº 12.987, de 2007, e suas alterações posteriores.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas com a execução desta Lei Complementar correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei Complementar entra em vigor na data de sua publicação.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Ficam revogadas as disposições em contrário.\nCampinas, 27 de junho de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 359, de 27 de junho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16273",
+   "short": "Lei 16273/2022",
+   "title": "Lei nº 16.273, de 14 de junho de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51807",
+   "first_law": "lei-2022-16273",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-06-15",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/51807/51807_texto_integral.pdf",
+     "sha256": "a35b460635bd5c1946b17405a965c667f3b0c32b3ec38d35515af8ff3761eccf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.273, DE 14 DE JUNHO DE 2022 Dispõe sobre a obrigatoriedade de condomínios e prédios residenciais e comerciais do município de Campinas manterem dispositivos próprios para aplicação de álcool em gel antisséptico e dá outras providências.\nA O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam obrigados os condomínios e prédios residenciais e comerciais, públicos e privados, do município de Campinas a manter, em local visível e de fácil acesso aos moradores e visitantes, dispositivos próprios para aplicação de álcool em gel antisséptico.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo regulamentará esta Lei no que couber.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 14 de junho de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.273, de 14 de junho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16272",
+   "short": "Lei 16272/2022",
+   "title": "Lei nº 16.272, de 8 de junho de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51780",
+   "first_law": "lei-2022-16272",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-06-09",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/51780/51780_texto_integral.pdf",
+     "sha256": "61c86dfd28d655dbc8b6c3d14dac01e33ee0adea23d33af707c071032069b5ab",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.272, DE 8 DE JUNHO DE 2022 Dispõe sobre a prioridade a pessoas com acromatose (albinismo) na marcação de consultas dermatológicas e oftalmológicas no âmbito municipal.\nA O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica concedida prioridade às pessoas com acromatose (albinismo) na marcação de consultas dermatológicas e oftalmológicas no âmbito municipal.\nParágrafo único. A prioridade de que trata o caput deste artigo deve ser compartilhada com a dos idosos, das pessoas com deficiência, das gestantes e de outros grupos previstos em lei.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A pessoa com acromatose deve comprovar essa condição mediante apresentação de laudo médico contendo o CID pertinente e a assinatura e o carimbo com o número do CRM do médico competente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O estabelecimento de saúde que descumprir o disposto nesta Lei deve se submeter a multa, que varia de 1.000 (mil) a 3.000 (três mil) Unidades Fiscais de Campinas - UFICs.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo regulamentará esta Lei no que couber.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 08 de junho de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.272, de 8 de junho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16271",
+   "short": "Lei 16271/2022",
+   "title": "Lei nº 16.271, de 7 de junho de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51770",
+   "first_law": "lei-2022-16271",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-06-08",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/51770/51770_texto_integral.pdf",
+     "sha256": "06656532b9e3d04193589294326f529fd1f574a82caa723f56ae46acf2e7f3f7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.271, DE 7 DE JUNHO DE 2022 Dispõe sobre a instalação de câmeras de segurança e monitoramento nas unidades básicas de saúde e unidades de pronto atendimento.\nA O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º É obrigatória a instalação de câmeras de segurança e monitoramento nas unidades básicas de saúde e nas unidades de pronto atendimento no município de Campinas.\n§ 1º A instalação dos equipamentos de que trata o caput será proporcional ao número de funcionários e usuários da unidade de saúde, que deverá possuir ao menos duas câmeras de segurança e monitoramento que registrem permanentemente suas áreas de acesso e principais instalações internas.\n§ 2º Ao menos um equipamento dotado de recursos para gravação de áudio e vídeo será direcionado ao registro dos atendimentos nas salas de recepção das unidades de saúde.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O cronograma de adequação das unidades de saúde ao disposto nesta Lei será elaborado pelo Poder Executivo, priorizando-se a instalação dos equipamentos nas unidades de saúde situadas em áreas com maior índice de violência.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Poder Executivo regulamentará a presente Lei no que couber.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes da implantação desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 07 de junho de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.271, de 7 de junho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16269",
+   "short": "Lei 16269/2022",
+   "title": "Lei nº 16.269, de 6 de junho de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51766",
+   "first_law": "lei-2022-16269",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-06-07",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/51766/51766_texto_integral.pdf",
+     "sha256": "6aeb19094e871e24bc9fcc68f9ec2b38d10356fe30e69192506eb6240a847695",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.269, DE 7 DE JUNHO DE 2022 Declara órgão de utilidade pública municipal o Instituto Efrata.\nA O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarado órgão de utilidade pública municipal o Instituto Efrata, localizado na Rua Pero Vaz de Caminha, nº 82-A, Jardim Nossa Senhora Auxiliadora, município de Campinas-SP, inscrito no Cadastro Nacional da Pessoa Jurídica - CNPJ sob o nº 17.586.928/0001-00.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 06 de junho de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.269, de 6 de junho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16267",
+   "short": "Lei 16267/2022",
+   "title": "Lei nº 16.267, de 27 de maio de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51747",
+   "first_law": "lei-2022-16267",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-30",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/51747/51747_texto_integral.pdf",
+     "sha256": "8292c4d040dfb9a64cbdc13884d940917615571790f966bafd49be4aecb47d54",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.267, DE 27 DE MAIO DE 2022 Altera a Lei nº 15.963, de 8 de setembro de 2020, que estabelece normas gerais sobre o procedimento administrativo no âmbito da Administração direta e indireta do Município de Campinas.\nA O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica alterado o art. 2º da Lei nº 15.963, de 8 de setembro de 2020, que passa a vigorar com a seguinte redação:\n\"Art. 2º As normas desta Lei aplicam-se subsidiariamente aos processos administrativos com disciplina legal específica, com exceção dos procedimentos de proteção ao consumidor.\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica acrescido parágrafo único ao art. 114 da Lei nº 15.963, de 2020, que passa a vigorar com a seguinte redação:\n\"Art. 114. ..................................\nParágrafo único. As disposições desta Lei aplicam-se ao processo administrativo específico regido pela Lei nº 13.104, de 17 de outubro de 2007, a partir de 1º de julho de 2022.\" (NR)\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Ficam revogadas as disposições em contrário, especialmente o inciso XI do art. 12 da Lei nº 15.963, de 2020.\nCampinas, 27 de maio de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.267, de 27 de maio de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16266",
+   "short": "Lei 16266/2022",
+   "title": "Lei nº 16.266, de 27 de maio de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51746",
+   "first_law": "lei-2022-16266",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-30",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/51746/51746_texto_integral.pdf",
+     "sha256": "9f7ce1d6edb3a99a8793840cf6f19959782a89ec2d4381499d568a6f590a884c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.266, DE 27 DE MAIO DE 2022 Institui o Programa Mente Limpa, de promoção da saúde mental e atenção aos problemas psicológicos decorrentes da pandemia de covid-19.\nA O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o Programa Mente Limpa, a ser promovido pela sociedade civil organizada, de promoção da saúde mental e atenção aos problemas psicológicos causados em decorrência da pandemia de covid-19.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os profissionais interessados em participar do Programa Mente Limpa se disponibilizarão a atender, gratuitamente e por meio de plataforma virtual, a pessoas que estejam sofrendo em razão dos efeitos nocivos causados pela pandemia de covid-19.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os serviços de apoio psicológico que integram o Programa Mente Limpa deverão ser compostos de profissionais habilitados, respeitando a Resolução do Conselho Federal de Psicologia - CFP nº 4, de 26 de março de 2020, que dispõe sobre a regulamentação de serviços psicológicos prestados por meio de tecnologia da informação e da comunicação durante a pandemia de covid-19, e resoluções que venham a alterá-la ou resolução que venha a substituí-la.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo regulamentará esta Lei no que couber.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Programa Mente Limpa deverá ser divulgado nas plataformas digitais da Administração, e os gestores dos centros de referência de assistência social - Cras, dos centros de saúde e das escolas municipais deverão ser informados a partir da aprovação desta Lei, podendo divulgar o programa aos usuários desses equipamentos públicos.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 27 de maio de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.266, de 27 de maio de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16263",
+   "short": "Lei 16263/2022",
+   "title": "Lei nº 16.263, de 27 de maio de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51743",
+   "first_law": "lei-2022-16263",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-30",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/51743/51743_texto_integral.pdf",
+     "sha256": "3d3a0e2397f2219c9d05ffe347a5937a5e7f047bfa2feb4d136957eca1922cbc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.263, DE 27 DE MAIO DE 2022 Denomina Praça José Roberto Bombati uma praça pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Praça José Roberto Bombati a Praça 01 (Quarteirão 01983, Código Cartográfico 3432.3162.0001, com área de 8.421,15m²) do loteamento Vila Paulino, situada entre a Rua São Luis do Paraitinga e as divisas do loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 27 de maio de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.263, de 27 de maio de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16262",
+   "short": "Lei 16262/2022",
+   "title": "Lei nº 16.262, de 26 de maio de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51732",
+   "first_law": "lei-2022-16262",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-27",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/51732/51732_texto_integral.pdf",
+     "sha256": "b40ca11e1f93c95261123bb6330ccbf5d0e08269e45a56616462d0d0b72a1068",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.262, DE 26 DE MAIO DE 2022 Reconhece, no âmbito do município de Campinas, a visão monocular como deficiência visual.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica reconhecida como deficiência visual, no âmbito do município de Campinas, a visão monocular, nos termos da Lei Estadual Nº 14.481, de 13 de julho de 2011.\nParágrafo único. Os direitos da pessoa com deficiência previstos na legislação municipal aplicam-se às pessoas com visão monocular.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entrará em vigor na data de sua publicação.\nCampinas, 26 de maio de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.262, de 26 de maio de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16261",
+   "short": "Lei 16261/2022",
+   "title": "Lei nº 16.261, de 18 de maio de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51707",
+   "first_law": "lei-2022-16261",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-19",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/51707/51707_texto_integral.pdf",
+     "sha256": "cf5e7841f6a358703f84798a52088436672480b206740c18375a4649eb74eec9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.261, DE 18 DE MAIO DE 2022 Declara cidades-irmãs as cidades de Feira de Santana - BA e Campinas - SP.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam declaradas cidades-irmãs as cidades de Feira de Santana - BA e Campinas - SP, a fim de promover a aproximação no âmbito das relações econômicas e o intercâmbio de informações em matéria de tecnologia, inovação, saúde e educação.\nParágrafo único. A partir desta declaração, poderão estabelecer-se as bases para projetos e programas de colaboração nos diferentes campos da vida social, econômica, política e cultural das cidades-irmãs.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 18 de maio de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.261, de 18 de maio de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2022-00354",
+   "short": "LC 354/2022",
+   "title": "Lei Complementar nº 354, de 18 de maio de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51704",
+   "first_law": "lc-2022-00354",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-19",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/51704/51704_texto_integral.pdf",
+     "sha256": "a1c900f5d0f5c1c96597d0c0b786e17bf8431ad941bf1e11c0bcc275531f9887",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 354, DE 18 DE MAIO DE 2022 Revoga os arts. 21 e 22 da Lei nº 11.571, de 17 de junho de 2003, que disciplina o plantio, o replantio, a poda, a supressão e o uso adequado e planejado da arborização urbana e dá outras providências.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam revogados os arts. 21 e 22 da Lei nº 11.571, de 17 de junho de 2003.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei Complementar entra em vigor na data de sua publicação.\nCampinas, 18 de maio de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 354, de 18 de maio de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16258",
+   "short": "Lei 16258/2022",
+   "title": "Lei nº 16.258, de 12 de maio de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51692",
+   "first_law": "lei-2022-16258",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-13",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/51692/51692_texto_integral.pdf",
+     "sha256": "ccb63419e2e5a0fbf539971074b4f5ec19edb2b4bb86c3a8259a775539e7f753",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.258, DE 12 DE MAIO DE 2022 Denomina Praça Ismael Pereira da Silva uma praça do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Praça José Célio de Freitas a Praça 3 (Quarteirão 2855, Quadra C, Código Cartográfico 3421.6419.0304, com área de 115,00m²) do loteamento Jardim Pinheiros, situada entre a Rua Pereira Barreto, a Rua Pederneiras e o Lote 13, no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 12 de maio de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.258, de 12 de maio de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16257",
+   "short": "Lei 16257/2022",
+   "title": "Lei nº 16.257, de 12 de maio de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51691",
+   "first_law": "lei-2022-16257",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-13",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/51691/51691_texto_integral.pdf",
+     "sha256": "7fa0d44326d1f8955ed2c188d0a7c71d1888c62af6667808eeb24e2d8f88755a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.257, DE 12 DE MAIO DE 2022 Denomina Praça Ismael Pereira da Silva uma praça do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Praça Ismael Pereira da Silva a Praça 07 (Quarteirão 16593, Código Cartográfico 3434.1130.0001, com área de 237,00m²) do loteamento Vila Mimosa, situada entre a Rua das Magnólias e a Rua dos Gerânios, ambas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 12 de maio de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.257, de 12 de maio de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16256",
+   "short": "Lei 16256/2022",
+   "title": "Lei nº 16.256, de 12 de maio de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51690",
+   "first_law": "lei-2022-16256",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-13",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/51690/51690_texto_integral.pdf",
+     "sha256": "b04c831e9fe2323a7b9960324a43ec1febb44617ed0158a77aacb35d0c261ece",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.256, DE 12 DE MAIO DE 2022 Denomina Praça Antonio Vargas Fernandes uma praça pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Praça Antonio Vargas Fernandes a Praça 10 (Quarteirão 11.141, Código Cartográfico 4312.2346.0001, com área de 2.800,00m²) do loteamento Colinas do Ermitage, no distrito de Sousas, localizada entre a Rua João Batista Bertolucci (Rua 16), a Rua Américo Ferreira de Camargo Filho (Rua 11) e a Quadra N, todas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 12 de maio de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.256, de 12 de maio de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16255",
+   "short": "Lei 16255/2022",
+   "title": "Lei nº 16.255, de 12 de maio de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51689",
+   "first_law": "lei-2022-16255",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-13",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/51689/lei_no_16.255_-_12-05-2022.pdf",
+     "sha256": "7a6244ede98768691da1f522efadf81dd92a0a874c50f65aa530e55d6e3b3ca9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.255, DE 12 DE MAIO DE 2022 Denomina Rua Dr. José Luiz Ferreira uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Dr. José Luiz Ferreira a Rua 09 do loteamento Jardim Uruguai, com início na divisa do loteamento com o Jardim Marialva e término na outra divisa do loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 12 de maio de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.255, de 12 de maio de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16254",
+   "short": "Lei 16254/2022",
+   "title": "Lei nº 16.254, de 12 de maio de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51688",
+   "first_law": "lei-2022-16254",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-13",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/51688/51688_texto_integral.pdf",
+     "sha256": "5491223d4f8491e910fef3db83e29200b413dd555bf7d1dfff9ec772569df24d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.254, DE 12 DE MAIO DE 2022 Institui o programa Adote um Avô ou uma Avó.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o programa Adote um Avô ou uma Avó, a ser promovido pela sociedade civil organizada, com o objetivo de proporcionar maior interação e convivência aos idosos residentes em instituições de acolhimento que não possuam vínculos familiares ou que não recebam visitas frequentes.\nParágrafo único. As instituições de acolhimento referidas no caput indicarão aos interessados em participar do programa instituído por esta Lei os idosos residentes que não possuam vínculos familiares ou que não recebam visitas frequentes.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo regulamentará esta Lei no que couber.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 12 de maio de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.254, de 12 de maio de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16253",
+   "short": "Lei 16253/2022",
+   "title": "Lei nº 16.253, de 12 de maio de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51687",
+   "first_law": "lei-2022-16253",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-13",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/51687/51687_texto_integral.pdf",
+     "sha256": "e759334ecaec87c3d2e01cafbe0da817f4b036404c6dcebeb19abaf4a1da39fc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.253, DE 12 DE MAIO DE 2022 Institui e inclui no calendário oficial de eventos do município de Campinas a Semana da Criatividade e Inovação de Campinas e dá outras providências.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída e incluída no calendário oficial de eventos do município de Campinas a Semana da Criatividade e Inovação de Campinas, a ser comemorada anualmente na semana que compreende o dia 21 de abril, Dia Mundial da Criatividade e Inovação segundo a Organização das Nações Unidas - ONU.\nParágrafo único. Os eventos relacionados à Semana da Criatividade e Inovação de Campinas poderão ser realizados em qualquer outra data do mês de abril em caso de inviabilidade na semana que compreende o dia 21 de abril.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Semana da Criatividade e Inovação de Campinas poderá ser comemorada com a realização de reuniões, palestras, seminários, atividades culturais, workshops, feiras e outros eventos relacionados à criatividade, à economia criativa e à inovação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas com a execução da presente Lei correrão por conta de dotações orçamentarias próprias, suplementadas se necessário, podendo ser obtidas mediante doações, campanhas e parcerias com o setor privado.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo regulamentará esta Lei no que couber, se necessário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 12 de maio de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.253, de 12 de maio de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2022-00353",
+   "short": "LC 353/2022",
+   "title": "Lei Complementar nº 353, de 12 de maio de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51686",
+   "first_law": "lc-2022-00353",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-13",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/51686/51686_texto_integral.pdf",
+     "sha256": "999d05cda98052ceb6fb268dc3222f365e13232161b4290b831f1691be1f3447",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 353, DE 12 DE MAIO DE 2022 Altera o art. 3º da Lei Complementar nº 40, de 1º de outubro de 2013, que \"autoriza a doação de terreno municipal à União para fins de instalação da sede do Departamento de Polícia Federal em Campinas\".\nA O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica alterado o caput do art. 3º da Lei Complementar nº 40, de 1º de outubro de 2013, que passa a vigorar com a seguinte redação:\n\"Art. 3º A instalação da sede do Departamento de Polícia Federal em Campinas, prevista no art. 2º desta Lei Complementar, deverá ocorrer até o dia 31 de dezembro de 2032.\n...............................................\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei Complementar entra em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Ficam revogadas as disposições em contrário.\nCampinas, 12 de maio de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 353, de 12 de maio de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16252",
+   "short": "Lei 16252/2022",
+   "title": "Lei nº 16.252, de 5 de maio de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51658",
+   "first_law": "lei-2022-16252",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-06",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/51658/51658_texto_integral.pdf",
+     "sha256": "f618c3a1473fbcbedb6d07d52bbb1e16214f08298a6d75052ffc15d8f060eb77",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.252, DE 5 DE MAIO DE 2022 Denomina Rua Nilton Sérgio Alves Gatto uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Nilton Sérgio Alves Gatto a Rua 02 do loteamento Residencial Arborais, com início na Rua Dr. Edison Barsanti (Rua 01) e término na Avenida Marcelo Fiolo Pupo de Campos Ferreira (Avenida 02), ambas do mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 05 de maio de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.252, de 5 de maio de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16251",
+   "short": "Lei 16251/2022",
+   "title": "Lei nº 16.251, de 5 de maio de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51657",
+   "first_law": "lei-2022-16251",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-06",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/51657/51657_texto_integral.pdf",
+     "sha256": "2cbb319cf20a827430a8f2eb5f543c2a0e6b38c73291ffe9e12550d363a42a3a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.251, DE 5 DE MAIO DE 2022 Denomina Rua Geraldo Gonçalves Teixeira Filho uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Geraldo Gonçalves Teixeira Filho a Rua 09 do loteamento Jardim Monte Belo II, com início na Rua Felippe Carvalho (Rua 01) e término na divisa do loteamento com a Fazenda Sete Quedas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 05 de maio de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.251, de 5 de maio de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16250",
+   "short": "Lei 16250/2022",
+   "title": "Lei nº 16.250, de 5 de maio de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51656",
+   "first_law": "lei-2022-16250",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-06",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/51656/51656_texto_integral.pdf",
+     "sha256": "e7115523172fb321c9d433898b0811db4c9ec15993e71d1406d17a8c070f36a0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.250, DE 5 DE MAIO DE 2022 Reconhece o Centro Popular de Compras - Camelódromo como de inte- resse cultural, social e turístico para o município de Campinas e dá outras providências.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica reconhecido como de interesse cultural, social e turístico para o município de Campinas o Centro de Compras Popular, mais conhecido como Camelódromo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Executivo municipal, no âmbito de suas atribuições, baixará as normas regulamentares necessárias ao cumprimento desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 05 de maio de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.250, de 5 de maio de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16247",
+   "short": "Lei 16247/2022",
+   "title": "Lei nº 16.247, de 29 de abril de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/51641",
+   "first_law": "lei-2022-16247",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-02",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/51641/51641_texto_integral.pdf",
+     "sha256": "295796b6655492f1792308fe6f47f5b557b4519a06431fb8eb3608a2e360a064",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.247, DE 29 DE ABRIL DE 2022 Denomina Rua Jornalista José Roberto Martins Pereira uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Jornalista José Roberto Martins Pereira a Rua 07 do loteamento Residencial Arborais, com início no encontro da Rua 11 com a Avenida Marcelo Fiolo Pupo de Campos Ferreira (Avenida 02) e término na Rua 06, no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 29 de abril de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.247, de 29 de abril de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}

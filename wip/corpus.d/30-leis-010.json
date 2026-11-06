@@ -1,0 +1,1711 @@
+{
+ "country": {
+  "code": "BR-SP-CAMPINAS",
+  "name": "Campinas",
+  "slug": "brazil-campinas-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Campinas (SAPL)",
+   "email": "sapl@campinas.sp.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Campinas, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.campinas.sp.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Campinas, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.campinas.sp.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Campinas, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.campinas.sp.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "35 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2024-16645": {
+   "label": "Lei nº 16.645, de 17 de outubro de 2024",
+   "title": "DENOMINA PRAÇA ALCIDES DA SILVA TRABUCO UMA PRAÇA PÚBLICA DO MUNICÍPIO DE CAMPINAS",
+   "kind": "law",
+   "enacted": "2024-10-17",
+   "published": "2024-10-18",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55600",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16644": {
+   "label": "Lei nº 16.644, de 17 de outubro de 2024",
+   "title": "DENOMINA RUA ABNER SABOTO NAVI UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS",
+   "kind": "law",
+   "enacted": "2024-10-17",
+   "published": "2024-10-18",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55599",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16643": {
+   "label": "Lei nº 16.643, de 8 de outubro de 2024",
+   "title": "INSTITUI O DIA DO CORTE BOQUINHA DE ANJO NO CALENDÁRIO OFICIAL DE EVENTOS DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2024-10-08",
+   "published": "2024-10-09",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55558",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16642": {
+   "label": "Lei nº 16.642, de 8 de outubro de 2024",
+   "title": "DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL O INSTITUTO SALVE UMA CRIANÇA.",
+   "kind": "law",
+   "enacted": "2024-10-08",
+   "published": "2024-10-09",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55557",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16641": {
+   "label": "Lei nº 16.641, de 30 de setembro de 2024",
+   "title": "DENOMINA RUA NOEMIA ALVES DOS SANTOS E RUA TEREZA GALDINO WOLFF VIAS PÚBLICAS DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2024-09-30",
+   "published": "2024-10-01",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55528",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16640": {
+   "label": "Lei nº 16.640, de 30 de setembro de 2024",
+   "title": "DENOMINA PRAÇA ORLANDO MALANDRIN UMA PRAÇA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2024-09-30",
+   "published": "2024-10-01",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55527",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16638": {
+   "label": "Lei nº 16.638, de 30 de setembro de 2024",
+   "title": "DENOMINA RUA ARMINDO FERNANDES ALVES UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2024-09-30",
+   "published": "2024-10-01",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55526",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16637": {
+   "label": "Lei nº 16.637, de 30 de setembro de 2024",
+   "title": "DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL O INSTITUTO EDUCA MAIS CAMPINAS.",
+   "kind": "law",
+   "enacted": "2024-09-30",
+   "published": "2024-10-01",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55525",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16636": {
+   "label": "Lei nº 16.636, de 30 de setembro de 2024",
+   "title": "REDENOMINA CENTRO DE REFERÊNCIA EM ASSISTÊNCIA SOCIAL - CRAS \"ADRIANA SCHWARZ\" UM CENTRO DE REFERÊNCIA EM ASSISTÊNCIA SOCIAL DO MUNICÍPIO.",
+   "kind": "law",
+   "enacted": "2024-09-30",
+   "published": "2024-10-01",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55524",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16634": {
+   "label": "Lei nº 16.634, de 30 de setembro de 2024",
+   "title": "RECONHECE, NO ÂMBITO DO MUNICÍPIO DE CAMPINAS, A CULTURA CRISTÃ E OS EVENTOS A ELA RELACIONADOS COMO MANIFESTAÇÕES DA CULTURA POPULAR.",
+   "kind": "law",
+   "enacted": "2024-09-30",
+   "published": "2024-10-01",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55521",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16633": {
+   "label": "Lei nº 16.633, de 30 de setembro de 2024",
+   "title": "DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL A ORGANIZAÇÃO DA SOCIEDADE CIVIL ASSOCIAÇÃO JESUS E VIDA.",
+   "kind": "law",
+   "enacted": "2024-09-30",
+   "published": "2024-10-01",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55520",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16632": {
+   "label": "Lei nº 16.632, de 30 de setembro de 2024",
+   "title": "DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL A 3ª REGIONAL - CAMPINAS DA ASSOCIAÇÃO DOS MILITARES ESTADUAIS DE SÃO PAULO - AMESP.",
+   "kind": "law",
+   "enacted": "2024-09-30",
+   "published": "2024-10-01",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55519",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16631": {
+   "label": "Lei nº 16.631, de 30 de setembro de 2024",
+   "title": "DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL A ORGANIZAÇÃO DA SOCIEDADE CIVIL PLANTANDO SEMENTINHAS.",
+   "kind": "law",
+   "enacted": "2024-09-30",
+   "published": "2024-10-01",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55518",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16630": {
+   "label": "Lei nº 16.630, de 24 de setembro de 2024",
+   "title": "RECONHECE O LANCHE BOQUINHA DE ANJO COMO SÍMBOLO GASTRONÔMICO E CULTURAL DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2024-09-24",
+   "published": "2024-09-25",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55493",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16629": {
+   "label": "Lei nº 16.629, de 24 de setembro de 2024",
+   "title": "DENOMINA PRAÇA MAURO ARCÊNIO UMA ÁREA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2024-09-24",
+   "published": "2024-09-25",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55492",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16628": {
+   "label": "Lei nº 16.628, de 24 de setembro de 2024",
+   "title": "DENOMINA RUA AVELINO FERRAZ UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2024-09-24",
+   "published": "2024-09-25",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55491",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16626": {
+   "label": "Lei nº 16.626, de 24 de setembro de 2024",
+   "title": "DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL A ORGANIZAÇÃO SOCIAL PÁGINAS NOVAS.",
+   "kind": "law",
+   "enacted": "2024-09-24",
+   "published": "2024-09-25",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55489",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16625": {
+   "label": "Lei nº 16.625, de 24 de setembro de 2024",
+   "title": "DENOMINA RUA FERNANDO FERREIRA IZIDORO UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS",
+   "kind": "law",
+   "enacted": "2024-09-24",
+   "published": "2024-09-25",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55488",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16624": {
+   "label": "Lei nº 16.624, de 11 de setembro de 2024",
+   "title": "RECONHECE, NO ÂMBITO DO MUNICÍPIO DE CAMPINAS, AS FESTAS JUNINAS E QUERMESSES COMO MANIFESTAÇÕES CULTURAIS MUNICIPAIS",
+   "kind": "law",
+   "enacted": "2024-09-11",
+   "published": "2024-09-12",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55425",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16622": {
+   "label": "Lei nº 16.622, de 11 de setembro de 2024",
+   "title": "REVOGA A LEI Nº 2.200, DE 11 DE DEZEMBRO DE 1959, E A LEI Nº 13.214, DE 21 DE DEZEMBRO DE 2007",
+   "kind": "law",
+   "enacted": "2024-09-11",
+   "published": "2024-09-12",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55423",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16619": {
+   "label": "Lei nº 16.619, de 10 de setembro de 2024",
+   "title": "INSTITUI O DIA DO ADESGUIANO E O INCLUI NO CALENDÁRIO OFICIAL DE EVENTOS DO MUNICÍPIO DE CAMPINAS",
+   "kind": "law",
+   "enacted": "2024-09-10",
+   "published": "2024-09-11",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55401",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16618": {
+   "label": "Lei nº 16.618, de 3 de setembro de 2024",
+   "title": "REVOGA A LEI Nº 5.049, DE 11 DE DEZEMBRO DE 1980, A LEI Nº 5.530, DE 11 DE DEZEMBRO DE 1984, A LEI Nº 5.616, DE 22 DE OUTUBRO DE 1985, A LEI Nº 6.804, DE 4 DE DEZEMBRO DE 1991, A LEI Nº 9.329, DE 17 DE JULHO DE 1997, A LEI Nº 12.712, DE 11 DE DEZEMBRO DE 2006, A LEI Nº 13.043, DE 29 DE AGOSTO DE 2007, E A LEI Nº 13.737, DE 4 DE DEZEMBRO DE 2009.",
+   "kind": "law",
+   "enacted": "2024-09-03",
+   "published": "2024-09-04",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55376",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16617": {
+   "label": "Lei nº 16.617, de 3 de setembro de 2024",
+   "title": "DENOMINA PRAÇA MANOEL DA CONCEIÇÃO RODRIGUES UMA PRAÇA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2024-09-03",
+   "published": "2024-09-04",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55375",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16616": {
+   "label": "Lei nº 16.616, de 3 de setembro de 2024",
+   "title": "INSTITUI O DIA MUNICIPAL DO PATRIMÔNIO CULTURAL FUNERÁRIO DE CAMPINAS, A SER COMEMORADO ANUALMENTE NO DIA 7 DE FEVEREIRO.",
+   "kind": "law",
+   "enacted": "2024-09-03",
+   "published": "2024-09-04",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55374",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16615": {
+   "label": "Lei nº 16.615, de 3 de setembro de 2024",
+   "title": "INSTITUI, NO CALENDÁRIO OFICIAL DO MUNICÍPIO DE CAMPINAS, O DIA MUNICIPAL DO ROSÁRIO DA VIRGEM MARIA.",
+   "kind": "law",
+   "enacted": "2024-09-03",
+   "published": "2024-09-04",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55373",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16614": {
+   "label": "Lei nº 16.614, de 28 de agosto de 2024",
+   "title": "DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL A ASSOCIAÇÃO AMIGOS DO HOSPITAL DAS CLÍNICAS DA UNICAMP - AMIGOS DO HC.",
+   "kind": "law",
+   "enacted": "2024-08-28",
+   "published": "2024-08-29",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55352",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16613": {
+   "label": "Lei nº 16.613, de 28 de agosto de 2024",
+   "title": "DENOMINA VIAS PÚBLICAS DO LOTEAMENTO TERRAS DO FRIBURGO, NO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2024-08-28",
+   "published": "2024-08-29",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55351",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16612": {
+   "label": "Lei nº 16.612, de 28 de agosto de 2024",
+   "title": "INSTITUI, NO MUNICÍPIO DE CAMPINAS, O DIA MUNICIPAL DO AFOXÉ ILÊ OGUM, A SER COMEMORADO NO DIA 8 DE OUTUBRO.",
+   "kind": "law",
+   "enacted": "2024-08-28",
+   "published": "2024-08-29",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55349",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2024-00495": {
+   "label": "Lei Complementar nº 495, de 28 de agosto de 2024",
+   "title": "AUTORIZA A INSTALAÇÃO DE PONTOS PARA RECARGA DE VEÍCULOS ELÉTRICOS EM LOCAIS PÚBLICOS.",
+   "kind": "law",
+   "enacted": "2024-08-28",
+   "published": "2024-08-29",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55347",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16611": {
+   "label": "Lei nº 16.611, de 22 de julho de 2024",
+   "title": "AUTORIZA ABERTURA DE CRÉDITO ADICIONAL ESPECIAL NO ORÇAMENTO DE 2024 DA CÂMARA MUNICIPAL DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2024-07-22",
+   "published": "2024-07-23",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55221",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16609": {
+   "label": "Lei nº 16.609, de 16 de julho de 2024",
+   "title": "INSTITUI HOMENAGEM ÀS VÍTIMAS DA PANDEMIA DE COVID-19 NO MUNICÍPIO DE CAMPINAS, CONSTITUÍDA POR UM MONUMENTO COM MEMORIAL.",
+   "kind": "law",
+   "enacted": "2024-07-16",
+   "published": "2024-07-17",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55200",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16608": {
+   "label": "Lei nº 16.608, de 16 de julho de 2024",
+   "title": "REVOGA A LEI Nº 1.226, DE 29 DE OUTUBRO DE 1954, A LEI Nº 5.615, DE 21 DE OUTUBRO DE 1985, A LEI Nº 7.893, DE 11 DE MAIO DE 1994, E O ART. 7º DA LEI Nº 4.740, DE 27 DE SETEMBRO DE 1977.",
+   "kind": "law",
+   "enacted": "2024-07-16",
+   "published": "2024-07-17",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55199",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16607": {
+   "label": "Lei nº 16.607, de 16 de julho de 2024",
+   "title": "RECONHECE O MUNICÍPIO DE CAMPINAS COMO DESTINO TURÍSTICO PET FRIENDLY E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2024-07-16",
+   "published": "2024-07-17",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55198",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16606": {
+   "label": "Lei nº 16.606, de 16 de julho de 2024",
+   "title": "INSTITUI NO CALENDÁRIO OFICIAL DO MUNICÍPIO DE CAMPINAS O DIA MUNICIPAL DO FORRÓ.",
+   "kind": "law",
+   "enacted": "2024-07-16",
+   "published": "2024-07-17",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55197",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-16604": {
+   "label": "Lei nº 16.604, de 16 de julho de 2024",
+   "title": "DENOMINA PRAÇA ALEIDE ROCHA SILVA UM SISTEMA DE LAZER DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2024-07-16",
+   "published": "2024-07-17",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55195",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2024-16645",
+   "short": "Lei 16645/2024",
+   "title": "Lei nº 16.645, de 17 de outubro de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55600",
+   "first_law": "lei-2024-16645",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-10-18",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55600/lei_no_16.645-2024.pdf",
+     "sha256": "80ea6ae0eadfdf7760b9ad627eb9738838e969547e36c082e6293689a3ef504f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.645, DE 17 OUTUBRO DE 2024 Denomina Praça Alcides da Silva Trabuco uma praça pública do município de Campinas O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Praça Alcides da Silva Trabuco a Praça 01 (Quarteirão 10058, Código Cartográfico 3453.3161.0539, com área de 24.976,00m²) do loteamento Nova Bandeirante Residencial, situada entre a Rua Antonio Carlos Folegatti (Rua 11), a Rua José Folegatti (Rua 02), ambas no mesmo loteamento, e a Praça Leontina Marques Segantini, do loteamento Jardim San Diego.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 17 de outubro de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.645, de 17 de outubro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16644",
+   "short": "Lei 16644/2024",
+   "title": "Lei nº 16.644, de 17 de outubro de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55599",
+   "first_law": "lei-2024-16644",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-10-18",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55599/lei_no_16.644-2024.pdf",
+     "sha256": "b133a5d68f90d805a30f6e099b28633030b40e80cddc27b0b8a77c9895ed1ba7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.644, DE 17 OUTUBRO DE 2024 Denomina Rua Abner Saboto Navi uma via pública do município de Campinas O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Abner Saboto Navi a Rua 10 do loteamento Terras do Friburgo, com início na Rua 01 e término na divisa do loteamento, entre a Área Verde 1 e a Área Verde 2.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 17 de outubro de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.644, de 17 de outubro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16643",
+   "short": "Lei 16643/2024",
+   "title": "Lei nº 16.643, de 8 de outubro de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55558",
+   "first_law": "lei-2024-16643",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-10-09",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55558/lei_no_16.643-2024.pdf",
+     "sha256": "b00ab470f77f0acde939ef55ecd12ccf4d01baade0118d77860314d407a7a03a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.643, DE 8 DE OUTUBRO DE 2024 Institui o Dia do Corte Boquinha de Anjo no calendário oficial de eventos do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no calendário oficial de eventos do município de Campinas, o Dia do Corte Boquinha de Anjo, a ser comemorado anualmente no dia 10 de maio.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Na semana que abranger o Dia do Corte Boquinha de Anjo, poderão ser promovidos festivais gastronômicos tendo como principal prato o lanche com o referido corte.\nParágrafo único. Poderão ser convidados para participar da elaboração e execução das atividades a serem realizadas na semana referida no caput entidades representativas da gastronomia campineira e outros interessados.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Poder Executivo regulamentará esta Lei no que couber, por meio de decreto.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 08 de outubro de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.643, de 8 de outubro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16642",
+   "short": "Lei 16642/2024",
+   "title": "Lei nº 16.642, de 8 de outubro de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55557",
+   "first_law": "lei-2024-16642",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-10-09",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55557/lei_no_16.642-2024.pdf",
+     "sha256": "f01f9f45c3ce466dcdd8603ae017a219a0f9156ed6980440f7030912e7bef3b3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.642, DE 8 DE OUTUBRO DE 2024 Declara órgão de utilidade pública municipal o Instituto Salve Uma Criança.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarado órgão de utilidade pública municipal o Instituto Salve Uma Criança, inscrito no Cadastro Nacional da Pessoa Jurídica - CNPJ sob o número 47.028.487/0001-84.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 08 de outubro de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.642, de 8 de outubro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16641",
+   "short": "Lei 16641/2024",
+   "title": "Lei nº 16.641, de 30 de setembro de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55528",
+   "first_law": "lei-2024-16641",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-10-01",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55528/lei_no_16.641-2024.pdf",
+     "sha256": "d2d8a6ac6154bbaae144a58bc4ce104ecfad6409431ecd1dd8bc41ee67ff9315",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.641, DE 30 DE SETEMBRO DE 2024 Denomina Rua Noemia Alves dos Santos e Rua Tereza Galdino Wolff vias públicas do município de Campinas O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam estabelecidas as seguintes denominações para as vias públicas descritas, localizadas no loteamento Terras do Friburgo:\nI - Rua Noemia Alves dos Santos: Rua 12, com início na Rua 05 e término na Rua 06, ambas no mesmo loteamento;\nII - Rua Tereza Galdino Wolff: Rua 16, com início na Rua 05 e término na Rua 06, ambas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 30 de setembro de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.641, de 30 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16640",
+   "short": "Lei 16640/2024",
+   "title": "Lei nº 16.640, de 30 de setembro de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55527",
+   "first_law": "lei-2024-16640",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-10-01",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55527/lei_no_16.640-2024.pdf",
+     "sha256": "5550f0520f4ce828516194973dda0e4a463997e47f62cbeaa6d3d0ed6ab2d0e0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.640, DE 30 DE SETEMBRO DE 2024 Denomina Praça Orlando Malandrin uma praça pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Praça Orlando Malandrin a Praça G (Código Cartográfico 3443.1113.0001, Quarteirão 16743) do loteamento Parque da Figueira, situada entre a Rua Vargem Grande do Sul, a Rua São José do Rio Preto e as duas pistas da Avenida Joaquim Payolla, todas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 30 de setembro de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.640, de 30 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16638",
+   "short": "Lei 16638/2024",
+   "title": "Lei nº 16.638, de 30 de setembro de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55526",
+   "first_law": "lei-2024-16638",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-10-01",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55526/lei_no_16.638-2024.pdf",
+     "sha256": "126570660e7546fd3d452486f04117d8b4385c7ecc1697bacd43aab67416daa6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.638, DE 30 DE SETEMBRO DE 2024 Denomina Rua Armindo Fernandes Alves uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Armindo Fernandes Alves a Rua 18 do loteamento Ville Sainte Anne, com início na Rua 22 e término na Rua 17, ambas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 30 de setembro de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.638, de 30 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16637",
+   "short": "Lei 16637/2024",
+   "title": "Lei nº 16.637, de 30 de setembro de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55525",
+   "first_law": "lei-2024-16637",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-10-01",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55525/lei_no_16.637-2024.pdf",
+     "sha256": "03c25a805c0e3804ed5b2f934fa89c024977fa0916e8b82c27d32cc59d7e2663",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.637, DE 30 DE SETEMBRO DE 2024 Declara órgão de utilidade pública municipal o Instituto Educa Mais Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarado órgão de utilidade pública municipal o Instituto Educa Mais Campinas, inscrito no Cadastro Nacional da Pessoa Jurídica - CNPJ sob o número 51.443.318/0001-88, com sede à Rua Doutor Mathias José de Barros Ponikwar, nº 704, Jardim Campo Belo, CEP 13053-123, em Campinas - SP.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 30 de setembro de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.637, de 30 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16636",
+   "short": "Lei 16636/2024",
+   "title": "Lei nº 16.636, de 30 de setembro de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55524",
+   "first_law": "lei-2024-16636",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-10-01",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55524/lei_no_16.636-2024.pdf",
+     "sha256": "481833e33e5fbd6e359f4048c8d715ad79d817adf40d14890c36ed6c7bbda2f6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.636, DE 30 DE SETEMBRO DE 2024 Redenomina Centro de Referência em Assistência Social - Cras \"Adriana Schwarz\" um centro de referência em assistência social do Município.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica redenominado Centro de Referência em Assistência Social - Cras \"Adriana Schwarz\" o Centro de Referência em Assistência Social - Cras Novo Tempo, localizado na região do Parque Vida Nova.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 30 de setembro de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.636, de 30 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16634",
+   "short": "Lei 16634/2024",
+   "title": "Lei nº 16.634, de 30 de setembro de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55521",
+   "first_law": "lei-2024-16634",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-10-01",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55521/lei_no_16.634-2024.pdf",
+     "sha256": "dcbe108227cf041d3be09da48b1d760dd0f9882c3e4383f8d3e2c7b22311c869",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.634, DE 30 DE SETEMBRO DE 2024 Reconhece, no âmbito do município de Campinas, a cultura cristã e os eventos a ela relacionados como manifestações da cultura popular.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam reconhecidos, no âmbito do município de Campinas, a cultura cristã e os eventos a ela relacionados como manifestações da cultura popular.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Compete ao Poder Público assegurar ao segmento da cultura cristã a integração deste à pauta de trabalho regular dos órgãos da Administração Pública ligados à cultura, submetendo-o às mesmas normas regulatórias aplicadas a segmentos culturais de natureza similar.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica assegurada ao segmento da cultura cristã a realização de suas manifestações próprias, como festas, procissões, shows, ações, reuniões e eventos públicos ao ar livre, sendo vedada a adoção de qualquer regra discriminatória e assegurada a equidade de tratamento em relação a outras manifestações culturais existentes.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Qualquer forma de discriminação ou de preconceito contra a cultura cristã, seja de natureza social, cultural ou administrativa, será submetida às penas da lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Poder Executivo regulamentará esta Lei no que couber.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 30 de setembro de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.634, de 30 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16633",
+   "short": "Lei 16633/2024",
+   "title": "Lei nº 16.633, de 30 de setembro de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55520",
+   "first_law": "lei-2024-16633",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-10-01",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55520/lei_no_16.633-2024.pdf",
+     "sha256": "0134b7ea151f95a39a1e17179c20f1aac030fac19e75c4d0c64e31ccecf9e12e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.633, DE 30 DE SETEMBRO DE 2024 Declara órgão de utilidade pública municipal a organização da sociedade civil Associação Jesus e Vida.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarada órgão de utilidade pública municipal a organização da sociedade civil Associação Jesus e Vida, inscrita no Cadastro Nacional da Pessoa Jurídica - CNPJ sob o número 47.817.112/0001-01.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 30 de setembro de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.633, de 30 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16632",
+   "short": "Lei 16632/2024",
+   "title": "Lei nº 16.632, de 30 de setembro de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55519",
+   "first_law": "lei-2024-16632",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-10-01",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55519/lei_no_16.632-2024.pdf",
+     "sha256": "1b14a5a92e14693989b5f74869568526b33afa7726e719f756d194b2fe61d3f9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.632, DE 30 DE SETEMBRO DE 2024 Declara órgão de utilidade pública municipal a 3ª Regional - Campinas da Associação dos Militares Estaduais de São Paulo - Amesp O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarada órgão de utilidade pública municipal a 3ª Regional - Campinas da Associação dos Militares Estaduais de São Paulo - Amesp, inscrita no Cadastro Nacional da Pessoa Jurídica - CNPJ sob o número 62.323.563/0001-78, com sede à Rua Pinheiros, nº 125, Vila Industrial, CEP 13035-260, em Campinas - SP.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 30 de setembro de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.632, de 30 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16631",
+   "short": "Lei 16631/2024",
+   "title": "Lei nº 16.631, de 30 de setembro de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55518",
+   "first_law": "lei-2024-16631",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-10-01",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55518/lei_no_16.631-2024.pdf",
+     "sha256": "42e4dc2de7e1227a43d9044e5b1d3ad6e991fd2894d043a4ca0a25d4df2c6dd9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.631, DE 30 DE SETEMBRO DE 2024 Declara órgão de utilidade pública municipal a organização da sociedade civil Plantando Sementinhas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarada órgão de utilidade pública municipal a organização da sociedade civil Plantando Sementinhas, inscrita no Cadastro Nacional da Pessoa Jurídica - CNPJ sob o número 48.226.204/0001-71.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 30 de setembro de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.631, de 30 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16630",
+   "short": "Lei 16630/2024",
+   "title": "Lei nº 16.630, de 24 de setembro de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55493",
+   "first_law": "lei-2024-16630",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-09-25",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55493/lei_no_16.630-2024.pdf",
+     "sha256": "5bcff2226ee559f12a2d7154e8d3dcd20728499490bfd655042300584477d3ea",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.630, DE 24 DE SETEMBRO DE 2024 Reconhece o lanche Boquinha de Anjo como símbolo gastronômico e cultural de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O lanche Boquinha de Anjo fica reconhecido como símbolo gastronômico e cultural de Campinas.\nParágrafo único. Boquinha de Anjo é o lanche em que se aplica técnica de corte longitudinal para deixá-lo dividido em vários pedaços, facilitando o compartilhamento e o consumo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 24 de setembro de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.630, de 24 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16629",
+   "short": "Lei 16629/2024",
+   "title": "Lei nº 16.629, de 24 de setembro de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55492",
+   "first_law": "lei-2024-16629",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-09-25",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55492/lei_no_16.629-2024.pdf",
+     "sha256": "bafb0c2e313daae6fdfe03a9162427a40f11ff500e9b1e94d02cfc08825542ac",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.629, DE 24 DE SETEMBRO DE 2024 Denomina Praça Mauro Arcênio uma área pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Praça Mauro Arcênio a área pública identificada pelo Código Cartográfico 3233.3372.0521 (Quarteirão 30.006) e com área de 6.691,25m², do loteamento Jardim Novo Parque Real, no distrito de Barão Geraldo, situada na Rua das Zínias, na divisa do loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 24 de setembro de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.629, de 24 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16628",
+   "short": "Lei 16628/2024",
+   "title": "Lei nº 16.628, de 24 de setembro de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55491",
+   "first_law": "lei-2024-16628",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-09-25",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55491/lei_no_16.628-2024.pdf",
+     "sha256": "6ba2b86bd1a4629e1466b3663241ac002419bf20d75fa8a10da7bf338d7d7c77",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.628, DE 24 DE SETEMBRO DE 2024 Denomina Rua Avelino Ferraz uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Conforme o Decreto nº 17.454, de 6 de dezembro de 2011, que regulamenta a Lei nº 12.650, de 5 de outubro de 2006, fica denominada Rua Avelino Ferraz a Rua 03 do loteamento Núcleo Residencial Santos Dumont, com início na Rua 08 e término na Rua 09, ambas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 24 de setembro de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.628, de 24 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16626",
+   "short": "Lei 16626/2024",
+   "title": "Lei nº 16.626, de 24 de setembro de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55489",
+   "first_law": "lei-2024-16626",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-09-25",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55489/lei_no_16.626-2024.pdf",
+     "sha256": "306523bc162844b70144a3277464bedd407b8bd32c3d3718f3fe70d9fc285116",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.626, DE 24 DE SETEMBRO DE 2024 Declara órgão de utilidade pública municipal a Organização Social Páginas Novas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarada órgão de utilidade pública municipal, no âmbito do município de Campinas, a Organização Social Páginas Novas, inscrita no Cadastro Nacional da Pessoa Jurídica - CNPJ sob o nº 45.812.940/0001-13, com endereço à Rua Guaiçara, nº 290, no bairro Jardim Itatinga, no município de Campinas - SP, CEP 13052-442.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 24 de setembro de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.626, de 24 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16625",
+   "short": "Lei 16625/2024",
+   "title": "Lei nº 16.625, de 24 de setembro de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55488",
+   "first_law": "lei-2024-16625",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-09-25",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55488/lei_no_16.625-2024.pdf",
+     "sha256": "2d40e854d11fd29edcda2f7eb2a461b1a4c5a40d6a8673da94a7cbd04784fe02",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.625, DE 24 DE SETEMBRO DE 2024 Denomina Rua Fernando Ferreira Izidoro uma via pública do município de Campinas O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Fernando Ferreira Izidoro a Rua 09 do loteamento Residencial Fazenda Lagoa, com início na Rua Roseli dos Santos Pereira (Rua 05) e término na Avenida Vera Lúcia Rapuce Rinaldi (Avenida 02), ambas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 24 de setembro de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.625, de 24 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16624",
+   "short": "Lei 16624/2024",
+   "title": "Lei nº 16.624, de 11 de setembro de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55425",
+   "first_law": "lei-2024-16624",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-09-12",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55425/lei_no_16.624-2024.pdf",
+     "sha256": "3dc6dae0bf8fe15ce1fcae20235bfacc9e07da605f257092759cc26f01d5452d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.624, DE 11 DE SETEMBRO DE 2024 Reconhece, no âmbito do município de Campinas, as festas juninas e quermesses como manifestações culturais municipais O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam reconhecidas, no âmbito do município de Campinas, as festas juninas e quermesses como manifestações culturais municipais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a realização de eventos do segmento cultural das festas juninas, quermesses e demais eventos relacionados em espaços de propriedade privada e em equipamentos públicos da Prefeitura Municipal de Campinas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Compete ao Poder Público assegurar ao segmento cultural das festas juninas, quermesses e demais eventos relacionados a integração do segmento à pauta de trabalho regular dos órgãos da Administração Pública ligados à cultura, submetendo-o às mesmas normas regulatórias aplicadas a segmentos culturais de natureza similar.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Público poderá apoiar a estruturação das festas juninas e das quermesses, no município de Campinas, visando à valorização cultural desse tipo de evento.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Poder Executivo regulamentará esta Lei no que couber.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 11 de setembro de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.624, de 11 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16622",
+   "short": "Lei 16622/2024",
+   "title": "Lei nº 16.622, de 11 de setembro de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55423",
+   "first_law": "lei-2024-16622",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-09-12",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55423/lei_no_16.622-2024.pdf",
+     "sha256": "ea90972f3597090e7a6bac8d3dfd8bf2604612a7de31b846c1d729e994af91d7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.622, DE 11 DE SETEMBRO DE 2024 Revoga a Lei nº 2.200, de 11 de dezembro de 1959, e a Lei nº 13.214, de 21 de dezembro de 2007 O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam revogadas:\nI - a Lei nº 2.200, de 11 de dezembro de 1959;\nII - a Lei nº 13.214, de 21 de dezembro de 2007\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 11 de setembro de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.622, de 11 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16619",
+   "short": "Lei 16619/2024",
+   "title": "Lei nº 16.619, de 10 de setembro de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55401",
+   "first_law": "lei-2024-16619",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-09-11",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55401/lei_no_16.619-2024.pdf",
+     "sha256": "6927381244f3e06ac98aa4588e2fd28e574519cbcf019ee520536bc668fea429",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.619, DE 10 DE SETEMBRO DE 2024 Institui o Dia do Adesguiano e o inclui no calendário oficial de eventos do município de Campinas O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o Dia do Adesguiano, a ser comemorado anualmente no dia 7 de dezembro.\nParágrafo único. O Dia do Adesguiano fica incluído no calendário oficial de eventos do município de Campinas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para os fins desta Lei, consideram-se adesguianos todos os diplomados da Escola Superior de Guerra que realizaram os cursos de Estudos de Política e Estratégia ou equivalentes na Associação dos Diplomados da Escola Superior de Guerra - Adesg.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Dia do Adesguiano poderá ser comemorado com a realização de workshops, feiras, atividades desportivas, reuniões, palestras e seminários, entre outros eventos relacionados aos adesguianos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 10 de setembro de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.619, de 10 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16618",
+   "short": "Lei 16618/2024",
+   "title": "Lei nº 16.618, de 3 de setembro de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55376",
+   "first_law": "lei-2024-16618",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-09-04",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55376/lei_no_16.618-2024.pdf",
+     "sha256": "d4478190ca541d122f0eb7e098516fea761cf7f27172a91e4bcf48d7b4c3efc8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.618, DE 3 DE SETEMBRO DE 2024 Revoga a Lei nº 5.049, de 11 de dezembro de 1980, a Lei nº 5.530, de 11 de dezembro de 1984, a Lei nº 5.616, de 22 de outubro de 1985, a Lei nº 6.804, de 4 de dezembro de 1991, a Lei nº 9.329, de 17 de julho de 1997, a Lei nº 12.712, de 11 de dezembro de 2006, a Lei nº 13.043, de 29 de agosto de 2007, e a Lei nº 13.737, de 4 de dezembro de 2009.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam revogadas:\nI - a Lei nº 5.049, de 11 de dezembro de 1980;\nII - a Lei nº 5.530, de 11 de dezembro de 1984;\nIII - a Lei nº 5.616, de 22 de outubro de 1985;\nIV - a Lei nº 6.804, de 4 de dezembro de 1991;\nV - a Lei nº 9.329, de 17 de julho de 1997;\nVI - a Lei nº 12.712, de 11 de dezembro de 2006;\nVII - a Lei nº 13.043, de 29 de agosto de 2007;\nVIII - a Lei nº 13.737, de 4 de dezembro de 2009.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 03 de setembro de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.618, de 3 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16617",
+   "short": "Lei 16617/2024",
+   "title": "Lei nº 16.617, de 3 de setembro de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55375",
+   "first_law": "lei-2024-16617",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-09-04",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55375/lei_no_16.617-2024.pdf",
+     "sha256": "a3975e9c1396d43b74a18371a6f102d90a7faef15f9e49b78a0d08f8ade1870a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.617, DE 3 DE SETEMBRO DE 2024 Denomina Praça Manoel da Conceição Rodrigues uma praça pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Praça Manoel da Conceição Rodrigues a Praça 03 (Quarteirão 16.798, Código Cartográfico 3441.62.04.0001, com área de 1.075,00m2) do loteamento Vila Joaquim Inácio, situada entre a Avenida Jorge Tibiriçá (Avenida 01), a Avenida Engenheiro Cyro Lustosa (Avenida 02) e a Rua Serafim Piason (Rua 14), no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 03 de setembro de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.617, de 3 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16616",
+   "short": "Lei 16616/2024",
+   "title": "Lei nº 16.616, de 3 de setembro de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55374",
+   "first_law": "lei-2024-16616",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-09-04",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55374/lei_no_16.616-2024.pdf",
+     "sha256": "154e84d937cb7afd47de8d134e40c91dd2670ed60a56af5312f8a8795233a0fa",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.616, DE 3 DE SETEMBRO DE 2024 Institui o Dia Municipal do Patrimônio Cultural Funerário de Campinas, a ser comemorado anualmente no dia 7 de fevereiro.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no calendário oficial de eventos do município de Campinas, o Dia Municipal do Patrimônio Cultural Funerário de Campinas, a ser comemorado anualmente no dia 7 de fevereiro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As despesas com a execução desta Lei correrão por conta de verbas próprias do orçamento.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação. Art. 4º Ficam revogadas as disposições em contrário.\nCampinas, 03 de setembro de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.616, de 3 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16615",
+   "short": "Lei 16615/2024",
+   "title": "Lei nº 16.615, de 3 de setembro de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55373",
+   "first_law": "lei-2024-16615",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-09-04",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55373/lei_no_16.615-2024.pdf",
+     "sha256": "4ef6713578ae5ecd0bf684bc8050268dcaeb5d7bdcf75bdde61b40256442ed0f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.615, DE 3 DE SETEMBRO DE 2024 Institui, no calendário oficial do município de Campinas, o Dia Municipal do Rosário da Virgem Maria.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no calendário oficial do município de Campinas, o Dia Municipal do Rosário da Virgem Maria, a ser comemorado anualmente no dia 7 de outubro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Público municipal poderá apoiar eventos ligados à comemoração da data criada por esta Lei, inclusive autorizando a realização de atividades educativas e culturais.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 03 de setembro de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.615, de 3 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16614",
+   "short": "Lei 16614/2024",
+   "title": "Lei nº 16.614, de 28 de agosto de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55352",
+   "first_law": "lei-2024-16614",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-08-29",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55352/lei_no_16.614-2024.pdf",
+     "sha256": "38b738622a38b3c443b5d75ea9bf55a94d81606357dac228b1172babf31d76a0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.614, DE 28 DE AGOSTO DE 2024 Declara órgão de utilidade pública municipal a associação Amigos do Hospital das Clínicas da Unicamp - Amigos do HC.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarada órgão de utilidade pública municipal, no âmbito do município de Campinas, a associação Amigos do Hospital das Clínicas da Unicamp - Amigos do HC, inscrita no Cadastro Nacional da Pessoa Jurídica - CNPJ sob o número 51.283.432/0001-98 e com sede à Rua Anita Moretzshon, nº 432, Sala 4, Jardim Santana, CEP 13088-603, em Campinas - SP.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 28 de agosto de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.614, de 28 de agosto de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16613",
+   "short": "Lei 16613/2024",
+   "title": "Lei nº 16.613, de 28 de agosto de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55351",
+   "first_law": "lei-2024-16613",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-08-29",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55351/lei_no_16.613-2024.pdf",
+     "sha256": "588e74e3296fb9697fc62af2df66e6876dc44d62e8ff48eaa3da3991e5d8432e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.613, DE 28 DE AGOSTO DE 2024 Denomina vias públicas do loteamento Terras do Friburgo, no município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam estabelecidas as seguintes denominações para as vias públicas descritas, localizadas no loteamento Terras do Friburgo:\nI - Rua Ariosto de Aquino Penedo: Rua 20, com início na Rua Benedito Alves de Oliveira (Rua 06) e término no encontro com a Rua Cleonice Maria Braga Saia (Rua 03);\nII - Rua Aloysio Caetano de Almeida: Rua 07, com início na Rua Benedito Alves de Oliveira (Rua 06) e término no encontro com a Rua 04.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 28 de agosto de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.613, de 28 de agosto de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16612",
+   "short": "Lei 16612/2024",
+   "title": "Lei nº 16.612, de 28 de agosto de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55349",
+   "first_law": "lei-2024-16612",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-08-29",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55349/lei_no_16.612-2024.pdf",
+     "sha256": "92c3df089ffcf49131434bf0b0ce35fc8baa8f273ff192d55f2fdba8398d17f3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.612, DE 28 DE AGOSTO DE 2024 Institui, no município de Campinas, o Dia Municipal do Afoxé Ilê Ogum, a ser comemorado no dia 8 de outubro.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no município de Campinas, o Dia Municipal do Afoxé Ilê Ogum, a ser comemorado anualmente no dia 8 de outubro, em reconhecimento dessa manifestação cultural de rua e manifestação da cultura afro-brasileira, que articula o sagrado, cultos e liturgias com a alegria do Carnaval.\nParágrafo único. O reconhecimento referido no caput se insere na luta por igualdade racial no município de Campinas, contra o racismo cultural e religioso, a qual visa garantir o respeito à diversidade da cultura afro-brasileira.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 28 de agosto de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.612, de 28 de agosto de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2024-00495",
+   "short": "LC 495/2024",
+   "title": "Lei Complementar nº 495, de 28 de agosto de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55347",
+   "first_law": "lc-2024-00495",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-08-29",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55347/lei_complementar_no_495_-_28-08-2024.pdf",
+     "sha256": "a039a6f117589c69917e9cdf29ef2520e6dae93c40014bc1e1ce96c5288bd3ce",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 495, DE 28 DE AGOSTO DE 2024 Autoriza a instalação de pontos para recarga de veículos elétricos em locais públicos.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo municipal autorizado a ceder espaço público para a instalação de pontos para recarga de veículos elétricos, inclusive em parceria com a iniciativa privada e outros órgãos públicos.\nParágrafo único. Nos locais em que for autorizada a instalação dos pontos para recarga, serão criadas vagas rotativas exclusivas para veículos elétricos, sendo permitido estacionar apenas durante o período de recarga.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei Complementar deverá ser regulamentada.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas decorrentes da execução desta Lei Complementar correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei Complementar entra em vigor na data de sua publicação.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Ficam revogadas as disposições em contrário.\nCampinas, 28 de agosto de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 495, de 28 de agosto de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16611",
+   "short": "Lei 16611/2024",
+   "title": "Lei nº 16.611, de 22 de julho de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55221",
+   "first_law": "lei-2024-16611",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-07-23",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55221/lei_no_16.611-2024.pdf",
+     "sha256": "c251536f763f6542a0f8d6b7345c4c383fcdc0ab453ba96c808f83b93b015fa6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.611, DE 22 DE JULHO DE 2024 Autoriza abertura de crédito adicional especial no orçamento de 2024 da Câmara Municipal de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto no orçamento de 2024 da Câmara Municipal de Campinas crédito adicional especial, em conformidade com o inciso II do art. 41 da Lei Federal nº 4.320, de 17 de março de 1964, de acordo com a dotação orçamentária a seguir:\n01.031.3001.4004.3.1.90.07.00 - Contribuição Patronal a Entidades Fechadas de Previdência................................................................................ R$ 30.000,00 Total......................................................…....................................... R$ 30.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A abertura de crédito adicional especial de que trata o art. 1º desta Lei será suportada pela anulação parcial da seguinte dotação:\n01.031.3001.4004.3.3.90.08.00 - Outros Benefícios Assistenciais......R$ 30.000,00 Total............................................................................................... R$ 30.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 22 de julho de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.611, de 22 de julho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16609",
+   "short": "Lei 16609/2024",
+   "title": "Lei nº 16.609, de 16 de julho de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55200",
+   "first_law": "lei-2024-16609",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-07-17",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55200/lei_no_16.609-2024.pdf",
+     "sha256": "afc15dfb25d670444e6f449ce9afb8bcc828b8848b4153f8b11bc7949319ab32",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.609, DE 16 DE JULHO DE 2024 Institui homenagem às vítimas da pandemia de covid-19 no município de Campinas, constituída por um monumento com memorial.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída homenagem às vítimas da pandemia de covid-19 no município de Campinas, constituída por um monumento com memorial.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A definição do formato do monumento referido no art. 1º e a sua execução, bem como o local de sua instalação, ficarão a cargo do Poder Executivo.\nParágrafo único. O Poder Executivo realizará convênios com órgãos públicos ou privados, sem qualquer ônus ao Município, a fim de executar o monumento referido no caput.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 16 de julho de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.609, de 16 de julho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16608",
+   "short": "Lei 16608/2024",
+   "title": "Lei nº 16.608, de 16 de julho de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55199",
+   "first_law": "lei-2024-16608",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-07-17",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55199/lei_no_16.608-2024.pdf",
+     "sha256": "fe122bb1e4ea1dc357d4592dc2eec7528610bdb2643486d4b0aff49adac62f38",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.608, DE 16 DE JULHO DE 2024 Revoga a Lei nº 1.226, de 29 de outubro de 1954, a Lei nº 5.615, de 21 de outubro de 1985, a Lei nº 7.893, de 11 de maio de 1994, e o art. 7º da Lei nº 4.740, de 27 de setembro de 1977.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam revogados:\nI - a Lei nº 1.226, de 29 de outubro de 1954;\nII - a Lei nº 5.615, de 21 de outubro de 1985;\nIII - a Lei nº 7.893, de 11 de maio de 1994;\nIV - o art. 7º da Lei nº 4.740, de 27 de setembro de 1977.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 16 de julho de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.608, de 16 de julho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16607",
+   "short": "Lei 16607/2024",
+   "title": "Lei nº 16.607, de 16 de julho de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55198",
+   "first_law": "lei-2024-16607",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-07-17",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55198/lei_no_16.607-2024.pdf",
+     "sha256": "3987f9ce4c1ac8fe7b93b53a49e363cf130f3c27d612c8c37b9c574f4eeb1ec4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.607, DE 16 DE JULHO DE 2024 Reconhece o município de Campinas como destino turístico pet friendly e dá outras providências.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta Lei reconhece o município de Campinas como destino turístico pet friendly, com o intuito de incentivar e promover o turismo animal.\nParágrafo único. Consideram-se pet friendly os lugares que aceitam animais de estimação em seus interiores.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º São objetivos primordiais desta Lei a promoção do turismo e a valorização do bem-estar animal por meio do incentivo à convivência entre seres humanos e animais em locais públicos e privados, de acordo com as especificidades de cada um.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Poder Executivo fica autorizado a celebrar convênios, ajustes e parcerias com pessoas jurídicas de direito público ou privado, nacionais, estrangeiras ou internacionais, e com pessoas físicas.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Para a obtenção de certificação como destino pet friendly, os lugares interessados deverão atender aos requisitos preestabelecidos pelo Poder Executivo em regulamento próprio.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas decorrentes da implantação desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 16 de julho de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.607, de 16 de julho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16606",
+   "short": "Lei 16606/2024",
+   "title": "Lei nº 16.606, de 16 de julho de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55197",
+   "first_law": "lei-2024-16606",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-07-17",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55197/lei_no_16.606-2024.pdf",
+     "sha256": "50efd5ca9cf7551ca757c995a600345f6deb0f8c6a7d64584b5a97b5875bab77",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.606, DE 16 DE JULHO DE 2024 Institui no calendário oficial do município de Campinas o Dia Municipal do Forró.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído no calendário oficial do município de Campinas o Dia Municipal do Forró, a ser comemorado anualmente no dia 13 de dezembro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Dia Municipal do Forró tem por finalidades:\nI - promover um dos ritmos mais importantes da música popular brasileira;\nII - difundir o trabalho e a lembrança dos grandes cantores, compositores e instrumentistas do gênero;\nIII - criar eventos que enriqueçam o calendário cultural e musical do município de Campinas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os recursos para a execução desta Lei correrão por conta de dotação orçamentária própria, suplementada se necessário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 16 de julho de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.606, de 16 de julho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-16604",
+   "short": "Lei 16604/2024",
+   "title": "Lei nº 16.604, de 16 de julho de 2024",
+   "url": "https://sapl.campinas.sp.leg.br/norma/55195",
+   "first_law": "lei-2024-16604",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-07-17",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55195/lei_no_16.604-2024.pdf",
+     "sha256": "85b7573e11e1f183320418f7a8dd97cf0004d895876eda754bc1a47f50b4d9cf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.604, DE 16 DE JULHO DE 2024 Denomina Praça Aleide Rocha Silva um sistema de lazer do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado Praça Aleide Rocha Silva o Sistema de Lazer 19 (Quarteirão 08146, Código Cartográfico 3164.4117.0001, com área de 4.325,00m²) do loteamento Conjunto Habitacional Padre Anchieta, situado entre a Rua Mauro Roberto dos Santos (Rua 122), a Rua Nossa Senhora do Amparo (Rua 70), a Rua São Judas Tadeu (Rua 121), todas do mesmo loteamento, e a divisa do loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 16 de julho de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.604, de 16 de julho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}

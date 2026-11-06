@@ -1,0 +1,1563 @@
+{
+ "country": {
+  "code": "BR-SP-CAMPINAS",
+  "name": "Campinas",
+  "slug": "brazil-campinas-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Campinas (SAPL)",
+   "email": "sapl@campinas.sp.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Campinas, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.campinas.sp.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Campinas, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.campinas.sp.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Campinas, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.campinas.sp.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "33 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2023-16423": {
+   "label": "Lei nº 16.423, de 12 de julho de 2023",
+   "title": "DENOMINA CORETO AURELUCE SANTOS UM CORETO DE PRAÇA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2023-07-12",
+   "published": "2023-07-13",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53470",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-16422": {
+   "label": "Lei nº 16.422, de 12 de julho de 2023",
+   "title": "DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL O INSTITUTO COMPAIXÃO AQUECE.",
+   "kind": "law",
+   "enacted": "2023-07-12",
+   "published": "2023-07-13",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53469",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-16419": {
+   "label": "Lei nº 16.419, de 6 de julho de 2023",
+   "title": "DENOMINA PRAÇA AFONSO ALVES DE MORAES UM REMANESCENTE DE PRAÇA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2023-07-06",
+   "published": "2023-07-07",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53459",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-16416": {
+   "label": "Lei nº 16.416, de 29 de junho de 2023",
+   "title": "DENOMINA PRAÇA HEITOR SILVA CHICRALA UM SISTEMA DE LAZER DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2023-06-29",
+   "published": "2023-06-30",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53427",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-16415": {
+   "label": "Lei nº 16.415, de 22 de junho de 2023",
+   "title": "DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL A ASSOCIAÇÃO DE PROTEÇÃO ANIMAL DE CAMPINAS OPERACÃO RESGATE. (Texto compilado até a Lei nº 16.507/2023)",
+   "kind": "law",
+   "enacted": "2023-06-22",
+   "published": "2023-06-23",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53399",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-16414": {
+   "label": "Lei nº 16.414, de 21 de junho de 2023",
+   "title": "DENOMINA RUA ALCIDES JOVETTA UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2023-06-21",
+   "published": "2023-06-22",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53391",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-16411": {
+   "label": "Lei nº 16.411, de 19 de junho de 2023",
+   "title": "DENOMINA PRAÇA ALMIRANTE JOSÉ MARTINS DE AGUIAR UMA PRAÇA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2023-06-19",
+   "published": "2023-06-20",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53376",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-16410": {
+   "label": "Lei nº 16.410, de 19 de junho de 2023",
+   "title": "DENOMINA PONTE JOSÉ PEDRO BUENO MILANI UMA PONTE DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2023-06-19",
+   "published": "2023-06-20",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53375",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-16409": {
+   "label": "Lei nº 16.409, de 14 de junho de 2023",
+   "title": "DENOMINA PRAÇA TEN. CEL. MÁRCIO HERDADE UMA PRAÇA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2023-06-14",
+   "published": "2023-06-15",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53357",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-16407": {
+   "label": "Lei nº 16.407, de 14 de junho de 2023",
+   "title": "DENOMINA RUA MARIA ROSA DADALTO DOS SANTOS UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2023-06-14",
+   "published": "2023-06-15",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53355",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-16406": {
+   "label": "Lei nº 16.406, de 13 de junho de 2023",
+   "title": "INSTITUI, NO CALENDÁRIO OFICIAL DO MUNICÍPIO DE CAMPINAS, O DIA DO AIKIDO.",
+   "kind": "law",
+   "enacted": "2023-06-13",
+   "published": "2023-06-14",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53351",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2023-00419": {
+   "label": "Lei Complementar nº 419, de 13 de junho de 2023",
+   "title": "DISPÕE SOBRE A CONCESSÃO DO AUXÍLIO MORADIA AOS MÉDICOS VINCULADOS AOS PROGRAMAS DE RESIDÊNCIA MÉDICA DA SECRETARIA MUNICIPAL DE SAÚDE DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2023-06-13",
+   "published": "2023-06-14",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53349",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-16404": {
+   "label": "Lei nº 16.404, de 12 de junho de 2023",
+   "title": "DENOMINA PRAÇA ARMENIO BENEDICTO DA SILVA UMA PRAÇA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2023-06-12",
+   "published": "2023-06-13",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53343",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-16403": {
+   "label": "Lei nº 16.403, de 5 de junho de 2023",
+   "title": "INSTITUI NO CALENDÁRIO OFICIAL DO MUNICÍPIO DE CAMPINAS EVENTO DENOMINADO \"31 DIAS DE ORAÇÃO POR CAMPINAS\".",
+   "kind": "law",
+   "enacted": "2023-06-05",
+   "published": "2023-06-06",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53323",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-16402": {
+   "label": "Lei nº 16.402, de 24 de maio de 2023",
+   "title": "DENOMINA PRAÇA JACKSON RODRIGO PINTO DO AMARAL UM REMANESCENTE DE PRAÇA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2023-05-24",
+   "published": "2023-05-25",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53302",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-16401": {
+   "label": "Lei nº 16.401, de 24 de maio de 2023",
+   "title": "INSTITUI, NO CALENDÁRIO OFICIAL DO MUNICÍPIO DE CAMPINAS, O DIA DO PROCURADOR DO MUNICÍPIO.",
+   "kind": "law",
+   "enacted": "2023-05-24",
+   "published": "2023-05-25",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53301",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-16400": {
+   "label": "Lei nº 16.400, de 24 de maio de 2023",
+   "title": "DENOMINA PRAÇA JOSÉ LACERDA NUNES UM SISTEMA DE LAZER DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2023-05-24",
+   "published": "2023-05-25",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53300",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-16399": {
+   "label": "Lei nº 16.399, de 24 de maio de 2023",
+   "title": "DENOMINA PRAÇA CABO PM SIMÃO PEDRO RIBEIRO DE QUEIROZ UM REMANESCENTE DE PRAÇA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2023-05-24",
+   "published": "2023-05-25",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53299",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-16398": {
+   "label": "Lei nº 16.398, de 24 de maio de 2023",
+   "title": "DENOMINA RUA ULISSES DOS SANTOS UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2023-05-24",
+   "published": "2023-05-25",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53298",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-16397": {
+   "label": "Lei nº 16.397, de 24 de maio de 2023",
+   "title": "DENOMINA PRAÇA ANA SABATTINO RUIZ UM SISTEMA DE LAZER DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2023-05-24",
+   "published": "2023-05-25",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53297",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-16396": {
+   "label": "Lei nº 16.396, de 24 de maio de 2023",
+   "title": "DENOMINA PRAÇA ALBINO ANTONIO COELHO UMA PRAÇA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2023-05-24",
+   "published": "2023-05-25",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53296",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-16395": {
+   "label": "Lei nº 16.395, de 24 de maio de 2023",
+   "title": "DENOMINA PRAÇA DANIEL PINTO DE SOUZA O REMANESCENTE DE UMA PRAÇA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2023-05-24",
+   "published": "2023-05-25",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53295",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-16394": {
+   "label": "Lei nº 16.394, de 24 de maio de 2023",
+   "title": "DENOMINA PRAÇA OLÍVIO SIMÕES DA FONSECA UM SISTEMA DE LAZER DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2023-05-24",
+   "published": "2023-05-25",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53293",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-16393": {
+   "label": "Lei nº 16.393, de 24 de maio de 2023",
+   "title": "AUTORIZA O PODER EXECUTIVO A UTILIZAR RECURSOS ORÇAMENTÁRIOS PARA AUMENTO DE CAPITAL PARA INVESTIMENTOS DAS CENTRAIS DE ABASTECIMENTO DE CAMPINAS S/A - CEASA CAMPINAS.",
+   "kind": "law",
+   "enacted": "2023-05-24",
+   "published": "2023-05-25",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53292",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-16392": {
+   "label": "Lei nº 16.392, de 19 de maio de 2023",
+   "title": "DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL A ASSOCIAÇÃO ESPORTIVA ITAJAÍ",
+   "kind": "law",
+   "enacted": "2023-05-19",
+   "published": "2023-05-22",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53278",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-16390": {
+   "label": "Lei nº 16.390, de 16 de maio de 2023",
+   "title": "ALTERA A LEI Nº 14.453, DE 23 DE OUTUBRO DE 2012, QUE DISPÕE SOBRE A CRIAÇÃO DO PROGRAMA HORTA ESCOLAR NAS INSTITUIÇÕES DE ENSINO DO MUNICÍPIO DE CAMPINAS, PARA RECOMENDAR O CULTIVO E O CONSUMO DE ORA-PRO-NÓBIS (PERESKIA ACULEATA) NAS ESCOLAS MUNICIPAIS, BEM COMO A DIVULGAÇÃO DE INFORMAÇÕES SOBRE A PLANTA.",
+   "kind": "law",
+   "enacted": "2023-05-16",
+   "published": "2023-05-17",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53257",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-16389": {
+   "label": "Lei nº 16.389, de 16 de maio de 2023",
+   "title": "INSTITUI O DIA MUNICIPAL DE LUTA DA PESSOA COM DEFICIÊNCIA, A SER CELEBRADO ANUALMENTE NO DIA 21 DE SETEMBRO.",
+   "kind": "law",
+   "enacted": "2023-05-16",
+   "published": "2023-05-17",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53256",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-16388": {
+   "label": "Lei nº 16.388, de 12 de maio de 2023",
+   "title": "DENOMINA PRAÇA RAUL TOLEDO CARDOSO UMA PRAÇA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2023-05-12",
+   "published": "2023-05-15",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53244",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-16387": {
+   "label": "Lei nº 16.387, de 12 de maio de 2023",
+   "title": "INSTITUI, NO CALENDÁRIO OFICIAL DO MUNICÍPIO DE CAMPINAS, O MÊS JOGO DA FAMÍLIA.",
+   "kind": "law",
+   "enacted": "2023-05-12",
+   "published": "2023-05-15",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53243",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-16386": {
+   "label": "Lei nº 16.386, de 12 de maio de 2023",
+   "title": "DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL A TOCA DE ASSIS IRMÃOS.",
+   "kind": "law",
+   "enacted": "2023-05-12",
+   "published": "2023-05-15",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53242",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-16385": {
+   "label": "Lei nº 16.385, de 12 de maio de 2023",
+   "title": "DENOMINA CENTRO DE EDUCAÇÃO INFANTIL SEBASTIÃO SANDES GUIMARÃES UM CENTRO DE EDUCAÇÃO INFANTIL DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2023-05-12",
+   "published": "2023-05-15",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53241",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-16384": {
+   "label": "Lei nº 16.384, de 12 de maio de 2023",
+   "title": "DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL O INSTITUTO DE FORMAÇÃO CYGNUS.",
+   "kind": "law",
+   "enacted": "2023-05-12",
+   "published": "2023-05-15",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53240",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-16383": {
+   "label": "Lei nº 16.383, de 12 de maio de 2023",
+   "title": "DENOMINA PRAÇA MARIA JOSEFA DA SILVA UM SISTEMA DE LAZER DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2023-05-12",
+   "published": "2023-05-15",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53239",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2023-16423",
+   "short": "Lei 16423/2023",
+   "title": "Lei nº 16.423, de 12 de julho de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53470",
+   "first_law": "lei-2023-16423",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-07-13",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/53470/53470_texto_integral.pdf",
+     "sha256": "beff56f99884ea82ded5fb13a98d77dacba22d55ea5082cdcacc5df9fb159ce2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº16.423, DE 12 DE JULHO DE 2023 Denomina Coreto Aureluce Santos um coreto de praça pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado Coreto Aureluce Santos o coreto da Praça Corrêa de Lemos, localizada na esquina da Rua Dr. Salles Oliveira com a Rua São Carlos, na Vila Industrial.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 12 de julho de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.423, de 12 de julho de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-16422",
+   "short": "Lei 16422/2023",
+   "title": "Lei nº 16.422, de 12 de julho de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53469",
+   "first_law": "lei-2023-16422",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-07-13",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/53469/53469_texto_integral.pdf",
+     "sha256": "67957699c3111cf0e03d1fd0f5edd5fae0dcf2fce308655748b3f4860f64f92e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.422, DE 12 DE JULHO DE 2023 Declara órgão de utilidade pública municipal o Instituto Compaixão Aquece.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarado órgão de utilidade pública municipal o Instituto Compaixão Aquece, inscrito no Cadastro Nacional da Pessoa Jurídica - CNPJ sob o número 39.963.603/0001-24, com endereço na Rua Doutor Sales de Oliveira, nº 653, CEP 13035-270, Vila Industrial, município de Campinas, estado de São Paulo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 12 de julho de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.422, de 12 de julho de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-16419",
+   "short": "Lei 16419/2023",
+   "title": "Lei nº 16.419, de 6 de julho de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53459",
+   "first_law": "lei-2023-16419",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-07-07",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/53459/53459_texto_integral.pdf",
+     "sha256": "341e49dd903d1c8e923a09f005b54d452427851d02dc2b3a2703e7f220412a98",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.419, DE 6 DE JULHO DE 2023 Denomina Praça Afonso Alves de Moraes um remanescente de praça pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado Praça Afonso Alves de Moraes o remanescente da Praça 04 do loteamento Jardim Novo Campos Elíseos - 2ª Parte (Quarteirão 09253, Código Cartográfico 3431.5385.0002, com área de 6.473,00m²), localizado entre a Rua Irmão Elias David (Rua 06), a Rua Francisco Pessini (Rua 15), a Rua Dom Oscar Romero (Rua 09) e parte da Praça 04, todas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 06 de julho de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.419, de 6 de julho de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-16416",
+   "short": "Lei 16416/2023",
+   "title": "Lei nº 16.416, de 29 de junho de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53427",
+   "first_law": "lei-2023-16416",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-06-30",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/53427/53427_texto_integral.pdf",
+     "sha256": "08041df3a29bebcd5b3150d8ca0dfcbc4ba4d54d85b93563f4f7f1f6a125d968",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.416, DE 29 DE JUNHO DE 2023 Denomina Praça Heitor Silva Chicrala um sistema de lazer do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado Praça Heitor Silva Chicrala o Sistema de Lazer 01 (Quarteirão 16898, Código Cartográfico 3262.5262.0001, com área de 3.326,31m²) do loteamento Alphaville Dom Pedro 3, situado entre a Rua José Rodrigues de Oliveira (Rua 03) e a Rua Yolanda Eny Fusco Torino (Rua 04), ambas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 29 de junho de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.416, de 29 de junho de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-16415",
+   "short": "Lei 16415/2023",
+   "title": "Lei nº 16.415, de 22 de junho de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53399",
+   "first_law": "lei-2023-16415",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-06-23",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/53399/53399_texto_integral.pdf",
+     "sha256": "d974bb8d2717208862e6fc2e3ef9bb824ba8b5eb577bbc1b4cd09f7db6e36372",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.415, DE 22 DE JUNHO DE 2023 (Texto compilado até a Lei nº 16.507/2023) Declara órgão de utilidade pública municipal a Associação de Proteção Animal de Campinas Operação Resgate.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarada órgão de utilidade pública municipal, no âmbito do município de Campinas, a Associação de Proteção Animal de Campinas Operacão Resgate, inscrita no Cadastro Nacional da Pessoa Jurídica - CNPJ sob o número 26.397.089/0001-65, com endereço na Rua Dona Ana Gonzaga, nº 337, bairro Taquaral, em Campinas-SP, CEP 13076-140. (Nova Redação dada pela Lei nº 16.507/2023)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 22 de junho de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.415, de 22 de junho de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-16414",
+   "short": "Lei 16414/2023",
+   "title": "Lei nº 16.414, de 21 de junho de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53391",
+   "first_law": "lei-2023-16414",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-06-22",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/53391/53391_texto_integral.pdf",
+     "sha256": "a4760f3f41940d32ecb223650a5cf66596018f90029a4695dce1bcc8bb694f25",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.414, DE 21 DE JUNHO DE 2023 Denomina Rua Alcides Jovetta uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Alcides Jovetta a rua marginal à Rodovia Anhanguera (SP-330) do loteamento Chácaras São Martinho, com início na Rua Antonio Pinto de Souza e término na Rua Emilia Serra Otranto, ambas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 21 de junho de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.414, de 21 de junho de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-16411",
+   "short": "Lei 16411/2023",
+   "title": "Lei nº 16.411, de 19 de junho de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53376",
+   "first_law": "lei-2023-16411",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-06-20",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/53376/53376_texto_integral.pdf",
+     "sha256": "608ba2c28830ddb7e96f7496239ed50355939bbab537097097720badec3365de",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.411, DE 19 DE JUNHO DE 2023 Denomina Praça Almirante José Martins de Aguiar uma praça pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Praça Almirante José Martins de Aguiar a Praça 02 (Quadra A1, Quarteirão 11360, Código Cartográfico 4152.4354.2116, com área de 1.619,63m²) do loteamento Residencial Entre Verdes, no distrito de Sousas, situada entre a Rua Odir de Carvalho Lima (Rua 25), o lote 01 da Quadra D1, a Praça 01 e o lote 01 da Quadra A1, todos no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 19 de junho de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.411, de 19 de junho de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-16410",
+   "short": "Lei 16410/2023",
+   "title": "Lei nº 16.410, de 19 de junho de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53375",
+   "first_law": "lei-2023-16410",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-06-20",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/53375/53375_texto_integral.pdf",
+     "sha256": "cfa6594f87cd22d52350ba91de52b85c741fa5b6a0e69965d042e348884ca30d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.410, DE 19 DE JUNHO DE 2023 Denomina Ponte José Pedro Bueno Milani uma ponte do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Ponte José Pedro Bueno Milani a ponte de domínio da Municipalidade, situada no Distrito de Joaquim Egídio, que se inicia na Estrada Municipal Dona Isabel Fragoso Ferrão (CAM 127) e termina na divisa dos municípios de Campinas e Valinhos, transpondo o Rio Atibaia.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 19 de junho de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.410, de 19 de junho de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-16409",
+   "short": "Lei 16409/2023",
+   "title": "Lei nº 16.409, de 14 de junho de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53357",
+   "first_law": "lei-2023-16409",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-06-15",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/53357/53357_texto_integral.pdf",
+     "sha256": "053ebb1404482d860ac8f5107ed3a9336674a00348699aadefff1b2da6c36337",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.409, DE 14 DE JUNHO DE 2023 Denomina Praça Ten. Cel. Márcio Herdade uma praça pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Praça Ten. Cel. Márcio Herdade a Praça 05 (Quarteirão 16968, Código Cartográfico 3413.6179.0001, com área de 450,00m²) do loteamento Chácara Cnêo, situada entre a Rua Sud Mennuci (Rua 03), a Avenida Brigadeiro Rafael Tobias de Aguiar e a divisa do loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 14 de junho de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.409, de 14 de junho de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-16407",
+   "short": "Lei 16407/2023",
+   "title": "Lei nº 16.407, de 14 de junho de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53355",
+   "first_law": "lei-2023-16407",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-06-15",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/53355/53355_texto_integral.pdf",
+     "sha256": "4dfe9057649a80a63fb38780101b438d9bb2a4b794de65bd3da3742efcf5fddc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.407, DE 14 DE JUNHO DE 2023 Denomina Rua Maria Rosa Dadalto dos Santos uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Maria Rosa Dadalto dos Santos a Rua 08 do loteamento Residencial Fazenda Lagoa, com início na Avenida Vera Lúcia Rapuce Rinaldi (Avenida 02) e término na Rua Josefina Umbelina Santos (Rua 07), ambas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 14 de junho de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.407, de 14 de junho de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-16406",
+   "short": "Lei 16406/2023",
+   "title": "Lei nº 16.406, de 13 de junho de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53351",
+   "first_law": "lei-2023-16406",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-06-14",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/53351/53351_texto_integral.pdf",
+     "sha256": "337b743ff0b78d04f826bc299705e6239b2681f5f9b29e88cdb7a5d46f8020ee",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.406, DE 13 DE JUNHO DE 2023 Institui, no calendário oficial do município de Campinas, o Dia do Aikido.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no calendário oficial do município de Campinas, o Dia do Aikido, a ser comemorado anualmente em 26 de abril.\nParágrafo único. O aikido é uma arte marcial que tem como um de seus pilares o princípio da harmonia, se volta para a defesa pessoal e tem uma vertente de competição.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo regulamentará esta Lei naquilo que couber.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 13 de junho de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.406, de 13 de junho de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2023-00419",
+   "short": "LC 419/2023",
+   "title": "Lei Complementar nº 419, de 13 de junho de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53349",
+   "first_law": "lc-2023-00419",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-06-14",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/53349/53349_texto_integral.pdf",
+     "sha256": "7d0a7938a6c99c8c9c3e79f01c6b64163f22e227f9a1b314a4608f59c017aa51",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 419, DE 13 DE JUNHO DE 2023 Dispõe sobre a concessão de auxílio-moradia aos médicos vinculados aos programas de residência médica da Secretaria Municipal de Saúde do Município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Poder Executivo fica autorizado, em observância ao estabelecido na Lei Federal nº 6.932, de 7 de julho de 1981, e em suas alterações, a conceder auxílio-moradia aos médicos residentes vinculados aos programas de residência médica da Secretaria Municipal de Saúde do Município de Campinas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O auxílio-moradia corresponderá ao percentual de 10% (dez por cento) sobre o valor da bolsa de residência médica estabelecida pelo Ministério da Educação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O auxílio-moradia não é devido a residentes que realizem campo de prática nas unidades da Secretaria Municipal de Saúde vinculados a programas de residência de outras instituições, registrados em Cadastro Nacional da Pessoa Jurídica - CNPJ diverso do registro da Secretaria Municipal de Saúde.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei Complementar não se aplica aos residentes do Programa Mais Médicos Campineiro, regido pela Lei nº 15.779, de 24 de junho de 2019, e sua regulamentação.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas decorrentes da aplicação desta Lei Complementar correrão à conta de dotações consignadas no orçamento vigente, suplementadas se necessário.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Ficam revogadas as disposições em contrário.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Este Lei Complementar entra em vigor na data de sua publicação.\nCampinas, 13 de junho de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 419, de 13 de junho de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-16404",
+   "short": "Lei 16404/2023",
+   "title": "Lei nº 16.404, de 12 de junho de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53343",
+   "first_law": "lei-2023-16404",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-06-13",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/53343/53343_texto_integral.pdf",
+     "sha256": "d03902d1ebdca79d40b67e4db0ff15742ecb448ec26100dd50a7a79eade31fc4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.404, DE 12 DE JUNHO DE 2023 Denomina Praça Armenio Benedicto da Silva uma praça do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Praça Armenio Benedicto da Silva a Praça 03 (Quarteirão 10845, Código Cartográfico 3433.1468.0001, com área de 250,00m2) do loteamento Jardim Santa Lúcia - 2ª Parte, situada entre a Rua da Padroeira (Rua 24), a Rua Madre Teresa de Calcutá (Rua 46), a Rua Santa Maria Madalena Postel (Rua 23) e a Rua Madre Maria Teodora de Voiron (Rua 47), todas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 12 de junho de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.404, de 12 de junho de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-16403",
+   "short": "Lei 16403/2023",
+   "title": "Lei nº 16.403, de 5 de junho de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53323",
+   "first_law": "lei-2023-16403",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-06-06",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/53323/53323_texto_integral.pdf",
+     "sha256": "3029a1a87bb6ff1129926ad7beba7b51b76d5ecdf842adb448fab7f28f84b65a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.403, DE 5 DE JUNHO DE 2023 Institui no calendário oficial do Município de Campinas evento denominado \"31 dias de oração por Campinas\" O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído no calendário oficial do Município de Campinas evento denominado \"31 dias de oração por Campinas\", a ser comemorado anualmente no decorrer do mês de julho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Público municipal poderá apoiar atividades ligadas à comemoração do evento instituído por esta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Ficam revogadas as disposições em contrário.\nCampinas, 05 de junho de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.403, de 5 de junho de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-16402",
+   "short": "Lei 16402/2023",
+   "title": "Lei nº 16.402, de 24 de maio de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53302",
+   "first_law": "lei-2023-16402",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-25",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/53302/53302_texto_integral.pdf",
+     "sha256": "8bd496cce5efcc0db002d4ff3ea90bbab73b204c7de081b2b90507266649ffca",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.402, DE 24 DE MAIO DE 2023 Denomina Praça Jackson Rodrigo Pinto do Amaral um remanescente de praça pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado Praça Jackson Rodrigo Pinto do Amaral o remanescente da Praça 06 (Quarteirão 08926, Código Cartográfico 5231.2267.0003, com área de 2.231,27m²) do loteamento Jardim São Domingos, situado entre a Avenida Maria Benedita de Lima (Avenida 03), a Rua José Perdomo (Rua 21) e a divisa do loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 24 de maio de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.402, de 24 de maio de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-16401",
+   "short": "Lei 16401/2023",
+   "title": "Lei nº 16.401, de 24 de maio de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53301",
+   "first_law": "lei-2023-16401",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-25",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/53301/53301_texto_integral.pdf",
+     "sha256": "6f8e247b62804426790c5b0fb430fcf5ac6e597e340e0fea87eb7ec5c32ba8bf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.401, DE 24 DE MAIO DE 2023 Institui, no calendário oficial do município de Campinas, o Dia do Procurador do Município.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no calendário oficial do município de Campinas, o Dia do Procurador do Município, a ser celebrado anualmente no dia 7 de março.\nParágrafo único. O Dia do Procurador do Município destina-se a reconhecer o mérito da advocacia pública no fortalecimento do sistema de defesa do Município e dos interesses da coletividade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 24 de maio de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.401, de 24 de maio de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-16400",
+   "short": "Lei 16400/2023",
+   "title": "Lei nº 16.400, de 24 de maio de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53300",
+   "first_law": "lei-2023-16400",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-25",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/53300/53300_texto_integral.pdf",
+     "sha256": "f04df20a1b1381224e4a5c35ac0d0ea2abcb652bbdb38ef229a4e4eb9b43ac5a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.400, DE 24 DE MAIO DE 2023 Denomina Praça José Lacerda Nunes um sistema de lazer do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado Praça José Lacerda Nunes o Sistema de Lazer 02 (Quarteirão 17392, Código Cartográfico 3362.1301.0172, com área de 3.653,33m²) do loteamento Residencial Fazenda Lagoa, situado entre a Rua Heleni de Araujo Lalier (Rua 06), a Avenida Vera Lúcia Rapuce Rinaldi (Avenida 02), uma rotatória e uma área institucional (equipamento público comunitário), todas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 24 de maio de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.400, de 24 de maio de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-16399",
+   "short": "Lei 16399/2023",
+   "title": "Lei nº 16.399, de 24 de maio de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53299",
+   "first_law": "lei-2023-16399",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-25",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/53299/53299_texto_integral.pdf",
+     "sha256": "48b3047a193b8cd282e541714de97f31825dde4be03db1b58993952c499d5323",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.399, DE 24 DE MAIO DE 2023 Denomina Praça Cabo PM Simão Pedro Ribeiro de Queiroz um remanescente de praça pública do município de Campinas O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado Praça Cabo PM Simão Pedro Ribeiro de Queiroz o remanescente de praça sem designação identificado pelo Código Cartográfico 3254.3113.0044 (Quarteirão 08929) e com área de 1.441,00m² do loteamento Vila Presidente Costa e Silva, situado entre a Rua dos Piratinins (Rua 43), a Rua dos Maracatins (Rua 40 e Rua 41), a Rua dos Parecis (Rua 44) e divisa do loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 24 de maio de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.399, de 24 de maio de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-16398",
+   "short": "Lei 16398/2023",
+   "title": "Lei nº 16.398, de 24 de maio de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53298",
+   "first_law": "lei-2023-16398",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-25",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/53298/53298_texto_integral.pdf",
+     "sha256": "a02ab8de7187d30801f3e88093da40a29822c4ea6e7f8dff3e36e1b15ee57ea4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.398, DE 24 DE MAIO DE 2023 Denomina Rua Ulisses dos Santos uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Ulisses dos Santos a rotatória de forma semicircular do loteamento Residencial Fazenda Lagoa, com início na Avenida Vera Lúcia Rapuce Rinaldi (Avenida 02), junto à Avenida Sebastião Siecola Leão (Avenida 01), e término na Avenida Vera Lúcia Rapuce Rinaldi (Avenida 02), junto ao Sistema de Lazer 02, todos no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 24 de maio de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.398, de 24 de maio de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-16397",
+   "short": "Lei 16397/2023",
+   "title": "Lei nº 16.397, de 24 de maio de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53297",
+   "first_law": "lei-2023-16397",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-25",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/53297/53297_texto_integral.pdf",
+     "sha256": "0844cf3a4557d1e02ec12d43db4afd51cd1a1148ad54aa526895302ffe092ae0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.397, DE 24 DE MAIO DE 2023 Denomina Praça Ana Sabattino Ruiz um sistema de lazer do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado Praça Ana Sabattino Ruiz o Sistema de Lazer 05 (Quarteirão 17550, Código Cartográfico 3342.5271.5023, com área de 27.700,90m²) do loteamento Residencial Bela Aliança, tendo como confrontantes a Área Verde 3, a Rua Parque Nacional da Serra do Itajaí (Rua 44), a Área Institucional 06, mata e a divisa do loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 24 de maio de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.397, de 24 de maio de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-16396",
+   "short": "Lei 16396/2023",
+   "title": "Lei nº 16.396, de 24 de maio de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53296",
+   "first_law": "lei-2023-16396",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-25",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/53296/53296_texto_integral.pdf",
+     "sha256": "2910d4da6d643fd2862f9459dfacc06d27b467a56c163de41bd48f62810e25be",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.396, DE 24 DE MAIO DE 2023 Denomina Praça Albino Antonio Coelho uma praça do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Praça Albino Antonio Coelho a Praça 9 (Quarteirão 16082, Código Cartográfico 3262.2105.0553, com área de 7.753,93m²) do loteamento Mont Blanc Residence, situada entre a Rua Gilberto Blattner (Rua 6), a Rua Ruth Correa Leite Cardoso (Rua 8) e a Quadra I do mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 24 de maio de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.396, de 24 de maio de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-16395",
+   "short": "Lei 16395/2023",
+   "title": "Lei nº 16.395, de 24 de maio de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53295",
+   "first_law": "lei-2023-16395",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-25",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/53295/53295_texto_integral.pdf",
+     "sha256": "1c89ea21b1dc9bbc429041f64e2b1fcd1fd9fa1d10215cb9fcc05aa52f66eaa3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.395, DE 24 DE MAIO DE 2023 Denomina Praça Daniel Pinto de Souza o remanescente de uma praça pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado Praça Daniel Pinto de Souza o remanescente da Praça 01 (Quarteirão 9089, Código Cartográfico 3362.2224.0001, com área de 9.433,64m²) do loteamento Jardim Shangai, situado entre a Rua Norberto Lopes (Rua 05) e a divisa do loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 24 de maio de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.395, de 24 de maio de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-16394",
+   "short": "Lei 16394/2023",
+   "title": "Lei nº 16.394, de 24 de maio de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53293",
+   "first_law": "lei-2023-16394",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-25",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/53293/53293_texto_integral.pdf",
+     "sha256": "d077d8ee1b0a2f4e55ce29cc5c7d9f26751e08d9c66049defaddb2e79d85b5da",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.394, DE 24 DE MAIO DE 2023 Denomina Praça Olívio Simões da Fonseca um sistema de lazer do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado Praça Olívio Simões da Fonseca o Sistema de Lazer 03 (Quarteirão 17360, Código Cartográfico 3432.21.48.0648, com área de 817,66m²) do loteamento Villa Garden, situado entre a Rua Espírito Santo (Rua 03), a Área Institucional 03 (Equipamento Público Urbano) e a Área Verde 02, todos no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 24 de maio de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.394, de 24 de maio de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-16393",
+   "short": "Lei 16393/2023",
+   "title": "Lei nº 16.393, de 24 de maio de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53292",
+   "first_law": "lei-2023-16393",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-25",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/53292/53292_texto_integral.pdf",
+     "sha256": "31f740b254caca0d933b0fd4d37a4eede8f12091c1bd3a50709840c0856ec32e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.393, DE 24 DE MAIO DE 2023 Autoriza o Poder Executivo a utilizar recursos orçamentários para aumento do capital para investimentos das Centrais de Abastecimento de Campinas S.A. - Ceasa/Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a utilizar recursos orçamentários no valor de R$ 10.000.000,00 (dez milhões de reais) para aumento do capital para investimentos das Centrais de Abastecimento de Campinas S.A. - Ceasa/Campinas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As despesas decorrentes da execução desta Lei correrão por conta de dotações do orçamento vigente, suplementadas se necessário.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Ficam revogadas as disposições em contrário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 24 de maio de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.393, de 24 de maio de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-16392",
+   "short": "Lei 16392/2023",
+   "title": "Lei nº 16.392, de 19 de maio de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53278",
+   "first_law": "lei-2023-16392",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-22",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/53278/53278_texto_integral.pdf",
+     "sha256": "27956f0ed393de8cb26500343763a035e2788804e93c50e4ed6799502bd8cb94",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.392, DE 19 DE MAIO DE 2023 Declara órgão de utilidade pública municipal a Associação Esportiva Itajaí O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarada órgão de utilidade pública municipal a Associação Esportiva Itajaí, inscrita no Cadastro Nacional da Pessoa Jurídica - CNPJ sob o nº 43.869.484/0001- 12 e localizada no município de Campinas-SP, à Rua Paulo Gliwkoff, 112, Parque Itajaí, CEP 13058-023.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 19 de maio de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.392, de 19 de maio de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-16390",
+   "short": "Lei 16390/2023",
+   "title": "Lei nº 16.390, de 16 de maio de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53257",
+   "first_law": "lei-2023-16390",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-17",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/53257/53257_texto_integral.pdf",
+     "sha256": "1117594df993e0ab00595a286f2bd0ca23bc97bd7defd75638894b9efc24b913",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.390, DE 16 DE MAIO DE 2023 Altera a Lei nº 14.453, de 23 de outubro de 2012, que dispõe sobre a criação do Programa Horta Escolar nas instituições de ensino do Município de Campinas, para recomendar o cultivo e o consumo de ora-pro-nóbis (Pereskia aculeata) nas escolas municipais, bem como a divulgação de informações sobre a planta.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam acrescidos os arts. 4º-A e 4º-B à Lei nº 14.453, de 23 de outubro de 2012, com a seguinte redação:\n\"Art. 4º-A São recomendados o cultivo de ora-pro-nóbis (Pereskia aculeata) pelas escolas municipais de Campinas que possuem horta, bem como a inclusão da planta no cardápio da merenda escolar, sob a coordenação da equipe de nutricionistas do Programa Municipal de Alimentação Escolar do município de Campinas. Parágrafo único. As escolas municipais que optarem por cultivar ora-pro-nóbis devem atentar para o risco de acidentes em seu manuseio, devido aos espinhos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º-B É recomendado aos órgãos responsáveis que divulguem à comunidade escolar e à população em geral informações sobre o correto cultivo, os usos e os benefícios do ora-pro-nóbis.\"\nArt. 2º Esta Lei entra em vigor na data de sua publicação.\nArt. 3º O Executivo regulamentará esta Lei no que couber.\nCampinas, 16 de maio de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.390, de 16 de maio de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-16389",
+   "short": "Lei 16389/2023",
+   "title": "Lei nº 16.389, de 16 de maio de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53256",
+   "first_law": "lei-2023-16389",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-17",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/53256/53256_texto_integral.pdf",
+     "sha256": "e230c2979c81f5de48f826feb906d6fd50e40ed4fca41eba8e34a4a898cf55aa",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.389, DE 16 DE MAIO DE 2023 Institui o Dia Municipal de Luta da Pessoa com Deficiência, a ser celebrado anualmente no dia 21 de setembro.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o Dia Municipal de Luta da Pessoa com Deficiência, a ser celebrado anualmente no dia 21 de setembro.\nParágrafo único. O Dia Municipal de Luta da Pessoa com Deficiência integrará o calendário oficial do município de Campinas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 16 de maio de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.389, de 16 de maio de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-16388",
+   "short": "Lei 16388/2023",
+   "title": "Lei nº 16.388, de 12 de maio de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53244",
+   "first_law": "lei-2023-16388",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-15",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/53244/53244_texto_integral.pdf",
+     "sha256": "3e23611b574307802741cffbd09678518b43f94396145b89dd3d378b0dee6fbe",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.388, DE 12 DE MAIO DE 2023 Denomina Praça Raul Toledo Cardoso uma praça pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Praça Raul Toledo Cardoso a Praça 10 (Quadra C, Quarteirão 17.419, Código Cartográfico 3262.1158.1541, com área de 322,96m²) do loteamento Residencial Arborais, situada entre a Rua Dr. Edison Barsanti (Rua 01), a Rua Nilton Sérgio Alves Gatto (Rua 02) e o lote 01, todos no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 12 de maio de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.388, de 12 de maio de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-16387",
+   "short": "Lei 16387/2023",
+   "title": "Lei nº 16.387, de 12 de maio de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53243",
+   "first_law": "lei-2023-16387",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-15",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/53243/53243_texto_integral.pdf",
+     "sha256": "3f9d17506adafd54f4ac1061825381f3f57db4f00922777f652dbfe371114036",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.387, DE 12 DE MAIO DE 2023 Institui, no calendário oficial do município de Campinas, o Mês Jogo da Família.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no calendário oficial do município de Campinas, o Mês Jogo da Família, a ser comemorado anualmente entre a última quinzena do mês de novembro e a primeira quinzena do mês de dezembro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º No Mês Jogo da Família, será realizada partida de futebol com o objetivo de arrecadar alimentos não perecíveis para o programa Banco Municipal de Alimentos de Campinas, para posterior doação a famílias carentes.\nParágrafo único. A organização da partida de futebol referida neste artigo poderá ser realizada, de forma facultativa, pela sociedade civil, bem como pela iniciativa privada.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Município poderá regulamentar esta Lei no que couber.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 12 de maio de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.387, de 12 de maio de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-16386",
+   "short": "Lei 16386/2023",
+   "title": "Lei nº 16.386, de 12 de maio de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53242",
+   "first_law": "lei-2023-16386",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-15",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/53242/53242_texto_integral.pdf",
+     "sha256": "e775072666269ad368febefebc9b3c6f5b79c760b474d60c24ec0a25407376b0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.386, DE 12 DE MAIO DE 2023 Declara órgão de utilidade pública municipal a Toca de Assis Irmãos O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarada órgão de utilidade pública municipal a Toca de Assis Irmãos, inscrita no Cadastro Nacional da Pessoa Jurídica - CNPJ sob o número 34.100.109/0001-12.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 12 de maio de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.386, de 12 de maio de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-16385",
+   "short": "Lei 16385/2023",
+   "title": "Lei nº 16.385, de 12 de maio de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53241",
+   "first_law": "lei-2023-16385",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-15",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/53241/53241_texto_integral.pdf",
+     "sha256": "2affb7e0b4b62c581628bb96ff206d288d9348b12ef3c5bb63d944818352755d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.385, DE 12 DE MAIO DE 2023 Denomina Centro de Educação Infantil Sebastião Sandes Guimarães um centro de educação infantil do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado Centro de Educação Infantil Sebastião Sandes Guimarães o centro de educação infantil localizado na Rua Eudes Batista Ribeiro, nº 527, Jardim Santa Rosa.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 12 de maio de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.385, de 12 de maio de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-16384",
+   "short": "Lei 16384/2023",
+   "title": "Lei nº 16.384, de 12 de maio de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53240",
+   "first_law": "lei-2023-16384",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-15",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/53240/53240_texto_integral.pdf",
+     "sha256": "e7cf6155a9ebcd913e0303f89c16c37089b7d99d7f823bec8ea04c1c6620ab8f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.384, DE 12 DE MAIO DE 2023 Declara órgão de utilidade pública municipal o Instituto de Formação Cygnus.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarado órgão de utilidade pública municipal o Instituto de Formação Cygnus, inscrito no Cadastro Nacional da Pessoa Jurídica - CNPJ sob o número 46.970.008/0001-81, localizado na Avenida Dr. Antonio Carlos Couto de Barros, nº 2.156, Jardim Conceição, distrito de Sousas, município de Campinas, estado de São Paulo, CEP 13105-000.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 12 de maio de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.384, de 12 de maio de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-16383",
+   "short": "Lei 16383/2023",
+   "title": "Lei nº 16.383, de 12 de maio de 2023",
+   "url": "https://sapl.campinas.sp.leg.br/norma/53239",
+   "first_law": "lei-2023-16383",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-15",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/53239/53239_texto_integral.pdf",
+     "sha256": "bdb2609dcd99d1a9d6029bfb14c7e137d1cc10ab87f89558e891e80ab6a3a80c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.383, DE 12 DE MAIO DE 2023 Denomina Praça Maria Josefa da Silva um sistema de lazer do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado Praça Maria Josefa da Silva o Sistema de Lazer 01 (Quarteirão 17.394, Código Cartográfico 3361.6239.0356, com área de 4.268,13m²) do loteamento Residencial Fazenda Lagoa, situado entre a Rua Celso Rinaldi (Rua 02), a Avenida Sebastião Siecola Leão (Avenida 01) e a Área Verde 02, todas do mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 12 de maio de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.383, de 12 de maio de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}

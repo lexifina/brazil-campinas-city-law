@@ -1,0 +1,1550 @@
+{
+ "country": {
+  "code": "BR-SP-CAMPINAS",
+  "name": "Campinas",
+  "slug": "brazil-campinas-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Campinas (SAPL)",
+   "email": "sapl@campinas.sp.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Campinas, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.campinas.sp.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Campinas, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.campinas.sp.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Campinas, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.campinas.sp.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "31 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2022-16320": {
+   "label": "Lei nº 16.320, de 25 de novembro de 2022",
+   "title": "OBRIGA ESTABELECIMENTOS DE CAMPINAS QUE NÃO ACEITEM CHEQUES OU CARTÕES DE DÉBITO OU CRÉDITO A AFIXAR, EM LOCAL VISÍVEL, PLACA CONTENDO INFORMAÇÕES A RESPEITO DA NÃO ACEITAÇÃO DESSAS FORMAS DE PAGAMENTO.",
+   "kind": "law",
+   "enacted": "2022-11-25",
+   "published": "2022-11-28",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52559",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16319": {
+   "label": "Lei nº 16.319, de 25 de novembro de 2022",
+   "title": "ALTERA O ART. 1º DA LEI Nº 15.213, DE 13 DE MAIO DE 2016, QUE \"DISPÕE SOBRE A OBRIGATORIEDADE DA DIVULGAÇÃO DE INFORMAÇÕES SOBRE OS PLANTÕES MÉDICOS E DÁ OUTRAS PROVIDÊNCIAS\".",
+   "kind": "law",
+   "enacted": "2022-11-25",
+   "published": "2022-11-28",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52558",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16316": {
+   "label": "Lei nº 16.316, de 21 de novembro de 2022",
+   "title": "DENOMINA PRAÇA LAZARO MIRANDA UMA PRAÇA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2022-11-21",
+   "published": "2022-11-21",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52535",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2022-00375": {
+   "label": "Lei Complementar nº 375, de 21 de novembro de 2022",
+   "title": "DISPÕE SOBRE A CRIAÇÃO DE CARGOS DE CONSELHEIRO TUTELAR NO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2022-11-21",
+   "published": "2022-11-22",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52533",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16314": {
+   "label": "Lei nº 16.314, de 18 de novembro de 2022",
+   "title": "REVOGA DISPOSITIVOS DA LEI Nº 15.943, DE 06 DE AGOSTO DE 2020, QUE \"DISPÕE SOBRE O CADASTRO DE VOLUNTÁRIOS PARA A DISTRIBUIÇÃO DE ALIMENTOS À POPULAÇÃO EM SITUAÇÃO DE RUA E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2022-11-18",
+   "published": "2022-11-21",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52524",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16313": {
+   "label": "Lei nº 16.313, de 18 de novembro de 2022",
+   "title": "DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL O 102º SP GRUPO ESCOTEIRO DO MAR VELHO LOBO, NO ÂMBITO DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2022-11-18",
+   "published": "2022-11-21",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52523",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16312": {
+   "label": "Lei nº 16.312, de 18 de novembro de 2022",
+   "title": "RECONHECE, NO ÂMBITO DO MUNICÍPIO DE CAMPINAS, A MÚSICA COUNTRY E OS EVENTOS RELACIONADOS A ESSE GÊNERO MUSICAL COMO MANIFESTAÇÃO CULTURAL POPULAR.",
+   "kind": "law",
+   "enacted": "2022-11-18",
+   "published": "2022-11-21",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52522",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16311": {
+   "label": "Lei nº 16.311, de 18 de novembro de 2022",
+   "title": "ALTERA AS ALÍNEAS \"A\" E \"B\" DO INCISO VI DO ART. 85 DA LEI Nº 15.449, DE 28 DE JUNHO DE 2017, QUE \"DISPÕE SOBRE O ESTATUTO DE PROTEÇÃO, DEFESA E CONTROLE DAS POPULAÇÕES DE ANIMAIS DOMÉSTICOS DO MUNICÍPIO DE CAMPINAS E DÁ OUTRAS PROVIDÊNCIAS\".",
+   "kind": "law",
+   "enacted": "2022-11-18",
+   "published": "2022-11-21",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52521",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16310": {
+   "label": "Lei nº 16.310, de 11 de novembro de 2022",
+   "title": "DENOMINA RUA ZULMA LEOPOLDINA MINELA DE VERA UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2022-11-11",
+   "published": "2022-11-16",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52485",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16309": {
+   "label": "Lei nº 16.309, de 3 de novembro de 2022",
+   "title": "ACRESCENTA O § 3º AO ART. 1º DA LEI Nº 15.367, DE 2 DE JANEIRO DE 2017, QUE \"DISPÕE SOBRE A PROIBIÇÃO DA QUEIMA, SOLTURA E MANUSEIO DE FOGOS DE ARTIFÍCIO E ARTEFATOS PIROTÉCNICOS NO MUNICÍPIO DE CAMPINAS\".",
+   "kind": "law",
+   "enacted": "2022-11-03",
+   "published": "2022-11-04",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52437",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2022-00372": {
+   "label": "Lei Complementar nº 372, de 3 de novembro de 2022",
+   "title": "ALTERA O ART. 1º DA LEI Nº 13.945, DE 24 DE NOVEMBRO DE 2010, \"QUE DESINCORPORA DA CLASSE DE BENS PÚBLICOS DE USO COMUM DO POVO E TRANSFERE PARA A CLASSE DE BENS DOMINICAIS, ÁREA DE PROPRIEDADE DA MUNICIPALIDADE, NO LOTEAMENTO JARDIM CHAPADÃO CONTINUAÇÃO, AUTORIZA A ALIENAÇÃO POR INVESTIDURA AO PROPRIETÁRIO LINDEIRO.",
+   "kind": "law",
+   "enacted": "2022-11-03",
+   "published": "2022-11-04",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52435",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16305": {
+   "label": "Lei nº 16.305, de 21 de outubro de 2022",
+   "title": "DENOMINA RUA SYLVIO MASETTO UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2022-10-21",
+   "published": "2022-10-24",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52375",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16304": {
+   "label": "Lei nº 16.304, de 21 de outubro de 2022",
+   "title": "DENOMINA RUA PROFESSOR AMAURY FRATTINI UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2022-10-21",
+   "published": "2022-10-24",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52374",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16303": {
+   "label": "Lei nº 16.303, de 19 de outubro de 2022",
+   "title": "DENOMINA RUA MARIA MESCHINI GIOVANINI UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2022-10-19",
+   "published": "2022-10-20",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52356",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16302": {
+   "label": "Lei nº 16.302, de 19 de outubro de 2022",
+   "title": "ACRESCENTA AS ALÍNEAS \"N\" E \"O\" AO ART. 1º DA LEI Nº 14.188, DE 5 DE JANEIRO DE 2012, QUE \"ESTABELECE REQUISITOS PARA O EXERCÍCIO DOS CARGOS DE SECRETÁRIO MUNICIPAL, SUBPREFEITO, DIRETORES DE MACRORREGIÃO E ADMINISTRADORES REGIONAIS JUNTO A PREFEITURA DE CAMPINAS, BEM COMO, PARA OS CARGOS DE PRESIDENTE E DIRETORES DAS ENTIDADES DA ADMINISTRAÇÃO INDIRETA\".",
+   "kind": "law",
+   "enacted": "2022-10-19",
+   "published": "2022-10-20",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52355",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2022-00370": {
+   "label": "Lei Complementar nº 370, de 19 de outubro de 2022",
+   "title": "AUTORIZA A VENDA DE IMÓVEL DE PROPRIEDADE MUNICIPAL MEDIANTE LICITAÇÃO.",
+   "kind": "law",
+   "enacted": "2022-10-19",
+   "published": "2022-10-20",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52353",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2022-00369": {
+   "label": "Lei Complementar nº 369, de 19 de outubro de 2022",
+   "title": "DISPÕE SOBRE A CRIAÇÃO DE 100 (CEM) CARGOS PÚBLICOS DE PROVIMENTO EFETIVO DE AGENTE DE ORGANIZAÇÃO ESCOLAR.",
+   "kind": "law",
+   "enacted": "2022-10-19",
+   "published": "2022-10-20",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52351",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2022-00368": {
+   "label": "Lei Complementar nº 368, de 13 de outubro de 2022",
+   "title": "DISPÕE SOBRE A CRIAÇÃO DE 25 (VINTE E CINCO) CARGOS PÚBLICOS DE PROVIMENTO EFETIVO DE ESPECIALISTA EM INFORMAÇÃO.",
+   "kind": "law",
+   "enacted": "2022-10-13",
+   "published": "2022-10-14",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52334",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2022-00367": {
+   "label": "Lei Complementar nº 367, de 13 de outubro de 2022",
+   "title": "DISPÕE SOBRE A CRIAÇÃO DE CARGOS PÚBLICOS DE PROVIMENTO EFETIVO DE PROFESSOR DE EDUCAÇÃO BÁSICA IV - PEB IV.",
+   "kind": "law",
+   "enacted": "2022-10-13",
+   "published": "2022-10-14",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52333",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16300": {
+   "label": "Lei nº 16.300, de 11 de outubro de 2022",
+   "title": "DENOMINA RUA SANTA MIAN LOMBARDOSO UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2022-10-11",
+   "published": "2022-10-13",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52332",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16299": {
+   "label": "Lei nº 16.299, de 11 de outubro de 2022",
+   "title": "DENOMINA RUA DARLEI DOS ANJOS RIBEIRO UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2022-10-11",
+   "published": "2022-10-13",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52331",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16296": {
+   "label": "Lei nº 16.296, de 30 de setembro de 2022",
+   "title": "DENOMINA ESTRADA MUNICIPAL ANTONIO EDGARD BAPTISTINI UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2022-09-30",
+   "published": "2022-10-03",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52270",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16295": {
+   "label": "Lei nº 16.295, de 30 de setembro de 2022",
+   "title": "DENOMINA RUA MARISTELA APARECIDA NOGUEIRA BOSCOLO UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2022-09-30",
+   "published": "2022-10-03",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52269",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16294": {
+   "label": "Lei nº 16.294, de 26 de setembro de 2022",
+   "title": "DENOMINA RUA SEBASTIÃO BAPTISTA UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2022-09-26",
+   "published": "2022-09-27",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52242",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16293": {
+   "label": "Lei nº 16.293, de 26 de setembro de 2022",
+   "title": "DENOMINA PRAÇA CARLOS ROBERTO ALVES SANTANA UM SISTEMA DE LAZER DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2022-09-26",
+   "published": "2022-09-27",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52241",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16292": {
+   "label": "Lei nº 16.292, de 26 de setembro de 2022",
+   "title": "DENOMINA RUA CLARICIO EDUARDO UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2022-09-26",
+   "published": "2022-09-27",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52240",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16291": {
+   "label": "Lei nº 16.291, de 19 de setembro de 2022",
+   "title": "AUTORIZA O PODER EXECUTIVO A UTILIZAR RECURSOS ORÇAMENTÁRIOS PARA AUMENTO DE CAPITAL DA COMPANHIA DE HABITAÇÃO POPULAR DE CAMPINAS - COHAB - CAMPINAS.",
+   "kind": "law",
+   "enacted": "2022-09-19",
+   "published": "2022-09-20",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52207",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16290": {
+   "label": "Lei nº 16.290, de 15 de setembro de 2022",
+   "title": "DENOMINA AVENIDA OSWALDO VEIGA UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2022-09-15",
+   "published": "2022-09-16",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52198",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16289": {
+   "label": "Lei nº 16.289, de 15 de setembro de 2022",
+   "title": "DENOMINA RUA VALDEMIR ROPELLE UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2022-09-15",
+   "published": "2022-09-16",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52197",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16288": {
+   "label": "Lei nº 16.288, de 15 de setembro de 2022",
+   "title": "INSTITUI NO MUNICÍPIO DE CAMPINAS O MONUMENTO \"GRATIDÃO\", EM HOMENAGEM AOS PROFISSIONAIS DE SAÚDE, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2022-09-15",
+   "published": "2022-09-16",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52196",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-16287": {
+   "label": "Lei nº 16.287, de 12 de setembro de 2022",
+   "title": "DENOMINA PRAÇA ANTONIO ROBERTO DANIELI (BETO DANIEL) UM SISTEMA DE LAZER DO MUNICÍPIO DE CAMPINAS.",
+   "kind": "law",
+   "enacted": "2022-09-12",
+   "published": "2022-09-13",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52188",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2022-16320",
+   "short": "Lei 16320/2022",
+   "title": "Lei nº 16.320, de 25 de novembro de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52559",
+   "first_law": "lei-2022-16320",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-28",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/52559/52559_texto_integral.pdf",
+     "sha256": "6694091b9826951a2142ce54d5fc652e69d4ee619dd9424e940248a6fd33531b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.320, DE 25 DE NOVEMBRO DE 2022 Obriga estabelecimentos de Campinas que não aceitem cheques ou cartões de débito ou crédito a afixar, em local visível, placa contendo informações a respeito da não aceitação dessas formas de pagamento.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Os estabelecimentos de Campinas que não aceitem cheques ou cartões de débito ou crédito ficam obrigados a afixar, em local visível, placa contendo informações a respeito da não aceitação dessas formas de pagamento.\nParágrafo único. A obrigatoriedade referida no caput deste artigo abrange todos os estabelecimentos comerciais que realizem relações de consumo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As despesas oriundas da execução desta Lei correrão por conta de dotações orçamentárias próprias.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Poder Executivo regulamentará esta Lei no que couber.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Ficam revogadas as disposições em contrário.\nCampinas, 25 de novembro de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.320, de 25 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16319",
+   "short": "Lei 16319/2022",
+   "title": "Lei nº 16.319, de 25 de novembro de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52558",
+   "first_law": "lei-2022-16319",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-28",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/52558/52558_texto_integral.pdf",
+     "sha256": "0ec803dc05eb90c854fe1620ea3890586bf8ca7f456e9db1cbc1bc4eb1e497c9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.319, DE 25 DE NOVEMBRO DE 2022 Altera o art. 1º da Lei nº 15.213, de 13 de maio de 2016, que \"dispõe sobre a obrigatoriedade da divulgação de informações sobre os plantões médicos e dá outras providências\".\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica alterado o parágrafo único e fica acrescido § 2º, renumerando-se o parágrafo único para § 1º, ao art. 1º da Lei nº 15.213, de 13 de maio de 2016, que passa a vigorar com a seguinte redação:\n\"Art. 1º......................................\n§ 1º A divulgação de que trata o caput deverá conter os endereços das unidades e dos equipamentos públicos de saúde, seus horários de atendimento, os nomes completos e as especialidades dos médicos e dos coordenadores que atendam nessas unidades, a escala de plantão por setor e a quantidade de médicos por plantão, conforme indicado na Portaria nº 10, de 3 de janeiro de 2017, ou outra que venha a sucedê-la, sendo realizada pelos seguintes meios:\n................................................\n§ 2º As informações de que trata o § 1º deste artigo devem ser acompanhadas de referência ao Código de Ética Médica, respeitando-se futuras atualizações.\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Ficam revogadas as disposições em contrário.\nCampinas, 25 de novembro de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.319, de 25 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16316",
+   "short": "Lei 16316/2022",
+   "title": "Lei nº 16.316, de 21 de novembro de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52535",
+   "first_law": "lei-2022-16316",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-21",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/52535/52535_texto_integral.pdf",
+     "sha256": "c6bf2f588208b34e145fbe382544922d5a1bbe7f9938bf96f9e3fb1307774663",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.316, DE 21 DE NOVEMBRO DE 2022 Denomina Praça Lazaro Miranda uma praça pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Praça Lazaro Miranda a praça sem designação identificada pelo Código Cartográfico 3322.6288.0001 (Quarteirão 6190, Quadra 09), do loteamento Vila Boa Vista, situada entre a Rua dos Sucupiras (Rua 10), a Rua das Acácias (Rua H) e a Rua dos Vinháticos (Rua 11), no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 21 de novembro de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.316, de 21 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2022-00375",
+   "short": "LC 375/2022",
+   "title": "Lei Complementar nº 375, de 21 de novembro de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52533",
+   "first_law": "lc-2022-00375",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-22",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/52533/52533_texto_integral.pdf",
+     "sha256": "b6afd026e3477ea8ac31c0bb19741e143f87c0b96c899e75799cb4e0c800156c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 375, DE 21 DE NOVEMBRO DE 2022 Dispõe sobre a criação de cargos de Conselheiro Tutelar no Município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam criados 5 (cinco) cargos de Conselheiro Tutelar no Município de Campinas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os cargos a que se refere o art. 1º desta Lei Complementar serão regidos pelas disposições estabelecidas na Lei nº 13.510, de 22 de dezembro de 2008.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas decorrentes da execução desta Lei Complementar correrão por conta de dotação orçamentária própria do Município.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei Complementar entra em vigor na data de sua publicação.\nCampinas, 21 de novembro de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 375, de 21 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16314",
+   "short": "Lei 16314/2022",
+   "title": "Lei nº 16.314, de 18 de novembro de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52524",
+   "first_law": "lei-2022-16314",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-21",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/52524/52524_texto_integral.pdf",
+     "sha256": "1f86cb4badabd651e63f37afee07ac6e58a0f377299f360ca2bca71a5d896661",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.314, DE 18 DE OUTUBRO DE 2022 Revoga dispositivos da Lei nº 15.943, de 6 de agosto de 2020, que \"dispõe sobre o Cadastro de Voluntários para a distribuição de alimentos à popula- ção em situação de rua e dá outras providências\".\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam revogados:\nI - o parágrafo único do art. 1º da Lei nº 15.943, de 6 de agosto de 2020;\nII - o art. 3º da Lei nº 15.943, de 2020.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 18 de novembro de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.314, de 18 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16313",
+   "short": "Lei 16313/2022",
+   "title": "Lei nº 16.313, de 18 de novembro de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52523",
+   "first_law": "lei-2022-16313",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-21",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/52523/52523_texto_integral.pdf",
+     "sha256": "7dd7de63a8133127d94ebc9cef770d34eb74568684deb7b77a64b616905dda05",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.313, DE 18 DE OUTUBRO DE 2022 Declara órgão de utilidade pública municipal o 102º SP Grupo Escoteiro do Mar Velho Lobo, no âmbito do município de Campinas O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarado órgão de utilidade pública municipal, no âmbito do município de Campinas, o 102º SP Grupo Escoteiro do Mar Velho Lobo, inscrito no Cadastro Nacional da Pessoa Jurídica - CNPJ sob o número 17.270.576/0001-71, com endereço na Avenida das Amoreiras, 906, Parque Itália, CEP 13036-225.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 18 de novembro de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.313, de 18 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16312",
+   "short": "Lei 16312/2022",
+   "title": "Lei nº 16.312, de 18 de novembro de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52522",
+   "first_law": "lei-2022-16312",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-21",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/52522/52522_texto_integral.pdf",
+     "sha256": "9a729d30be2e4d5875a55bc11953d64814f2c81bde8debf224d7ae070719aa29",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.312, DE 18 DE OUTUBRO DE 2022 Reconhece, no âmbito do município de Campinas, a música country e os eventos relacionados a esse gênero musical como manifestação cultural popular O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A música country e os eventos relacionados a esse gênero musical ficam reconhecidos, no âmbito do município de Campinas, como manifestação cultural popular.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Compete ao Poder Público assegurar ao segmento cultural da música country a integração deste à pauta de trabalho regular dos órgãos da Administração Pública ligados à cultura, submetendo-o às mesmas normas regulatórias aplicadas a segmentos culturais de natureza similar.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica assegurada ao segmento cultural da música country a realização de suas manifestações próprias, como festas, bailes, ações, reuniões e eventos públicos ao ar livre, sendo vedada a adoção de qualquer regra discriminatória e assegurada a equidade de tratamento em relação a outras manifestações culturais existentes.\nParágrafo único. Fica proibido o uso de animais silvestres, domésticos ou domesticados, nativos ou não, adestrados ou não, nas manifestações previstas no caput deste artigo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Qualquer forma de discriminação ou preconceito contra a música country, seja de natureza social, cultural ou administrativa, será submetida às penas da lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Poder Executivo regulamentará esta Lei no que couber.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 18 de novembro de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.312, de 18 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16311",
+   "short": "Lei 16311/2022",
+   "title": "Lei nº 16.311, de 18 de novembro de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52521",
+   "first_law": "lei-2022-16311",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-21",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/52521/52521_texto_integral.pdf",
+     "sha256": "257d8ff4f6140aee58be30a46f26b56ae183df7bae29ab126ba7dcc53d9523eb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.311, DE 18 DE OUTUBRO DE 2022 Altera as alíneas \"a\" e \"b\" do inciso VI do art. 85 da Lei nº 15.449, de 28 de junho de 2017, que \"dispõe sobre o Estatuto de Proteção, Defesa e Controle das Populações de Animais Domésticos do Município de Campinas e dá outras providências\" O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam alteradas as alíneas \"a\" e \"b\" do inciso VI do art. 85 da Lei nº 15.449, de 28 de junho de 2017, que passa a vigorar com a seguinte redação:\n\"Art. 85. ......................................\nVI - .............................................\na) multa no valor de 250 (duzentas e cinquenta) a 500 (quinhentas) UFICs, de acordo com a gravidade e a condição socioeconômica do infrator;\nb) em caso de reincidência, multa de 500 (quinhentas) a 1.000 (mil) UFICs;\nc) ................................................\n....................................................\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 18 de novembro de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.311, de 18 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16310",
+   "short": "Lei 16310/2022",
+   "title": "Lei nº 16.310, de 11 de novembro de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52485",
+   "first_law": "lei-2022-16310",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-16",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/52485/52485_texto_integral.pdf",
+     "sha256": "460c1056ff249fadd4a66f20fb0fc47a41cb5e665bc666963f0c47b05ea63d5e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.310, DE 11 DE NOVEMBRO DE 2022 Denomina Rua Zulma Leopoldina Minela de Vera uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Zulma Leopoldina Minela de Vera a Rua 02 do loteamento Jardim Caiman, com início na Rua 01 do mesmo loteamento e término na divisa do loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 11 de novembro de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.310, de 11 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16309",
+   "short": "Lei 16309/2022",
+   "title": "Lei nº 16.309, de 3 de novembro de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52437",
+   "first_law": "lei-2022-16309",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-04",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/52437/52437_texto_integral.pdf",
+     "sha256": "79efb996dc45e48a1b4697788eca4b52e292d751f5077f5e65fc6a0f2c85f5ae",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.309, DE 3 DE NOVEMBRO DE 2022 Acrescenta o § 3º ao art. 1º e o art. 2º-A à Lei nº 15.367, de 2 de janeiro de 2017, que \"dispõe sobre a proibição da queima, soltura e manuseio de fogos de artifício e artefatos pirotécnicos no município de Campinas\".\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica acrescido o § 3º ao art. 1º da Lei nº 15.367, de 2 de janeiro de 2017, que passa a vigorar com a seguinte redação:\n\"Art. 1º........................\n.....................................\n§ 3º O descumprimento da regra prevista no caput deste artigo implicará multa administrativa com valor mínimo de 100 (cem) Unidades Fiscais de Campinas - UFICs e valor máximo de 500 (quinhentas) UFICs, a ser estabelecida de acordo com as peculiaridades do caso concreto.\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica acrescido o art. 2º-A à Lei nº 15.367, de 2017, com a seguinte redação:\n\"Art. 2º-A O Poder Executivo regulamentará esta Lei no que couber.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 03 de novembro de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.309, de 3 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2022-00372",
+   "short": "LC 372/2022",
+   "title": "Lei Complementar nº 372, de 3 de novembro de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52435",
+   "first_law": "lc-2022-00372",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-04",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/52435/52435_texto_integral.pdf",
+     "sha256": "58a2cebb4783a86fbc669d571ec9e107e96a42598f62b454393fa9f9a6541b3f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 372, DE 3 DE NOVEMBRO DE 2022 Altera o art. 1º da Lei nº 13.945, de 24 de novembro de 2010, que desincorpora da classe de bens públicos de uso comum do povo e transfere para a classe de bens dominicais área de propriedade da Municipalidade, no loteamento Jardim Chapadão Continuação, e autoriza a alienação por investidura ao proprietário lindeiro.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica alterado o art. 1º da Lei nº 13.945, de 24 de novembro de 2010, que passa a vigorar com a seguinte redação:\n\"Art. 1º Fica desincorporada da classe de bens públicos de uso comum do povo e transferida para a classe de bens dominicais a área de propriedade municipal, no loteamento Jardim Chapadão Continuação, a seguir descrita e caracterizada: 'parte da Rua 138 (Parte) destacada para ser anexada ao Lote 26, Quarteirão 7078, com as seguintes medidas, confrontações e área:\npartindo do ponto H (coordenadas X=285579,13 e Y=7467347,42), segue por 17,87m, em curva de raio 8,00m, até o ponto l, confrontando com o Lote 26, Quarteirão 7078; do ponto l (coordenadas X=285589,51 e Y=7467356,85), deflete à direita por 7,26m até o ponto 11; do ponto 11 (coordenadas X=285590,48 e Y=7467349,65), deflete à direita por 4,93m, em curva de raio 5,83m, até o ponto 12, confrontando com o Remanescente da Rua 138 (Parte); do ponto 12 (coordenadas X=285588,79 e Y=7467345,18), segue em linha reta por 9,90m até o ponto H, confrontando com a Faixa de Sobra da Quadra, encerrando a área de 28,43m².'\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei Complementar entra em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Ficam revogadas as disposições em contrário.\nCampinas, 03 de novembro de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 372, de 3 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16305",
+   "short": "Lei 16305/2022",
+   "title": "Lei nº 16.305, de 21 de outubro de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52375",
+   "first_law": "lei-2022-16305",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-10-24",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/52375/52375_texto_integral.pdf",
+     "sha256": "4b5361b23e170bf8842fb3ef0a8315825919315898c350fcbaf99bf3c0933483",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.305, DE 21 DE OUTUBRO DE 2022 Denomina Rua Sylvio Masetto uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Sylvio Masetto a Rua 01 do loteamento Jardim Caiman, com início e término na divisa do loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 21 de outubro de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.305, de 21 de outubro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16304",
+   "short": "Lei 16304/2022",
+   "title": "Lei nº 16.304, de 21 de outubro de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52374",
+   "first_law": "lei-2022-16304",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-10-24",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/52374/52374_texto_integral.pdf",
+     "sha256": "a2c4a60269616b5511573e9cfe19e27988fe27d627092ff8f31fa9617d195a19",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.304, DE 21 DE OUTUBRO DE 2022 Denomina Rua Professor Amaury Frattini uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Professor Amaury Frattini a Rua 11 do loteamento Residencial Città di Salerno, com início na Rua Francisco Sá da Costa (Rua 01) e término no balão de retorno da Quadra I, entre os lotes 17 e 18, no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 21 de outubro de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.304, de 21 de outubro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16303",
+   "short": "Lei 16303/2022",
+   "title": "Lei nº 16.303, de 19 de outubro de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52356",
+   "first_law": "lei-2022-16303",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-10-20",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/52356/52356_texto_integral.pdf",
+     "sha256": "937ef098944c793a03a5057f23be39a8417e2e9c2acb738f8c67d50291a72554",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.303, DE 19 DE OUTUBRO DE 2022 Denomina Rua Maria Meschini Giovanini uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Maria Meschini Giovanini a Rua 08 do loteamento Residencial Arborais, com início na Rua 11 e término na Rua 13, ambas do mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 19 de outubro de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.303, de 19 de outubro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16302",
+   "short": "Lei 16302/2022",
+   "title": "Lei nº 16.302, de 19 de outubro de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52355",
+   "first_law": "lei-2022-16302",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-10-20",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/52355/52355_texto_integral.pdf",
+     "sha256": "ff5be5a168619c7ca040358c9b86a5d077c7c1735432375fbfcedccd1ca4d360",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.302, DE 19 DE OUTUBRO DE 2022 Acrescenta as alíneas \"n\" e \"o\" ao art. 1º da Lei nº 14.188, de 5 de janeiro de 2012, que \"estabelece requisitos para o exercício dos cargos de Secretário Municipal, Subprefeito, Diretores de Macrorregião e Administradores Regionais junto a Prefeitura de Campinas, bem como, para os cargos de Presidente e Diretores das entidades da Administração indireta\" O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam acrescentadas as alíneas \"n\" e \"o\" ao art. 1º da Lei nº 14.188, de 5 de janeiro de 2012, que passa a vigorar com a seguinte redação:\n\"Art. 1º.......................\n...................................\nn) de violência doméstica e familiar contra a mulher, em todas as suas formas, cometidos nas condições previstas na Lei Federal nº 11.340, de 7 de agosto de 2006 - Lei Maria da Penha;\no) de feminicídio, previsto no inciso VI do § 2º do art. 121 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 - Código Penal.\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 19 de outubro de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.302, de 19 de outubro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2022-00370",
+   "short": "LC 370/2022",
+   "title": "Lei Complementar nº 370, de 19 de outubro de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52353",
+   "first_law": "lc-2022-00370",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-10-20",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/52353/52353_texto_integral.pdf",
+     "sha256": "5820872e64a19a49a32b597f5e4665ba3140454ec265a2c6b44f7c424d9bfa56",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 370, DE 19 DE OUTUBRO DE 2022 Autoriza a venda de imóvel de propriedade municipal mediante licitação.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica a Prefeitura Municipal de Campinas autorizada a alienar, mediante avaliação prévia e licitação, o imóvel de sua propriedade remanescente do Lote 11, Quadra A, Quarteirão 3035 do loteamento Jardim Novo Cambuí, com as seguintes medidas, confrontações e área: frente com 10,97m, pelo novo alinhamento da Avenida Rosa Belloto Grande (antiga Rua 02); lado direito com 29,26m, confrontando com o Lote 10; lado esquerdo com 32,18m, confrontando com o Lote 12; fundo com 13,00m, confrontando com o Lote 48 e com o Lote 50, encerrando a área de 354,65m2.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º 0 preço do bem descrito no art. 1º desta Lei Complementar deve ser atualizado quando da lavratura da escritura, nos termos da legislação municipal.\nParágrafo único. O pagamento do bem será efetivado na forma da Lei Complementar nº 288, de 9 de setembro de 2020.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas decorrentes da venda autorizada por esta Lei Complementar ficarão a cargo do comprador, que deverá também providenciar o registro da aquisição no Cartório de Registro de Imóveis.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei Complementar entra em vigor na data de sua publicação.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Ficam revogadas as disposições em contrário.\nCampinas, 19 de outubro de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 370, de 19 de outubro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2022-00369",
+   "short": "LC 369/2022",
+   "title": "Lei Complementar nº 369, de 19 de outubro de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52351",
+   "first_law": "lc-2022-00369",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-10-20",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/52351/52351_texto_integral.pdf",
+     "sha256": "05a4e32869818d82a326aa12e9105d02bd74f2116201f617d873c0566626c2d7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 369, DE 19 DE OUTUBRO DE 2022 Dispõe sobre a criação de 100 (cem) cargos públicos de provimento efetivo de Agente de Organização Escolar.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei: Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam criados 100 (cem) cargos públicos de provimento efetivo de Agente de Organização Escolar, que passam a integrar o Grupo D do Quadro Geral de Cargos da Lei nº 12.985, de 28 de junho de 2007.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os cargos a que se refere o art. 1º desta Lei Complementar serão providos exclusivamente por concurso público de provas ou de provas e títulos, conforme estabelecido no art. 5º da Lei nº 12.985, de 2007, e suas alterações posteriores.\nParágrafo único. Os requisitos de ingresso e a descrição das atribuições dos cargos criados por esta Lei Complementar constam do Anexo I-A e do Anexo II-A da Lei nº 12.985, de 2007, e suas alterações posteriores.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas com a execução desta Lei Complementar correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei Complementar entra em vigor na data de sua publicação.\nCampinas, 19 de outubro de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 369, de 19 de outubro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2022-00368",
+   "short": "LC 368/2022",
+   "title": "Lei Complementar nº 368, de 13 de outubro de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52334",
+   "first_law": "lc-2022-00368",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-10-14",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/52334/52334_texto_integral.pdf",
+     "sha256": "be1362fa17fa83f39bc523184688ccb49be6c87c7fc6209878979b3381c35df1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 368, DE 13 DE OUTUBRO DE 2022 Dispõe sobre a criação de 25 (vinte e cinco) cargos públicos de provimento efetivo de Especialista em Informação.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam criados 25 (vinte e cinco) cargos públicos de provimento efetivo de Especialista em Informação, que passam a integrar o Grupo G do Quadro Geral de Cargos da Lei nº 12.985, de 28 de junho de 2007, que \"dispõe sobre o Plano de Cargos, Carreiras e Vencimentos dos Servidores do Município de Campinas e dá outras providências\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os cargos a que se refere o art. 1º desta Lei Complementar serão providos exclusivamente por concurso público de provas ou de provas e títulos, conforme estabelecido no art. 5º da Lei nº 12.985, de 2007, e suas alterações posteriores.\nParágrafo único. Os requisitos de ingresso e a descrição das atribuições dos cargos criados por esta Lei Complementar constam do Anexo I-A e do Anexo II-A da Lei nº 12.985, de 2007, e suas alterações posteriores.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas com a execução desta Lei Complementar correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Ficam revogadas as disposições em contrário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei Complementar entra em vigor na data de sua publicação.\nCampinas, 13 de outubro de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 368, de 13 de outubro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2022-00367",
+   "short": "LC 367/2022",
+   "title": "Lei Complementar nº 367, de 13 de outubro de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52333",
+   "first_law": "lc-2022-00367",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-10-14",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/52333/52333_texto_integral.pdf",
+     "sha256": "64c58c2851da825180367acd4ac9f2f3ece769bed17745756ee26ab71d9f09fb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 367, DE 13 DE OUTUBRO DE 2022 Dispõe sobre a criação de cargos públicos de provimento efetivo de Professor de Educação Básica IV - PEB IV O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam criados 150 (cento e cinquenta) cargos públicos de provimento efetivo de Professor de Educação Básica IV - PEB IV, que passam a integrar o Grupo de Docentes do Quadro do Magistério da Lei nº 12.987, de 28 de junho de 2007.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os cargos a que se refere o art. 1º desta Lei Complementar serão providos exclusivamente por concurso público de provas e títulos, nos termos do art. 4º da Lei nº 12.987, de 2007, e suas alterações posteriores. Parágrafo único. Os requisitos de ingresso e a descrição das atribuições dos cargos criados por esta Lei Complementar constam do Anexo I-A e do Anexo II da Lei nº 12.987, de 2007, e suas alterações posteriores.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas com a execução desta Lei Complementar correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Ficam revogadas as disposições em contrário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei Complementar entra em vigor na data de sua publicação.\nCampinas, 13 de outubro de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 367, de 13 de outubro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16300",
+   "short": "Lei 16300/2022",
+   "title": "Lei nº 16.300, de 11 de outubro de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52332",
+   "first_law": "lei-2022-16300",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-10-13",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/52332/52332_texto_integral.pdf",
+     "sha256": "1ea79b3b05b6a16e03c5bac6f546a79d63576243a1e7af75bb5e9bb104c0ddab",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.300, DE 11 DE OUTUBRO DE 2022 Denomina Rua Santa Mian Lombardoso uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Santa Mian Lombardoso a Rua 11 do loteamento Residencial Arborais, com início na Rua 12 e término no encontro da Rua 04, da Rua 07 e da Avenida Marcelo Fiolo Pupo de Campos Ferreira (Avenida 02), do mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 11 de outubro de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.300, de 11 de outubro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16299",
+   "short": "Lei 16299/2022",
+   "title": "Lei nº 16.299, de 11 de outubro de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52331",
+   "first_law": "lei-2022-16299",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-10-13",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/52331/52331_texto_integral.pdf",
+     "sha256": "38721ed5c86249add0afa2f99d5e554c56fe3a8229b4b6c9fa472207d88c71ee",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.299, DE 11 DE OUTUBRO DE 2022 Denomina Rua Darlei dos Anjos Ribeiro uma via pública do município de Campinas O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Darlei dos Anjos Ribeiro a Rua 03 do loteamento Conjunto Habitacional Santo Dias - DIC VI, com início na Rua Membira (Rua 05) e término na Rua Muripiara (Rua 01), todas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 11 de outubro de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.299, de 11 de outubro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16296",
+   "short": "Lei 16296/2022",
+   "title": "Lei nº 16.296, de 30 de setembro de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52270",
+   "first_law": "lei-2022-16296",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-10-03",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/52270/52270_texto_integral.pdf",
+     "sha256": "afda33cb4c97bb17551ce7f1d73811b61a3e55c354eaa4195b5a4675c76a01c6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.296, DE 30 DE SETEMBRO DE 2022 Denomina Estrada Municipal Antonio Edgard Baptistini uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Estrada Municipal Antonio Edgard Baptistini a parte do CAM 158, conhecido como Estrada Pedra Branca, com início junto à divisa do loteamento Parque Eldorado e término no encontro com o CAM 278, próximo à Rodovia Lix da Cunha - SP-73.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 30 de setembro de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.296, de 30 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16295",
+   "short": "Lei 16295/2022",
+   "title": "Lei nº 16.295, de 30 de setembro de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52269",
+   "first_law": "lei-2022-16295",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-10-03",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/52269/52269_texto_integral.pdf",
+     "sha256": "d5bf9a6c2c26a3c61b6653c1122ca47fce9ae0b3fde3b7ede13dae640eb2b7ff",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.295, DE 30 DE SETEMBRO DE 2022 Denomina Rua Maristela Aparecida Nogueira Boscolo uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Maristela Aparecida Nogueira Boscolo a rua sem designação do loteamento Chácaras Santa Letícia, com início na Rua Itacuruçá (Estrada 01 do mesmo loteamento) e término na divisa do loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 30 de setembro de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.295, de 30 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16294",
+   "short": "Lei 16294/2022",
+   "title": "Lei nº 16.294, de 26 de setembro de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52242",
+   "first_law": "lei-2022-16294",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-27",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/52242/52242_texto_integral.pdf",
+     "sha256": "32701d491b776d05c27ede30781a7161f719b8e2f5cf73e2a507c131be21d530",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.294, DE 26 DE SETEMBRO DE 2022 Denomina Rua Sebastião Baptista uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Sebastião Baptista a Rua 03 do loteamento Jardim Caiman, com início na Rua 01 e término na Rua 10 do mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 26 de setembro de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.294, de 26 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16293",
+   "short": "Lei 16293/2022",
+   "title": "Lei nº 16.293, de 26 de setembro de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52241",
+   "first_law": "lei-2022-16293",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-27",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/52241/52241_texto_integral.pdf",
+     "sha256": "ac4d576e203661fdb538929914532a4b34e51a5079e79d99e378e8fca72d10e3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.293, DE 26 DE SETEMBRO DE 2022 Denomina Praça Carlos Roberto Alves Santana um sistema de lazer do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado Praça Carlos Roberto Alves Santana o Sistema de Lazer 02 (Quarteirão 06523, Código Cartográfico 3434. 4293. 0729, com área de 9. 189, 98m²) do loteamento Parque das Águas, situado entre a Rua Emerson da Silva Berton (Rua 01) e a Rua 02, ambas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 26 de setembro de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.293, de 26 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16292",
+   "short": "Lei 16292/2022",
+   "title": "Lei nº 16.292, de 26 de setembro de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52240",
+   "first_law": "lei-2022-16292",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-27",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/52240/52240_texto_integral.pdf",
+     "sha256": "9999a2ee2ebde0207719c1036753bc3c007b82c04b0c44aa27040d5df214e379",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.292, DE 26 DE SETEMBRO DE 2022 Denomina Rua Claricio Eduardo uma via pública do município de Campinas.\nO PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Claricio Eduardo a Rua 06 do loteamento Residencial Arborais, com início na Avenida Marcelo Fiolo Pupo de Campos Ferreira (Avenida 02) e término no encontro com a Praça 01, ambas no mesmo loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 26 de setembro de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.292, de 26 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16291",
+   "short": "Lei 16291/2022",
+   "title": "Lei nº 16.291, de 19 de setembro de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52207",
+   "first_law": "lei-2022-16291",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-20",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/52207/52207_texto_integral.pdf",
+     "sha256": "f84275d54b65715feefe79153860392cbb16916e291c18dc85502de3c2335843",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.291, DE 19 DE SETEMBRO DE 2022 Autoriza o Poder Executivo a utilizar recursos orçamentários para aumento do capital da Companhia de Habitação Popular de Campinas - Cohab- -Campinas A O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a utilizar recursos orçamentários no valor de R$ 25.000.000,00 (vinte e cinco milhões de reais) para aumento do capital da Companhia de Habitação Popular de Campinas - Cohab-Campinas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As despesas decorrentes da execução desta Lei correrão por conta de dotações do orçamento vigente, suplementadas se necessário.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Ficam revogadas as disposições em contrário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 19 de setembro de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.291, de 19 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16290",
+   "short": "Lei 16290/2022",
+   "title": "Lei nº 16.290, de 15 de setembro de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52198",
+   "first_law": "lei-2022-16290",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-16",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/52198/52198_texto_integral.pdf",
+     "sha256": "68efc002754f03221e51ec5682915ebd3fa6c75775b5e6f6ed9ecbf36adb501d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.290, DE 15 DE SETEMBRO DE 2022 Denomina Avenida Oswaldo Veiga uma via pública do município de Campinas.\nA O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Avenida Oswaldo Veiga a Avenida 01 do loteamento Residencial Bela Aliança, com início em uma divisa do loteamento, nas proximidades do encontro da Rua 19 com a Rua Mônica Estela Bombonato (antigo CAM 336), e término em outra divisa, junto ao loteamento Cidade Satélite Íris.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 15 de setembro de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.290, de 15 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16289",
+   "short": "Lei 16289/2022",
+   "title": "Lei nº 16.289, de 15 de setembro de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52197",
+   "first_law": "lei-2022-16289",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-16",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/52197/52197_texto_integral.pdf",
+     "sha256": "dcccce0156bcb88c1551c1d869990e4ea66e9b4af89914a9d119ef4d0ba2f957",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.289, DE 15 DE SETEMBRO DE 2022 Denomina Rua Valdemir Ropelle uma via pública do município de Campinas.\nA O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Valdemir Ropelle a Rua 02 do loteamento Parque das Águas, com início na Rua Emerson da Silva Berton (Rua 01) e término na divisa do loteamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 15 de setembro de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.289, de 15 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16288",
+   "short": "Lei 16288/2022",
+   "title": "Lei nº 16.288, de 15 de setembro de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52196",
+   "first_law": "lei-2022-16288",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-16",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/52196/52196_texto_integral.pdf",
+     "sha256": "bccf6fbb605a2924731258afc073233107e327033927a1730bcb1d919370f5a9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.288, DE 15 DE SETEMBRO DE 2022 Institui no município de Campinas o monumento \"Gratidão\", em homenagem aos profissionais de saúde, e dá outras providências.\nA O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída no município de Campinas a instalação de monumento exclusivo de escultura anamórfica denominado \"Gratidão\", em homenagem aos profissionais de saúde.\nParágrafo único. A instalação do monumento de que trata esta Lei tem por objetivo refletir o sentimento da população do município de Campinas pelos profissionais da saúde que formam a linha de frente no combate à pandemia do novo coronavírus (covid-19).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O monumento \"Gratidão\" será instalado no calçadão da Rua Treze de Maio, no centro de Campinas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A criação e a instalação do monumento \"Gratidão\" constituem-se em doação pela sociedade civil e correrão sem ônus para o Município de Campinas.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Caberá ao Poder Executivo municipal definir os parâmetros arquitetônicos do monumento.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Caberá ao Poder Executivo municipal regulamentar a presente Lei no que couber.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 15 de setembro de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.288, de 15 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-16287",
+   "short": "Lei 16287/2022",
+   "title": "Lei nº 16.287, de 12 de setembro de 2022",
+   "url": "https://sapl.campinas.sp.leg.br/norma/52188",
+   "first_law": "lei-2022-16287",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-13",
+     "source_url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/52188/52188_texto_integral.pdf",
+     "sha256": "bd5adf63eca86e855457bcd7185c5eab33016712545f4bae2fd9369930938dcb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.287, DE 12 DE SETEMBRO DE 2022 Denomina Praça Antonio Roberto Danieli - Beto Daniel um sistema de lazer do município de Campinas A O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado Praça Antonio Roberto Danieli - Beto Daniel o Sistema de Lazer 02 (Quarteirão 17416, Código Cartográfico 3262.1220.0001, com área de 5.482,72m²) do loteamento Residencial Arborais, localizado entre a Rua 13 e a Rua 06 do mesmo lotea- mento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCampinas, 12 de setembro de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 16.287, de 12 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}

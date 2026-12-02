@@ -1,0 +1,21 @@
+{
+ "corpus": "br/sao-paulo/campinas/acts",
+ "path": "brazil/sao-paulo/campinas/acts",
+ "acts": 885,
+ "future_branch": "futuro",
+ "publisher": "Câmara Municipal de Campinas (SAPL)",
+ "name": "Campinas",
+ "code": "BR-SP-CAMPINAS",
+ "language": "pt",
+ "coverage": "885 acts, 885 dated versions from 2020-11-27 to 2026-10-22; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2020-11-27",
+ "record_to": "2026-11-06",
+ "checked_on": "2026-11-06",
+ "record_note": "Publisher: Câmara Municipal de Campinas (SAPL).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+ }
+}

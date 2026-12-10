@@ -47,7 +47,7 @@ COUNTRY = {
                     'Compartilhar Igual". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not '
                     'protected by copyright. Non-official text: only the official gazette is authoritative.',
 }
-AI = ["Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal "
+AI = ["An AI model wrote Lexifina's code and chose the sources. No model output is used as legal "
       "text or dates: every word comes from the Câmara's SAPL."]
 
 
